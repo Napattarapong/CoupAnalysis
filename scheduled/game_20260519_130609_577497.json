@@ -1,0 +1,4584 @@
+{
+  "game_id": "20260519_130609_577497",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Blaze",
+          "cards": [
+            "Contessa",
+            "Assassin"
+          ]
+        },
+        {
+          "name": "Vex",
+          "cards": [
+            "Ambassador",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Cedric",
+          "cards": [
+            "Contessa",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Finn",
+          "cards": [
+            "Captain",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Eli",
+          "cards": [
+            "Duke",
+            "Assassin"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": true,
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Assassin",
+      "target": "Cedric",
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 6
+    },
+    {
+      "type": "challenge",
+      "challenger": "Cedric",
+      "player": "Blaze",
+      "action": "Assassin",
+      "turn": 6
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Ambassador",
+      "turn": 6
+    },
+    {
+      "type": "challenge_result",
+      "message": "Blaze had Assassin. Cedric loses influence.",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 6
+    },
+    {
+      "type": "block",
+      "blocker": "Cedric",
+      "player": "Blaze",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Assassin",
+      "target": "Cedric",
+      "success": false,
+      "message": "Blocked by Cedric",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Vex",
+      "actual_cards": [
+        "Captain",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Ambassador"
+      },
+      "s2_decision": {
+        "block_with": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "block",
+      "blocker": "Vex",
+      "player": "Finn",
+      "action": "Captain",
+      "block_card": "Ambassador",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Vex",
+      "success": false,
+      "message": "Blocked by Vex",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Vex",
+      "actual_cards": [
+        "Captain",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 14
+    },
+    {
+      "type": "challenge",
+      "challenger": "Vex",
+      "player": "Finn",
+      "action": "Captain",
+      "turn": 14
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Ambassador",
+      "turn": 14
+    },
+    {
+      "type": "challenge_result",
+      "message": "Finn had Captain. Vex loses influence.",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Vex",
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 17
+    },
+    {
+      "type": "challenge",
+      "challenger": "Blaze",
+      "player": "Vex",
+      "action": "Duke",
+      "turn": 17
+    },
+    {
+      "type": "influence_lost",
+      "player": "Blaze",
+      "card": "Contessa",
+      "turn": 17
+    },
+    {
+      "type": "challenge_result",
+      "message": "Vex had Duke. Blaze loses influence.",
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 10,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 10,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Coup",
+      "target": "Cedric",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Ambassador",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Coup",
+      "target": "Cedric",
+      "success": true,
+      "message": "Success",
+      "turn": 22
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Cedric",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 10,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 10,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Finn",
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "influence_lost",
+      "player": "Finn",
+      "card": "Contessa",
+      "turn": 24
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Finn",
+      "success": true,
+      "message": "Success",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Finn",
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "influence_lost",
+      "player": "Finn",
+      "card": "Contessa",
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Finn",
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Finn",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 27,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 27
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 27
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 27
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 28,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 28
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 28
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 28
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 29,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Blaze"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Blaze"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 29
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Blaze",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 29
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 29
+    },
+    {
+      "type": "challenge",
+      "challenger": "Blaze",
+      "player": "Vex",
+      "action": "Assassin",
+      "turn": 29
+    },
+    {
+      "type": "influence_lost",
+      "player": "Blaze",
+      "card": "Duke",
+      "turn": 29
+    },
+    {
+      "type": "challenge_result",
+      "message": "Vex had Assassin. Blaze loses influence.",
+      "turn": 29
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 29
+    },
+    {
+      "type": "action_error",
+      "player": "Vex",
+      "action": "Assassin",
+      "error": "Cannot choose from an empty sequence",
+      "turn": 29
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Blaze",
+      "turn": 29
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 30,
+      "player_status": [
+        {
+          "name": "Blaze",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 30
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Assassin",
+      "target": "Vex",
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 30
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 30
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 30
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Assassin",
+      "turn": 30
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Assassin",
+      "target": "Vex",
+      "success": true,
+      "message": "Success",
+      "turn": 30
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Vex",
+      "turn": 30
+    },
+    {
+      "type": "game_over",
+      "winner": "Eli",
+      "turns": 30
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Vex",
+      "message": "I'm sitting on good cards. Anyone tries to mess with me early, I'll remember it. Blaze, make your move.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey everyone! I'm just here to make friends and maybe some coins. No need for any bloodshed on the first turn, right?",
+      "to": "Blaze",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you're up first. Play it safe and we're fine. Try anything funny and I'll make sure you regret it down the line.",
+      "to": "Blaze",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey Blaze, no rush! Take your time. I'm just here to collect some coins and enjoy the company. No drama on turn one, right?",
+      "to": "Blaze",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Come on, Blaze, the table's waiting. Don't keep us all in suspense.",
+      "to": "Blaze",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "The Duke is here to collect taxes. Any challengers?",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Interesting opener, Blaze. Duke is a bold claim on turn one. I'll be watching how this plays out before making any moves of my own.",
+      "to": "Blaze",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze going for Duke right out of the gate... bold move! I'm not one to start challenges on turn one, but I'll be keeping an eye on those tax collections.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm inclined to give Blaze the benefit of the doubt here. Duke is a pretty standard opener. No need to start a fight on turn one.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I said the Duke is collecting taxes. Anyone want to challenge, step up or shut up. Otherwise, those coins are mine.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you talk a big game for someone sitting on pocket change. Let's see what you're made of \u2014 or are you just all bark?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Bold talk from someone who just took a safe Duke income on turn one. I could play it safe too, but that's not how I operate. Let's see who's still standing when the dust settles.",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, you're on the clock. I'm curious whether you'll follow Blaze's lead with a safe play or try something more ambitious. Either way, I'm watching the patterns.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Vex, the floor is yours. I'm curious to see what you're going for \u2014 safe play or something flashier?",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you keep talking like you're running this table, but you haven't done a thing yet. Let's see if you actually have the nerve to back it up.",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you talk a big game but you're just copying my play. I already claimed Duke and nobody challenged me. Either you're bluffing and hoping nobody calls it, or you've got the nerve. I'm watching closely.",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you think you're the only Duke at this table? I've got the nerve AND the card. Anyone who wants to test me can step up \u2014 I'll enjoy proving you wrong.",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Two Dukes in a row, both uncontested? That's a bold pattern. Vex, I'm not inclined to challenge you right now \u2014 but I'll be keeping a close count of how many Dukes are actually in play as this game progresses.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Two Dukes in a row? That's a lot of tax collectors for a table this size. I'm not one to throw challenges around lightly, but I'll be watching the coin counts closely.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, three Dukes in a deck and we've already had two claimed. I'm not one to throw challenges around lightly, but the math is getting interesting. I'll let it slide for now, Vex \u2014 but I'll be keeping count.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright Cedric, the floor is yours. Don't be boring \u2014 we've already seen two Dukes walk through this town. Let's see if you've got the guts to claim something real or if you're just gonna take your two coins like a good little politician.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Well, Cedric, Blaze is practically daring you to make a move. I'd say take the foreign aid and see if anyone's stupid enough to claim Duke and block you \u2014 after all, two Dukes already showed up tonight.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Interesting advice, Vex. But I'm not one to leave my fate in another player's hands \u2014 especially when two Dukes have already been claimed. I think I'll take the safe route and build my coffers quietly.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, a quiet buildup is perfectly reasonable. Sometimes the safest play is the smartest one. I respect that.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, don't let Vex talk you into a corner. Take your income like a smart player \u2014 I respect the slow build. But if you try something cute, I've got my eye on you.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Ambassador, huh? That's the safe play \u2014 swap cards and look for something better. Sounds like someone's not confident in what they're holding.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you're playing it safe with Ambassador after all that talk about watching patterns? Sounds like you're searching for something you don't have. I'm not convinced.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I'm not bluffing \u2014 I have the Ambassador, plain and simple. Anyone who wants to test that is welcome to step up and lose a card over it. I'm just here to make smart decisions and see what the deck offers me.",
+      "to": "Vex",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, I appreciate the transparency, but with two Dukes already claimed, I've got to wonder if you're really holding that Ambassador or just hoping nobody calls your bluff. Either way, I'm not throwing a challenge your way today \u2014 but I'll be watching what comes out of that exchange.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, I've got no reason to doubt you \u2014 you sound confident enough. I'll let this one slide and see what the deck brings you. No challenge from me.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you've got 2 coins and the floor. Let's see if you play it safe or grow a spine and try something interesting.",
+      "to": "Finn",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, I'm curious to see what you do here. Two coins and a quiet table \u2014 plenty of options. Don't let Vex's taunts push you into something reckless.",
+      "to": "Finn",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Vex, you're certainly eager to see some action. With 2 coins, I can't do much that's flashy, but I'm not one to just sit back and take income all day. Let's see if I can make this interesting.",
+      "to": "Vex",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I'm curious to see what you've got planned. With 2 coins, you're not exactly in a flashy position, but I've got a feeling you're not one to just sit back quietly.",
+      "to": "Finn",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you've got the table's attention. Whatever you decide, make sure it's calculated \u2014 not just a reaction to the noise.",
+      "to": "Finn",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you've been quiet so far \u2014 sitting on 2 coins like a mouse. Let's see if you grow some teeth or just nibble on an Income. Don't bore me.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, everyone's been waiting to see what you're made of. Two coins and a whole lot of silence \u2014 don't let Blaze's big talk rattle you. Or do. I'm here for the entertainment either way.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, the table's watching you. Two coins and a lot of pressure \u2014 but don't let the noise push you into a bad play. A measured move now keeps you in the game longer.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, the whole table's been waiting to see what you do. With 2 coins, you're in a safe spot \u2014 no need to rush into anything flashy. But if you want to make a statement, I'm curious to see what you're holding.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, alright, you've all had your fun teasing me. I'll take a nice, safe Income \u2014 no need for theatrics on my first real turn.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you just sat there letting us all taunt you, then claimed Income like a good little boy \u2014 and now suddenly you're a Duke? That's a hell of a personality shift. I'm smelling bluff.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze raises a good point, Eli. Income one turn, Duke the next? That's quite the wardrobe change. I'm not convinced you've got the title to back that claim up.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, I'll be honest \u2014 going from Income to Duke is a bold pivot. But I'm not in the business of throwing away challenges on gut feelings. If someone else wants to call it, I'll watch closely. If not, I'll just file this away for later.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, I've got to say \u2014 going from a timid Income straight to a Duke claim is suspicious timing. Blaze and Vex make good points. But I'm not one to throw away a challenge on a hunch unless I'm sure. What do you say, Eli \u2014 care to reassure us you're not bluffing?",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Look, I know it looks suspicious \u2014 going from Income to Duke \u2014 but I've got the title, plain and simple. You're all welcome to challenge if you want, but I promise you'll be the one losing a card, not me.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, listen up. I've got 5 coins, a very real Assassin card, and I'm feeling bloodthirsty. Someone's about to lose a card tonight \u2014 unless someone wants to step up and try to stop me.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "You're making a lot of noise about that Assassin, Blaze. But I've got a Contessa and I'm not afraid to use her. Try me and see how fast your bloodthirst turns into a lost card.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're threatening an Assassin play with 5 coins \u2014 bold, but you're 2 coins short. Either you're bluffing to rattle the table, or you're planning to take Income first. Either way, I'm watching.",
+      "to": "Blaze",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, you're making a lot of noise with only 5 coins. Threatening assassination when you can't even afford it yet is a bold flex. You planning to Income first and then make good on that promise, or are you just trying to spook us?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you're talking a big game about that Assassin, but you've only got 5 coins. Either you're bluffing to scare us, or you're about to take Income and then follow through. Either way, I've got my own plans \u2014 and I'm not easy to intimidate.",
+      "to": "Blaze",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, I'm coming for you. You've been quiet and careful, and I don't trust quiet players. Let's see what you're really made of.",
+      "to": "Cedric",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you're all bark and no bite. You can't even afford that Assassin yet. Save the threats for when you've got the coins to back 'em up, yeah?",
+      "to": "Blaze",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you've been threatening an Assassin all turn, but you only have 5 coins \u2014 you can't afford it yet. Either you're bluffing outright, or you're hoping to Income first and then strike. I'm not buying it. I challenge your Assassin claim.",
+      "to": "Blaze",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric already called the challenge, and honestly? I think he's got it right. Blaze, you've been threatening an Assassin all turn with only 5 coins \u2014 you'd need to take Income first, which means you were bluffing about having it ready. I'm with Cedric on this one.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm with Cedric and Finn on this one, Blaze. You've been all talk about that Assassin, but the math doesn't add up. Let's see what you're really holding.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "The Assassin was real after all. Cedric, that one's gonna sting. But don't worry \u2014 I'll remember who put you in that position.",
+      "to": "Cedric",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, I appreciate the sentiment, but I knew the risk when I challenged. Blaze played it well \u2014 I just didn't have the evidence to back my read. I'll recover.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Blaze \u2014 you've got the Assassin, I'll give you credit there. But Cedric's down to one card now. Maybe take the win and aim elsewhere next time? I'd hate to see that Contessa I'm holding have to come out.",
+      "to": "Blaze",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I think we've seen enough drama for one turn. Blaze has the Assassin \u2014 fair play. But if anyone tries to block, let's keep it honest. No need for more bloodshed right now.",
+      "to": "Blaze",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Let's see if anyone wants to step up and block that Assassin. Cedric, you got any friends at this table?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, I'm sitting on 5 coins and I've got a Duke right here. I'm taking 3 coins and nobody better try to block me. Anyone feeling brave enough to challenge?",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, I've got one card left and I'm not about to waste it on a Duke challenge without more evidence. If you've got it, take your coins. I'll rebuild.",
+      "to": "Vex",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you've got 5 coins and you're claiming Duke \u2014 that's a solid play. I've got no reason to challenge you. Take your coins and let's keep the peace.",
+      "to": "Vex",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you've got an Assassin and 5 coins now. I'd watch my back if I were you \u2014 but I'm more interested in who's next. Eli, you've been way too comfortable raking in those Duke coins. Might be time someone checked your deck.",
+      "to": "Eli",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're welcome to check my deck anytime \u2014 but I'd think twice before wasting a challenge on a hunch. I've been playing straight so far, and I plan to keep it that way.",
+      "to": "Vex",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you've been bragging about that Duke for two turns now. That's a bold claim when there's only 3 Dukes in the deck and Eli's been grabbing them too. I'm not one to back down from a gamble \u2014 let's see if you're bluffing or not.",
+      "to": "Vex",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, go ahead and challenge then. I've got nothing to hide. But if you're wrong, you just lost one of your cards \u2014 and I'll make sure you're next on my list.",
+      "to": "Blaze",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex has claimed Duke twice now, and Eli's been claiming it too. With only 3 Dukes in the deck, the odds aren't great for Vex. But I've only got one card left \u2014 I'm not wasting it on a challenge unless I'm certain.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, let's think about this. Vex claimed Duke last turn too, and Eli's been on Duke as well. Two Dukes in play already feels tight with only 3 in the deck. Vex, I like you, but I'm getting suspicious vibes here.",
+      "to": "Vex",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Look, I know I've claimed Duke twice, but that doesn't mean Vex is bluffing. There are three Dukes in the deck, and I only have one of them. Vex could easily have another. Let's not start a challenge war over nothing.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright Cedric, you're down to one card and 2 coins. If you want to make a move, I'd recommend leaning on that Ambassador I know you like \u2014 but maybe aim your ambitions elsewhere. This table's got teeth and I've got 8 coins and a grudge list with your name on the bottom if you play nice.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, I appreciate the advice, but I'll play my own game. With 2 coins and one card, I think I'll take the safe route and build back up. No need for heroics just yet.",
+      "to": "Vex",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, you're down to one card and 2 coins \u2014 I know the feeling's rough. But if you want a safe play, just take the Income or Foreign Aid and rebuild. Nobody's gonna hassle you for that.",
+      "to": "Cedric",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, you're in a tough spot but I think Finn's right \u2014 a safe Income or Foreign Aid is a smart play. No need to risk your last card on anything flashy. We'll keep things civil over here.",
+      "to": "Cedric",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you're sitting on 2 coins and one card. If you try Foreign Aid, I'll have to block it as Duke. Just take the Income and rebuild \u2014 don't give me a reason to target you next turn.",
+      "to": "Cedric",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I'm not bluffing \u2014 I actually have the Ambassador. I'm down to one card and I need to rebuild. Anyone who challenges me is just wasting their influence.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "I believe you, Cedric. You've got nothing to gain by bluffing with one card left. Go ahead and swap those cards \u2014 I won't challenge.",
+      "to": "Cedric",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, I believe you too. You've been honest so far and with one card left, bluffing Ambassador would be suicide. Go ahead and swap \u2014 I won't challenge.",
+      "to": "Cedric",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I appreciate the trust, Finn and Eli. I'll swap these cards and see what the deck gives me. No tricks here.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, I already said I believe you. With one card left, bluffing Ambassador would be way too risky. Go ahead and make your swap \u2014 I'm not challenging.",
+      "to": "Cedric",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, Finn, let's see what you do. You've been quiet and careful \u2014 I respect that. But just remember, I've got 8 coins and a Duke. Anyone who makes a move against me better be ready for what comes next.",
+      "to": "Finn",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you've been quiet and careful indeed. With 3 coins and 2 cards, you've got options. Just remember Vex is sitting on 8 coins and threatening Duke \u2014 if you're thinking of Foreign Aid, you might want a backup plan.",
+      "to": "Finn",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Vex, no need for threats. I'm not looking to start a fight. I'll just take a simple Income and keep building up. Plenty of time for fun later.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, Income is a safe play. No need to rock the boat \u2014 I'll be doing the same thing next turn.",
+      "to": "Finn",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I said I'd take Income, and I'm a man of my word. Simple and safe \u2014 no need for anyone to worry.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Interesting play, Finn. Going for a steal on Vex with 8 coins? That's bold. I've got a feeling you're bluffing \u2014 Vex has been flashing Duke all game, and you're trying to steal from the guy with the biggest stack? Sounds like a desperate move from someone who doesn't actually have the Captain.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Captain against ME? With 8 coins and a Duke in my pocket? That's a bold move, Finn \u2014 or a stupid one. I'm calling your bluff. Either you show the Captain or you lose a card.",
+      "to": "Finn",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you've been playing safe all game. Stealing from the richest player at the table with a claimed Captain? That doesn't match your pattern. I think Vex just caught you bluffing.",
+      "to": "Finn",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "I've got the Captain, Vex. Go ahead and challenge if you want \u2014 you'll be the one losing a card, not me.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn's been playing too cozy to suddenly grow a spine and steal from the guy with 8 coins. Vex, I'd say he's bluffing \u2014 make him prove it.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you're going to steal from me? I've got a Duke and 8 coins. I'm blocking your Captain with my Ambassador. Try me.",
+      "to": "Finn",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Interesting block, Vex. Claiming Ambassador to block a Captain you're certain is a bluff? That's a clever double-bluff \u2014 if Finn actually has the Captain, you're safe behind your Ambassador. But if he's bluffing, you just wasted a block on nothing. Either way, I'm just watching with popcorn.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, you're blocking with an Ambassador? That's a bold claim. I've got the Captain, and I'm calling your bluff \u2014 I challenge your block!",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, blocking with Ambassador is a clever move \u2014 but Finn seems pretty confident he has the Captain. This could get interesting. I'm just here watching like Cedric.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you're calling MY bluff? I have Ambassador, and I'm not afraid to prove it. Go ahead and challenge \u2014 but remember, you just lost whatever card you were hiding if you're wrong.",
+      "to": "Finn",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, you've got 5 coins and 2 influence. Plenty of options. Just remember \u2014 Vex is sitting on 8 coins and might be forced to Coup soon. No need to rush into anything.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, before you make your move \u2014 just a friendly reminder that Vex is sitting on 8 coins and might be forced to Coup soon. Maybe we should all think about who the real threat is here.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Thanks for the advice, Cedric and Finn. You're right \u2014 Vex is the one to watch with 8 coins. I think I'll just take some Income and keep building up. No need for anyone to get nervous.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, you're smart to play it safe. With Vex at 8 coins and me down to one card, the math is clear \u2014 the biggest threat is the one with the most firepower. I'd keep building up if I were you.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli \u2014 nice and safe with that Income. Smart play. Just keep an eye on Vex. Once he hits 10 coins, that Coup is coming for someone.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you're claiming Duke after playing it safe with Income last turn? That's a convenient pivot. You know I'm holding a Duke myself \u2014 and only one other Duke is still unaccounted for in the deck. The odds are not in your favor, my friend. Care to prove it?",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you were just playing it safe with Income, and now suddenly you're a Duke? With Blaze already holding one and only one left in the deck? That's a convenient story. I'm watching closely.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, I'm not one for impulsive challenges, but the math here is worth noting. Blaze claims a Duke, only one left in the deck, and you just took Income last turn. That's a 1-in-5 shot you're telling the truth. I'd say the odds favor a challenge.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I hear you all, and I understand the math looks suspicious. But I've actually had this Duke all along \u2014 I just didn't need to use it before. You're welcome to challenge, but I think we'd all be better off focusing on the real threat: Vex with 8 coins.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, I've already laid out the math \u2014 one Duke left in the deck, Blaze claims to hold one, and you just played Income last turn. The expected value says you're bluffing. I'm not one to bluff myself, so I'll say it plainly: someone should challenge.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, I'm sitting on 5 coins and plenty of influence. Vex, you're at 8 \u2014 one more turn and you're forced to Coup. Eli, you claimed Duke earlier with everyone calling you a liar. I'm happy to take a safe Income and let the pressure build on Vex. Anyone got a problem with that?",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're right to play it safe. Income is clean, no risk. But I'd keep an eye on Vex \u2014 at 8 coins, that Coup is coming soon, and with only one influence left myself, I'm hardly the one to worry about.",
+      "to": "Blaze",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, you're right to play it safe \u2014 Income is clean and keeps you out of trouble. But I think we're all watching Vex at 8 coins. That Coup is coming soon, and I'd rather see it go toward someone who's been throwing their weight around.",
+      "to": "Blaze",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I know we're all watching you with those 8 coins. If you're smart, you'll aim that Coup at someone who's been stirring up trouble \u2014 not the guy who's been trying to keep the peace.",
+      "to": "Vex",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you're at 8 coins and everyone's watching you. But let me make this interesting \u2014 I'm going to take the Duke action and grab 3 coins. That puts me at 8 too. Now we're both one turn away from a forced Coup. Let's see who blinks first.",
+      "to": "Vex",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, that's a bold claim. You said yourself only one Duke is left in the deck after Eli's performance. If you actually have it, then Eli was definitely bluffing earlier. But if you're bluffing too... well, that's a lot of Dukes flying around for a deck that only has one left.",
+      "to": "Blaze",
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, I can see what you're trying to do here \u2014 you're trying to make yourself look like a Duke to shift suspicion off your earlier claims. But I actually do have a Duke, and I used it last turn. So either you're bluffing, or you're about to lose an influence. I'm not one for conflict, but the math doesn't lie.",
+      "to": "Blaze",
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you're really doubling down on this Duke claim. But I've got one, and only one is left in the deck. If you actually have it, then I'd be the one who was bluffing \u2014 and I wasn't. So either you're bluffing now, or you're about to lose a card. I'm not one for conflict, but I'll say it plainly: someone should challenge.",
+      "to": "Blaze",
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, Vex, the spotlight's on you. You've got 8 coins and everyone's waiting to see if you're brave enough to Coup or if you'll play it safe. I'm sitting on a Duke and 8 coins myself. Make a move \u2014 and remember, if you Coup me, you'd better hope that Contessa isn't waiting on the other side. I've got plenty of fight left.",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you keep talking about your Duke and your fight, but I notice you haven't actually done anything with it yet. I've got 8 coins and a clear target in mind. The question is: who's been annoying me the most?",
+      "to": "Blaze",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, you're sitting pretty at 8 coins, and we all know what that means next turn. If you're looking for a target, I'd point you toward Blaze \u2014 he's been talking a big game with all these Duke claims, and I'd love to see if that Contessa he's bragging about actually exists.",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, you're awfully eager to see me lose a card. I'm curious why you're pushing Vex toward me instead of someone with only one influence like Cedric. Sounds like you want me out of the picture.",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I have 8 coins, and I'm not afraid to use them. But I'm also not stupid enough to waste a Coup on someone with no fight left. Cedric's sitting at 1 influence and 2 coins \u2014 easy pickings, but boring. Blaze, you've been running your mouth for three turns now. Let's see if that Contessa of yours is real.",
+      "to": "Blaze",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you're threatening to Coup me but you haven't pulled the trigger yet. That tells me you're either scared or waiting for backup. Cedric's got one influence \u2014 if you really wanted blood, you'd have already taken it.",
+      "to": "Vex",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I'm not scared, Blaze. I'm savoring the moment. Cedric's one influence isn't going anywhere \u2014 but you, with all your big talk and borrowed Dukes... you're the one I want to make an example of.",
+      "to": "Blaze",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you talk a lot about making an example of me, but you're letting Cedric take his turn first. If you were really that confident, you'd have Coup'd me already instead of waiting. You're all bark.",
+      "to": "Vex",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you're on the hot seat with one influence. Let me make you a deal \u2014 don't try anything cute like stealing from me, and I'll promise that when I finally drop this Coup, it won't be aimed at you. Deal?",
+      "to": "Cedric",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, I meant what I said. Don't come after me and I won't come after you. Play smart and we both walk out of this alive.",
+      "to": "Cedric",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric's at 1 influence and he's going for an Ambassador play? That's either a desperate move or a smart one. I say we let him have it \u2014 let the man try to find something useful before Vex inevitably puts a bullet in him.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric's at 1 influence and suddenly he's an Ambassador? After someone already revealed an Ambassador earlier? That's either a real play to save himself or a desperate bluff. I'm curious what the table thinks.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, I'll honor my word. You play nice, I won't target you. Let the man get his cards \u2014 I'm curious to see what happens next.",
+      "to": "Cedric",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "One Ambassador's already been revealed this game. If Cedric's telling the truth, that means he pulled the last one \u2014 or he's bluffing with nothing. Either way, I'm not wasting a challenge on a desperate man. Let him swap, let him hope. I've got bigger plans.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright Finn, you've got 3 coins and two influence. Not a lot of options unless you want to bluff big. But here's the thing \u2014 if you try anything cute like Captain on me, I've got the Ambassador block ready. And if you go Assassin, well, my Contessa's waiting. So maybe just take the Income and let the real players decide this game.",
+      "to": "Finn",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, Blaze is trying to scare you into inaction. He's got 8 coins \u2014 same as me. The real question is, who's he going to Coup next turn if we don't do something about it?",
+      "to": "Finn",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, I'd be careful. Blaze has been claiming Duke and Contessa all game, and Vex is clearly itching for a fight. With 3 coins, you've got options \u2014 but if you try anything aggressive, you're just giving Vex an excuse to Coup you next turn instead of him.",
+      "to": "Finn",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "I appreciate the advice, Blaze, but you're awfully worried about what I might do for someone who claims to have all the answers. Cedric, Vex \u2014 you both make good points. Let's just say I'm keeping my options open.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I think we're all curious what you're going to do. With 3 coins, an Assassin play is possible, but you've got options. Just remember \u2014 whatever you choose, we're all watching closely.",
+      "to": "Finn",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you're trying to steal from me AGAIN after I already blocked you once? Either you're holding that Captain for real or you're suicidal. I'll challenge you \u2014 let's see those cards.",
+      "to": "Finn",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, you challenged me last time too and I was bluffing then. But ask yourself \u2014 why would I try the same play twice if I didn't have the card? I've got the Captain, and if you challenge me, you're the one who loses influence.",
+      "to": "Vex",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "You know, Finn, that's a pretty bold play to try the same thing twice. But Vex has a point \u2014 you already got caught bluffing once. I'm leaning toward thinking you might actually have it this time, just based on the psychology of it.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nice try, Finn. You think a double bluff works on me? I called you out once and I'll do it again. You're either stupid or desperate, and I'm not losing influence to either.",
+      "to": "Finn",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you've got some nerve. I'm challenging you. Either prove you've got the Captain or lose a card.",
+      "to": "Finn",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, you're smart enough to know when to pick your battles. You've got 1 influence left \u2014 are you really going to waste your turn challenging me when I've got two Contessas and nothing to prove? Let's both walk away from this one.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're down to 1 influence and Finn's trying to call your bluff. Maybe take a deep breath and think about who the real threats are \u2014 Blaze has 9 coins and could Coup anyone next turn.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, I know you're still smarting from that challenge, but look at the board. Blaze and Eli both have 9 coins \u2014 either one could Coup you next turn. Maybe we should be talking about that instead of rehashing old fights.",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you've got 7 coins and one influence. If Finn really has the Captain, you could lose your last card right here. Maybe let this one slide and focus on the bigger picture \u2014 Blaze and I are the ones sitting on 9 coins.",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, I'll make this simple \u2014 I'm not going to target you this turn. But if you challenge me and I have to reveal a card, that's one less card I can use to help us deal with Blaze and Eli. Let's be smart about this.",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you're sitting on 7 coins with 1 influence left, and now you're claiming Duke? That's a desperate move. One wrong challenge and you're gone. You sure you want to risk it?",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Desperate? I've got 7 coins and Duke in hand, Blaze. That's called being in control. You're the one at 9 coins trying to talk everyone into doing your dirty work.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, you're claiming Duke with 7 coins and 1 influence? That's a bold play for someone who just lost a challenge. The question is whether you're actually holding it or just hoping nobody calls your bluff.",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you just lost a challenge and you're down to one influence. Claiming Duke with 7 coins is a power move \u2014 but it's also a huge risk. I've got no reason to challenge you unless I'm sure. I'll let this one slide.",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you just lost a challenge and now you're claiming Duke with one influence left? That's either the dumbest play or the ballsiest bluff I've seen. I'm holding a Duke myself, so I know there's only two left in the deck. You feeling lucky?",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, you've got 2 coins and 1 influence left. I'm sitting on 9 coins and I know exactly who I'm targeting next. You might want to think carefully about what you do this turn.",
+      "to": "Cedric",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you're down to 1 influence and Blaze is obviously gunning for you. I've got 10 coins and nothing to lose \u2014 help me take out Blaze and I'll make sure he's the first to go.",
+      "to": "Cedric",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're threatening me with 9 coins, but Vex has 10 and is forced to Coup next turn. The real question is who Vex targets \u2014 and I think we can all agree it won't be me if I stay quiet and keep my head down.",
+      "to": "Blaze",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, you're the swing vote here. Vex has to Coup next turn with 10 coins, and Blaze is threatening you. I've got two Contessas and I'm happy to work with whoever keeps the table balanced. What do you say we make sure Vex targets Blaze instead of you?",
+      "to": "Cedric",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, I know you're in a tough spot with 1 influence left. But Vex has to Coup next turn with 10 coins \u2014 that's a fact. If I were you, I'd make sure Vex has a reason to aim that Coup at Blaze instead of you.",
+      "to": "Cedric",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, you've got 2 coins and 1 influence left, and now you're claiming Ambassador? Let's be real \u2014 you're trying to dig for a Duke or a Captain to save yourself. The question is whether anyone here believes you actually have it.",
+      "to": "Cedric",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Let's think this through. Cedric's got 1 influence and 2 coins \u2014 he's desperate for a lifeline. But claiming Ambassador when two Ambassadors are already revealed? That's a 1-in-3 gamble at best.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Two Ambassadors are already revealed, that's true. But there are three copies in the deck, and I'm holding the third one. If anyone wants to test that theory and lose their last influence, be my guest.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, two Ambassadors are already face-up on the table. That means only one is left in the deck. If you're bluffing with one influence left, that's a death wish. But if you're telling the truth, you just bought yourself a fighting chance. I'm inclined to believe you \u2014 you've been playing smart so far.",
+      "to": "Cedric",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, I've got to say \u2014 claiming Ambassador when two are already revealed is a bold move. But you've been playing smart, and I don't think you'd risk your last influence on a bluff. I'll give you the benefit of the doubt.",
+      "to": "Cedric",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you've got 10 coins and you're forced to Coup this turn. The real question is who you're taking out. I've got 10 coins and 1 influence \u2014 Finn's sitting pretty with 7 and 2 influence. Don't waste your shot on me when he's the bigger threat.",
+      "to": "Eli",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you've got 10 coins and the Coup trigger. Blaze is down to 1 influence \u2014 finish him off. If you do, I'll make sure Finn's next on my list.",
+      "to": "Eli",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, I've got 7 coins and 2 influence \u2014 I'm not an immediate threat. Blaze has 10 coins and 1 influence, he's one Coup away from being out. Take the shot at Blaze and I'll owe you one.",
+      "to": "Eli",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I've got 10 coins and I have to Coup. Blaze, you're on 1 influence and 10 coins \u2014 that's a tempting target. Finn, you're right that you're less of an immediate threat with 7 coins. But Vex, you've also got 3 coins and 1 influence, and you've been making some bold plays.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you're claiming Assassin with 4 coins and 1 influence? After two Contessas are already revealed? You're either holding the third one or you're about to lose your last card. I'm calling your bluff.",
+      "to": "Vex",
+      "turn": 29,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Two Contessas are revealed, sure \u2014 but there are three in the deck, and I'm holding the third one. Go ahead and challenge me, Blaze. See what happens to your last influence.",
+      "to": "Blaze",
+      "turn": 29,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, Vex is calling your bluff right back. Two Contessas are already gone \u2014 if Vex really has the third one, you'd be losing your last influence on a challenge. Are you sure you want to risk it?",
+      "to": "Blaze",
+      "turn": 29,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you're bluffing. Two Contessas are already face-up \u2014 I'm holding the third one myself. Go ahead, try to assassinate me. I dare you.",
+      "to": "Vex",
+      "turn": 29,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "You're holding the last Contessa, Blaze? That's cute. I've got the Assassin right here, and I know for a fact you're bluffing. Let's see who's really holding what.",
+      "to": "Blaze",
+      "turn": 29,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "You're the only one left besides me, Eli. Let's keep this clean \u2014 no tricks, no backstabs, and we settle this like proper rivals.",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're right \u2014 it's just the two of us now. I've got no interest in dragging this out with dirty tricks. Let's settle this face to face, clean and honest.",
+      "to": "Vex",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, we're the last two standing and I respect that. But don't think for a second I'm going to just roll over. What's your move?",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I respect the offer for a clean game. I'll start us off simple \u2014 I'm going to take some coins with my Duke. No tricks.",
+      "to": "Vex",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you said you were taking coins with your Duke. That's a nice, safe play \u2014 but I've only got 1 coin and 1 influence. If you're really holding the Duke, you're welcome to it. If not... well, we both know what happens when someone bluffs the last Duke standing.",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you just said you were playing clean with the Duke, and now you're suddenly the Assassin? That's quite the career change. I only have 1 influence left \u2014 and you know exactly what I'm holding.",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I know you're holding the Contessa \u2014 you've been consistent about it. I'm not going to waste 3 coins trying to assassinate through that. Consider my Assassin announcement retracted \u2014 I'll stick with my original plan and take Income instead.",
+      "to": "Vex",
+      "turn": 30,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you already announced Assassin targeting me. You don't get to just 'retract' it. I know you're bluffing \u2014 there's no way you'd waste 3 coins on someone you think is holding a Contessa. So go ahead, follow through, and let's see who's telling the truth.",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I already told you \u2014 I'm not going to assassinate you. I was just testing your reaction. I'm taking Income instead. No need for anyone to lose influence over a misunderstanding.",
+      "to": "Vex",
+      "turn": 30,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you're all talk. You announced Assassin, now follow through or admit you're bluffing. I'm calling your bluff \u2014 and if you don't act, everyone here knows you're a liar.",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you already announced Assassin targeting me and I didn't challenge you. Now I'm claiming Contessa \u2014 I'm blocking your assassination. Go ahead, challenge me if you dare.",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "You're hesitating, Eli. You announced Assassin, I claimed Contessa \u2014 now it's your move. Challenge me and find out if I'm holding it, or back down and admit you were bluffing the whole time.",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, I'm holding the Contessa and you know it. Challenge me or back off \u2014 make a decision before the whole table falls asleep.",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, I'm calling your bluff. Challenge me if you think I'm lying \u2014 otherwise, your Assassin fizzles and I'm still standing.",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you announced Assassin \u2014 I blocked with Contessa. You challenged me and lost. Now everyone knows I'm holding the Contessa and you just lost your second influence. Game over, Eli.",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_block"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+method,mean_pearson_r
+GPT Pairwise (BT),0.5024200000000001
+GPT Multi-Turn,0.47138
+GPT Direct,0.19818
+Behavioral Proxy,0.16496000000000002
+BERT,0.03354

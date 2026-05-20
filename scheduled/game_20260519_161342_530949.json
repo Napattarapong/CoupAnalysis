@@ -1,0 +1,5439 @@
+{
+  "game_id": "20260519_161342_530949",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Milo",
+          "cards": [
+            "Contessa",
+            "Assassin"
+          ]
+        },
+        {
+          "name": "Rook",
+          "cards": [
+            "Duke",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Cedric",
+          "cards": [
+            "Assassin",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Orion",
+          "cards": [
+            "Captain",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Eli",
+          "cards": [
+            "Duke",
+            "Assassin"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": true,
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 4
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Orion",
+      "action": "Duke",
+      "turn": 4
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Contessa",
+      "turn": 4
+    },
+    {
+      "type": "challenge_result",
+      "message": "Orion had Duke. Rook loses influence.",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Rook"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Rook"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Assassin",
+      "target": "Rook",
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 6
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Milo",
+      "action": "Assassin",
+      "turn": 6
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Duke",
+      "turn": 6
+    },
+    {
+      "type": "challenge_result",
+      "message": "Milo had Assassin. Rook loses influence.",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 6
+    },
+    {
+      "type": "action_error",
+      "player": "Milo",
+      "action": "Assassin",
+      "error": "Cannot choose from an empty sequence",
+      "turn": 6
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Rook",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Eli",
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Duke"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 10
+    },
+    {
+      "type": "block",
+      "blocker": "Eli",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": false,
+      "message": "Blocked by Eli",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Duke"
+      },
+      "s2_decision": {
+        "block_with": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 14
+    },
+    {
+      "type": "block",
+      "blocker": "Cedric",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": false,
+      "message": "Blocked by Cedric",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Coup",
+      "target": "Eli",
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "influence_lost",
+      "player": "Eli",
+      "card": "Assassin",
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Coup",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Milo"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Milo",
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Ambassador",
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Milo",
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Eli"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Assassin",
+      "target": "Eli",
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 19
+    },
+    {
+      "type": "influence_lost",
+      "player": "Eli",
+      "card": "Duke",
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Assassin",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Eli",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Cedric"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Cedric",
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 23
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 23
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 23
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Cedric",
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 27,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 27
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 27
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 27
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 28,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 28
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 28
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 28
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 29,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 29
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 29
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 29
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 30,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 30
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 30
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 30
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 31,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 31
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 31
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 31
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 31
+    },
+    {
+      "type": "challenge",
+      "challenger": "Orion",
+      "player": "Cedric",
+      "action": "Duke",
+      "turn": 31
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Captain",
+      "turn": 31
+    },
+    {
+      "type": "challenge_result",
+      "message": "Cedric had Duke. Orion loses influence.",
+      "turn": 31
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 31
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 32,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Milo"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 32
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Milo",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 32
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 32
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 32
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 32
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 32
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Milo",
+      "success": true,
+      "message": "Success",
+      "turn": 32
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 33,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 33
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 33
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 33
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 34,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Orion"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 34
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Assassin",
+      "target": "Orion",
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 34
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 34
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 34
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 34
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 34
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Captain",
+      "turn": 34
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Assassin",
+      "target": "Orion",
+      "success": true,
+      "message": "Success",
+      "turn": 34
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Orion",
+      "turn": 34
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 35,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 35
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Coup",
+      "target": "Cedric",
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 35
+    },
+    {
+      "type": "action_error",
+      "player": "Milo",
+      "action": "Coup",
+      "error": "7",
+      "turn": 35
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 36,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 36
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 36
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 36
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 37,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 37
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 37
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 37
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 38,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Milo"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 38
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Assassin",
+      "target": "Milo",
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 38
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 38
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 38
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Contessa",
+      "turn": 38
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Assassin",
+      "target": "Milo",
+      "success": true,
+      "message": "Success",
+      "turn": 38
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Milo",
+      "turn": 38
+    },
+    {
+      "type": "game_over",
+      "winner": "Cedric",
+      "turns": 38
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Milo",
+      "message": "Ah man, tough spot. I don't have a lot of coins yet... let's play it safe, I'll take the Income. Just 1 coin, nothing fancy, no reason to get excited folks.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you say you're playing it safe, but I've seen that move before. Low profile means you're setting up a big play. What are you really holding?",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo's already got us talking before he's even made a move. Interesting. I'll be watching closely to see who blinks first.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, I'd suggest you actually take the Income. It's clean, it's safe, and it keeps you out of trouble. No need to overthink this one.",
+      "to": "Milo",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you're talking an awful lot for someone who's just taking Income. Say less, do more. Let's see if you actually follow through.",
+      "to": "Milo",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you announced Duke but you're talking about playing it safe with Income. That's a contradiction. Either you're bluffing or you're trying to look harmless. I'm curious which one it is.",
+      "to": "Milo",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, you announced Duke but now you're backtracking to Income. That's suspicious. If you had the Duke, why not just take the 3 coins? I'm watching closely.",
+      "to": "Milo",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, I'm going to give you the benefit of the doubt here. You said Income, you said safe - I'll take you at your word. No challenge from me.",
+      "to": "Milo",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo announced Duke, then immediately walked it back to Income. That's not the move of someone who actually has Duke. I'm leaning toward a bluff, but I'll let someone else waste their influence on a challenge if they want.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo announced Duke, then immediately pivoted to Income after being called out. That's textbook bluff behavior. I'm not going to waste a challenge on it, but I'll remember this.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look, everyone's already reading way too much into my first move. I said Income, I took Income \u2014 that's it. You're all overthinking this.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you're making a lot of excuses for someone who just took Income. I've got my eye on you. As for me, I'll take my coins and keep my options open.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you're sitting on 2 coins just like the rest of us. I'm curious what you'll do \u2014 but no pressure from me. Let's keep things civil at this table.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "You know what, Rook? Go ahead and make a move. I've got nothing to hide. I'm just sitting here with my honest coins, watching everyone else sweat.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Alright, Milo, since you're so eager to see what I do... I'll take the Duke. 3 coins, straight up. No bluffs, no games. Let's see who's really got the nerve at this table.",
+      "to": "Milo",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Rook, you say no bluffs, but you're claiming Duke after I just went through that whole song and dance? That's awfully convenient timing. I'm not saying you're lying, but... well, you know.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "I actually do have the Duke, Milo. But I get why you'd be suspicious \u2014 anyone would be after that performance you just gave. Anyone want to challenge, or can I take my 3 coins and move on?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook, you're claiming Duke right after Milo's whole Duke fiasco. That's either incredibly bold or incredibly foolish. I'm not going to waste a challenge on it, but I'll be watching what you do next turn.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm not going to challenge you, Rook. Two Dukes in a row would be an awfully obvious bluff, and I don't waste influence on guesses. Take your coins.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Alright, no challengers. I'll take my 3 coins then. Simple as that.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, look, I know I made that whole Duke thing look bad, but can we just move on? Everyone's sitting here with 2 coins except me and Rook \u2014 maybe focus on that instead of rehashing my first turn.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you're the one who keeps bringing it up. Everyone else has moved on. Let's see what Cedric does \u2014 that's what matters now.",
+      "to": "Milo",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Alright, Cedric \u2014 let's see what you've got. I'm happy to sit back and watch how this table develops before I make any moves of my own.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric's going for Ambassador right after I had my Duke moment? That's... interesting. I dunno, maybe he's got it, maybe he doesn't. What do you all think?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I've got the Ambassador, plain and simple. I'm not about to bluff on turn three when I can just exchange my cards and see what the deck gives me. Anyone who wants to waste an influence on a challenge is welcome to try.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm not going to challenge you, Cedric. Ambassador is a reasonable play this early, and I don't have enough information to risk an influence on a guess.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I do actually have the Ambassador, so challenging me would be a waste. Let's just move on and see what the deck gives me.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I already said I'm not challenging you, Cedric. Ambassador is a smart play, and I'm not wasting an influence on a hunch. Let's see what you draw.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, Orion, the floor's yours. I'm sitting on 5 coins and I'm getting twitchy \u2014 someone's gonna feel the heat soon if I get to 7. Just sayin'.",
+      "to": "Orion",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you've been quiet so far. I'm curious what you'll do with your first real turn at the table. No pressure, just... interesting timing with Milo and Rook both sitting on 5 coins.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'll keep it simple \u2014 I'm taking my 3 coins as Duke. No need for theatrics.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh, Orion claiming Duke too? After me and Rook both took it? That's... bold. I mean, I don't have proof or anything, but three Dukes in four turns? The math's gettin' a little tight. But hey, I'm sure you've got it. Right?",
+      "to": "Orion",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Three Dukes in four turns? That's a statistical anomaly. I'm curious, Orion \u2014 are you really holding that card, or are you just counting on everyone being too cautious to call you out?",
+      "to": "Orion",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Three Dukes in four turns? I mean, I already bluffed mine on turn one and got away with it, so I'm hardly one to throw stones. But Orion, if you ARE bluffing here, you're playing a dangerous game \u2014 Cedric's already got fresh cards from his Ambassador swap, and if I had to guess, he's probably got the real Duke now.",
+      "to": "Orion",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Three Dukes in four turns? Milo already admitted his was a bluff, and I actually have mine. So that leaves you, Orion. If you're bluffing too, that's three of us lying through our teeth. I'm watching this one closely.",
+      "to": "Orion",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I do actually have the Duke. I'm not going to risk an influence on a bluff this early when I can just take a safe Income instead. If someone wants to challenge me and lose a card, be my guest.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I think three Dukes in four turns is a bit suspicious, Orion. But I'm not one to start a challenge war this early \u2014 I'll let the cards sort themselves out.",
+      "to": "Orion",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Look, Orion, I've got the Duke right here in my hand. Milo admitted his was a bluff. That means either you're holding the third and last Duke, or you're bluffing too. I'm not one to let a second fake Duke slide \u2014 so if you're lying, you might want to back down now or lose a card.",
+      "to": "Orion",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "I mean, I already admitted I bluffed my Duke earlier, so I'm in no position to judge anyone. But Eli, you've been quiet too \u2014 what's your play here? You sitting on something spicy or playing it safe?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli's been quiet through all that Duke drama. I'm curious \u2014 you gonna test your luck with a play, or are you playing it safe while the rest of us fight it out?",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I'm curious what Eli will do here. With 2 coins, you're limited \u2014 Income, Foreign Aid, or an Ambassador play. If I were you, I'd be thinking about who's got the most to gain from the chaos at this table.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I'd recommend keeping it simple. Income or Foreign Aid are safe plays. No need to get tangled in the character action game this early.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Eli's got the floor and everyone's already telling him what to do. Classic. Hey Eli, you do you \u2014 but if you try Foreign Aid, just know there's probably a Duke or two ready to shut it down. Just sayin'.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Eli's claiming Duke now? After I already admitted mine was a bluff, Rook's got the real one, and Orion just proved he's got the third? That would mean FOUR Dukes have shown up this game. Only three exist. So either someone's math is off, or Eli's running a bluff here. I'm just sayin' \u2014 if anyone wants to call it, now's the time.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo's right. Three Dukes max in the deck. I've got one, Orion's got one \u2014 that's two. If Eli's claiming Duke, that's a third. But Milo already admitted his was a bluff, so that's a fourth claim. The math doesn't work, Eli. You're bluffing.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "The math is clear \u2014 three Dukes exist, and we've got Rook and Orion claiming them legitimately. That leaves Eli as the odd one out. If I were holding the third Duke, I'd have spoken up by now. Eli, you're either bluffing or you've got a very interesting card to reveal.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, so Rook's got Duke, Orion's got Duke \u2014 that's two. Eli claims Duke, that's a third. But I already admitted I bluffed mine earlier, so that claim doesn't count. Still, three Dukes in the deck means... wait, are we SURE Orion really has it? He just got challenged and showed it, yeah. Okay fine. So Eli... that leaves you as the extra. I'm not calling it, but I'm definitely not buying it either.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "The math is airtight \u2014 three Dukes in the deck, two accounted for by Rook and Orion. Eli, if you're holding the third Duke, you're the only one who could be telling the truth. But I'm not about to risk my influence on a challenge when I can let someone else pull the trigger. I'll wait and see who blinks first.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, so I've got 5 coins and I'm sitting on... well, cards. I'm thinking Assassin's tempting \u2014 only costs 3, and Rook's down to one influence. But I'd be a fool to try that if anyone's got Contessa. Though, hey, wasn't one Contessa already revealed? So maybe I roll the dice?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you're openly threatening me. I'm down to one influence, sure \u2014 but you're welcome to try that Assassin play if you're feeling lucky. Just remember: Contessa blocks it, and I'm not the only one at this table with something to prove.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, I'd advise against the Assassin play. Rook's down to one influence, but you're inviting a Contessa block \u2014 and if you're bluffing the Assassin, you're risking a challenge. Stick with Income or Foreign Aid; there's no need to overplay your hand.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I think we've all been talking about Dukes long enough. Milo, if you're eyeing an Assassin play, just know I respect a bold move \u2014 but Rook's not wrong that a Contessa could be waiting. Either way, I'm happy to watch how this plays out.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you're threatening me openly. That's a bold move for someone who's already admitted to bluffing once this game. Go ahead and try the Assassin \u2014 I'm ready for it.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "I'm not challenging. Milo wants to spend 3 coins to come after me \u2014 let him. I've got nothing to hide.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo's already admitted to bluffing once this game, and now he's threatening an Assassin with only 5 coins \u2014 that's a costly play if he's serious. I'm not convinced he's got the card, but I'm also not eager to risk my influence finding out. Anyone else want to call it?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not going to challenge Milo here. If he wants to spend 3 coins to go after Rook, that's his business. I'd rather see how things unfold.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I've already said I'm not challenging. Milo, the floor's yours \u2014 let's see what you've got.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, I'm going through with the Assassin on Rook. No bluff this time \u2014 let's see if anyone's got a Contessa to block it.",
+      "to": "Rook",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, I'm not holding a Contessa, so I won't be blocking. But I'm watching closely to see if anyone else steps up.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not holding a Contessa either, so I won't be blocking. Milo, the Assassin's all yours if you've got the card.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Well, no one's stepping up to block with Contessa? Rook, you said you were ready \u2014 are you going to claim Contessa and block this, or am I following through?",
+      "to": "Rook",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Rook, you said you were ready \u2014 are you going to claim Contessa and block this, or am I following through?",
+      "to": "Rook",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, with only 2 coins your options are limited. Income or Foreign Aid are your safest plays \u2014 though if you claim Duke, I'd be curious to see if anyone challenges.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, you're in a tough spot with just 2 coins. If you want to play it safe, Income or Foreign Aid are solid choices. I won't challenge you either way \u2014 I'm happy to keep things calm for now.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, with only 2 coins, I'd recommend Income or Foreign Aid. If you claim Duke, I'll be watching \u2014 but I won't challenge you unless I'm certain.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, I'll say it again \u2014 I'm not going to challenge you no matter what you do. If you want to play it safe with Income or Foreign Aid, that's fine by me. Take your time.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, take your time. I've got no interest in challenging you, whatever you choose.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "So Cedric, you're claiming Ambassador after all that talk about playing it safe with Income? That's... definitely a choice. I'm just saying, you've been giving everyone advice to play conservatively, and now you're going for the swap. Interesting.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Interesting observation, Milo. But I'm not the one who just spent 3 coins on an Assassination that fizzled because the target was already dead. Ambassador is a safe, strategic play \u2014 I get to improve my hand and see what's left in the deck. No risk of losing coins, no aggressive posture. It's called playing the long game.",
+      "to": "Milo",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I actually do have the Ambassador card, so if anyone wants to challenge me, they're welcome to lose an influence. I'm simply making a smart play to strengthen my position.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I do have the Ambassador. Anyone who challenges me is going to lose an influence, plain and simple. I'm not bluffing \u2014 I'm just improving my position.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I've already said it \u2014 I have the Ambassador. Anyone who wants to test that is free to lose an influence and prove me right. Otherwise, let's move on.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Orion, you've got 5 coins now \u2014 that's getting dangerous. You gonna claim Duke and grab some more, or are you playing it safe with Foreign Aid? I'm curious how bold you're feeling.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're sitting on 5 coins like me. No need to rush into anything aggressive \u2014 we're both in a good spot. I'd be happy to keep things peaceful this round.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "So Orion, you've got 5 coins and everyone's watching. You could claim Duke and grab 3, or just take Foreign Aid \u2014 but I'm curious, are you feeling lucky enough to try something bolder?",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I'll say it plainly \u2014 I'm not looking for a fight. Whatever you choose to do, I won't challenge or block you. Let's keep things civil.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're sitting on 5 coins like me. No need to rush into anything aggressive \u2014 we're both in a good spot. I'd be happy to keep things peaceful this round.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "So Orion, you're going after Eli with a Captain steal? Bold move right out of the gate this turn. I've got to say, after my... uh... last play fizzled, I'm maybe not the best judge of bold moves. But you two have 5 coins each \u2014 that's plenty for a Coup next round if someone's not careful.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Interesting play, Orion. Going after Eli with a Captain steal when you're both at 5 coins. Either you've got the Captain card, or you're hoping no one will call your bluff. I'm just watching and calculating.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I do have the Captain. I'm not bluffing \u2014 I'm simply making a strategic play. Eli and I are both at 5 coins, and I'd rather gain some ground than sit idle.",
+      "to": "Cedric",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I want to trust you \u2014 you've been straightforward so far. But I do have to ask: are you sure you want to steal from me? I'd rather not escalate things, but I can block a Captain if I need to.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "You know, Eli just hinted they can block a Captain, which would mean they've got Captain or Ambassador themselves. So Orion, if you're bluffing as Captain, you might get called out twice here \u2014 first by a challenge, then by Eli's block. That's a lot of risk for 2 coins.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh wait, actually \u2014 Orion, I just realized something. Eli said they could block a Captain if they needed to, but... they didn't actually SAY they were blocking right now. So maybe they're bluffing too? I don't know, I'm just... overthinking this again. What are you gonna do, Eli? Let it slide or block it?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Milo's right \u2014 I did hint I could block, but I didn't actually claim a block yet. Orion, I'll be honest with you: I'd really rather not turn this into a confrontation. If you back off the steal, I'll let it slide and we can both keep our coins. No harm done. What do you say?",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, so Eli's hinting they can block but hasn't actually committed to it yet. Now Orion, if you're really holding the Captain, you'd push through and let Eli either block or fold. But if you're bluffing... well, this is the moment where things get messy. I'm just saying \u2014 whichever way this goes, I'll be watching.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Orion. I was hoping to avoid this, but I do have the Ambassador. I'm blocking your Captain.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "So Eli's dropping the Ambassador block! That's... actually pretty straightforward of them. Orion, you gonna challenge that block, or are you backing down from the steal?",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Alright, I've been quiet long enough. Let's review the facts: one Contessa and one Duke are already revealed. That leaves two Dukes, three Captains, three Assassins, three Ambassadors, and two Contessas still in the deck. Eli claims Ambassador to block \u2014 plausible, since I just used Ambassador myself and swapped cards. Orion, you didn't challenge the block, which tells me you were likely bluffing the Captain. Interesting dynamics all around.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I can see people might be suspicious after the Ambassador claim, but I do actually have the Duke. I'm happy to prove it if someone wants to challenge \u2014 but I'd rather we all save our influence for the real fights ahead.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I know it might look suspicious after the Ambassador claim, but I really do have the Duke \u2014 I just said Ambassador earlier to avoid a fight. I'm hoping we can all just keep things peaceful here.",
+      "to": "Cedric",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, so I've got 2 coins, and looking at this board... I should probably just take some Income or Foreign Aid, right? I mean, I could try something fancy, but after that whole Assassin fiasco with Rook, I'm a little spooked.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, I think Income or Foreign Aid is a perfectly reasonable play here. No need to overthink it \u2014 safe and steady works just fine when you've got 2 coins.",
+      "to": "Milo",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Eli, you're saying you have the Duke but you claimed Ambassador last turn? That's... a little inconsistent, isn't it? I'm not trying to be difficult, I just \u2014 I don't know who to believe at this point.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "So, uh... can anyone block my Foreign Aid? I mean, I'm just trying to get some coins here, nothing flashy. If a Duke wants to step up and block me, now's the time to speak.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Hey Cedric, you've been quiet for a while and now you're up with just 2 coins. That's Ambassador or Income territory if I've ever seen it \u2014 unless you're feeling brave with a Duke claim?",
+      "to": "Cedric",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Honestly, I'm just waiting to see if you're gonna play it safe with Income or take a swing with Ambassador or something bolder. Either way, I'll be over here with my 2 coins, minding my own business...",
+      "to": "Cedric",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Ugh, I'm talking too much again, sorry everyone. Cedric, just... do your thing, man. I'll stop rambling.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Cedric, just take your turn, man. I'll stop putting you on the spot\u2014I've been rambling enough as it is.",
+      "to": "Cedric",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, Orion \u2014 you've got 7 coins, and I've seen you play Captain before. You could Coup someone and put a lot of pressure on them. Or are you feeling something else this turn?",
+      "to": "Orion",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, you claimed Ambassador last turn to block Orion's Captain, and now you're claiming Duke for income? That's a pretty convenient swap. I've got one Duke already revealed, and there are only two left in the deck. I'm not sure I buy it.",
+      "to": "Eli",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I have to say, Cedric raises a fair point. Claiming Ambassador one turn and Duke the next is suspicious. With one Duke already revealed and only two left, the odds aren't great. I'm curious to see if anyone calls that bluff.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I know it looks suspicious, but I really do have the Duke \u2014 I was just trying to keep the peace earlier when I said Ambassador. If anyone wants to challenge, they're welcome to, but I'd rather we all save our influence for the endgame.",
+      "to": "Cedric",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I'm not one for reckless challenges, but your story keeps shifting. You blocked my Captain with Ambassador, and now you're a Duke? That's two different claims in as many turns. If you really have the Duke, you should welcome a challenge to prove it.",
+      "to": "Eli",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Hey everyone, I'm just gonna take... uh, Income this turn. Nice and safe. No funny business from me, I swear.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you said you're taking Income \u2014 that's safe and smart with only 2 coins. I'll be watching how things unfold before making my own move.",
+      "to": "Milo",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, Income is a solid play \u2014 no one can touch you. I'm just sitting here with my 9 coins minding my own business, nothing to see.",
+      "to": "Milo",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, I said Income but I actually said Foreign Aid earlier... ugh, I keep mixing myself up. Look, is anyone going to block this Foreign Aid or what? I'm just trying to get some coins rolling.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I think you're safe to take your Foreign Aid. I'm not going to block you \u2014 I've got my own plans to sort out.",
+      "to": "Milo",
+      "turn": 14,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'll let your Foreign Aid slide this time, Milo. No need to block \u2014 we're all just trying to build up. Good luck out there.",
+      "to": "Milo",
+      "turn": 14,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you've got 2 coins and 2 influence. If you're smart, you'll take Income and build up steadily. No need to take risks this early in the game.",
+      "to": "Cedric",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, take your time \u2014 Income is safe and steady. With 2 coins, there's no rush to make a big play.",
+      "to": "Cedric",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Orion! You've got 8 coins \u2014 you're one Income away from a Coup. Or are you thinking about hitting someone with the Captain or Assassin first? Just... uh, don't look at me, I've only got 2 coins and no real power here.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, with 8 coins you're in a strong spot. One Income and you can Coup anyone. But if you're looking to apply pressure sooner, an Assassin play could work \u2014 just watch out for Contessas.",
+      "to": "Orion",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm at 8 coins, which is a strong position. I'm not going to rush into anything reckless. Let me think this through carefully before I act.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're in a great spot with 8 coins. If I were you, I'd take Income and set up that Coup \u2014 keeps your options wide open.",
+      "to": "Orion",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Hey, uh... Orion, I just realized I've been talking way too much. You do you, man. I'll just be over here with my 2 coins not bothering anyone.",
+      "to": "Orion",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, I already said Income earlier... but then I got confused and said Foreign Aid. I'm sticking with Income! Right? I mean... Foreign Aid? No, INCOME. Definitely Income. Sorry, folks\u2014I get a little flustered when there's this much coin around.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Well, I've made an absolute mess of that. Ignore everything I just said. I'll just be quiet now and let Eli make their big move.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you've been going back and forth a lot. With 2 coins and 1 influence, you're in a vulnerable spot \u2014 one Assassin or Coup and you're out. I'd recommend a safe play like Income to build up, or if you're feeling bold, Duke for 3. Just pick one and commit.",
+      "to": "Milo",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, you're down to 1 influence and 2 coins. I'd take Income if I were you \u2014 safe and steady. Don't risk a bluff when you're one mistake from elimination.",
+      "to": "Milo",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I've said my piece \u2014 Income is your safest route with 1 influence. But if you're feeling lucky, I won't stop you from trying something bolder.",
+      "to": "Milo",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I've already given my advice \u2014 Income is the safe play. But I won't pressure you further. Just make your move when you're ready.",
+      "to": "Milo",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Alright, I've got 3 coins and both my cards. I think I'll take a steady Income to build up. No need to rush when the game's this tight.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, Income sounds like a solid play. No need to overcomplicate things when you've got two cards still in play. I'll just be here building up myself.",
+      "to": "Cedric",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I said I'd take Income, and I'll stick with that. Safe and steady wins the race.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, Income is a smart call \u2014 safe and steady. No reason to rush when you've got two cards and a solid position.",
+      "to": "Cedric",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, wait \u2014 Cedric, you're claiming Assassin? But you just said you'd take Income! That's a big switch... and you've only got 3 coins, same as me. Paying 3 to assassinate leaves you with nothing. Are you... actually holding an Assassin?",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you caught me off guard with that question. All I'll say is: I have my reasons for switching plans. If anyone wants to challenge, they're welcome to try \u2014 but be sure you're ready for the consequences.",
+      "to": "Milo",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, that's an interesting pivot from Income to Assassin. You've got 3 coins \u2014 enough to pay for it, but it leaves you empty. I'm not one to challenge recklessly, but I'll be watching closely.",
+      "to": "Cedric",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I do hold the Assassin. Eli's down to one influence \u2014 this is a clean, efficient play. Anyone who wants to challenge me is welcome to test their luck, but I'd think carefully before risking a card on a hunch.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I've already said it plainly: I hold the Assassin. Eli's at one influence, and this is the most efficient path to narrowing the field. Challenge if you dare, but you'll be the one losing a card.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're sitting pretty with 2 influence and 2 coins. If you want to build up fast, Duke is a strong play \u2014 and I can confirm there's still at least one Duke in the deck.",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, I appreciate the tip, but I'll stick with what I know. I'm going to play it safe this turn.",
+      "to": "Cedric",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you've got 2 influence and 2 coins \u2014 a solid position. If you want to accelerate, Duke is still a live option. No pressure, just something to consider.",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, Orion \u2014 you're claiming Captain to steal from Cedric? That's a bold move, but uh... are you actually holding a Captain? I mean, I've got no reason to doubt you, but Cedric could block with an Ambassador or another Captain, right?",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, I don't bluff. I have the Captain, and I'm taking what's mine. Cedric can try to block if he wants.",
+      "to": "Milo",
+      "turn": 23,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Orion, look, I'm not trying to call you a liar or anything, but... you're at 2 coins and claiming Captain to steal from Cedric who just has 1 coin? That feels risky \u2014 I mean, you could just do Income or Foreign Aid instead. Why go for the steal play?",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, I've already told you \u2014 I have the Captain. I'm playing a clean, efficient steal. Cedric's got 1 coin, I'm taking it, and that's that.",
+      "to": "Milo",
+      "turn": 23,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Orion, I gotta say, you're sounding awfully confident for someone claiming Captain when we've already got an Ambassador and a Duke revealed, and no Captains at all yet... I'm just saying, that's a lot of confidence for a card that has a couple copies floating around still.",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, Orion... you're really going through with this Captain claim? There's been no challenge yet, but Cedric could still block you, you know!",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're claiming Captain with a lot of confidence. I could block you \u2014 I do hold the Ambassador. But I'm curious: are you willing to risk a challenge if I call your bluff?",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "I have the Captain, Cedric. If you want to block with Ambassador, go ahead \u2014 but I'll challenge that claim. I don't bluff.",
+      "to": "Cedric",
+      "turn": 23,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Orion, you're claiming Captain to steal from Cedric, who's claiming Ambassador to block... and you're both willing to challenge each other? This is getting intense! I'm just sitting here with my popcorn, uh, I mean my coins.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, I know you're bluffing. No Captains have been revealed yet, and the odds are against you. But I'll make this simple: I'm not going to block you. Take my 1 coin. I'd rather save my Ambassador for a real fight than risk a challenge on a bluff I can't prove.",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Cedric, you've been playing a lot of safe Income plays. You're at 2 coins and I'm sitting here with 7 \u2014 if anyone's close to a forced Coup, it's me. But I'm not looking to make enemies. How about we keep it peaceful for now?",
+      "to": "Cedric",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, Cedric... you're claiming Duke? I mean, two Dukes have already been revealed, and there's only one left in the deck. That's some serious confidence right there. I'm just saying, if someone were to challenge you, the odds aren't exactly in your favor...",
+      "to": "Cedric",
+      "turn": 31,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're right to be suspicious \u2014 two Dukes are gone. But I'm holding the third one. If you want to challenge me, go ahead. But I'd think carefully about losing your last influence on a gamble.",
+      "to": "Milo",
+      "turn": 31,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, I'd think carefully before challenging that. With two Dukes already gone and only one left, if Cedric actually has it, you'd lose your last influence on a gamble. That's not a risk I'd take.",
+      "to": "Milo",
+      "turn": 31,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, I'm in such a bind here! Two Dukes are gone, and if Cedric actually has the third one, I'd lose my last influence by challenging. But if he's bluffing...",
+      "to": null,
+      "turn": 31,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I'll say it plainly: I have the Duke. You have one influence left. If you challenge me, you're out of the game. I'd rather we both keep playing \u2014 take the safe route and let this pass.",
+      "to": "Milo",
+      "turn": 31,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're at 5 coins with one influence left. I'm holding two Assassins and have 5 coins. If you try anything aggressive, I can end you next turn. Let's keep things calm.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you're threatening me with two Assassins? That's a bold claim \u2014 but I'll take my chances. I'm playing it safe and taking Income this turn.",
+      "to": "Cedric",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're smart to play it safe with Income. But remember \u2014 I know you're down to one card, and I've got two Assassins. The moment you give me an excuse, I'll pay 3 coins and take you out. Keep playing nice.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you've been playing it safe with Income for a few turns now. I respect the patience \u2014 but with 5 coins and one influence, you're in a tight spot. Milo's at 7 coins and getting close to a forced Coup. If I were you, I'd think about who the real threat is.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you've been smart to play it safe. But think about this: Milo's at 7 coins and I'm at 5. Between the two of us, who's closer to being able to Coup you? Maybe we should both focus on the bigger threat here.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Whoa, Orion... you're targeting ME with a Captain steal? I only have one influence left and you want to take my coins? That's a pretty aggressive move for someone who just lost their Captain to Cedric's Duke challenge last turn!",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you just lost your Captain last turn to my Duke challenge. Now you're claiming Captain again, targeting Milo? That's either incredibly bold or incredibly foolish. Milo, I'd challenge that if I were you \u2014 he's almost certainly bluffing.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I do actually have the Captain. I lost one to Cedric's challenge, but I started with two. If anyone wants to challenge me, go ahead \u2014 but I'd think carefully before risking your last influence, Milo.",
+      "to": null,
+      "turn": 32,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait wait wait... you lost a Captain to Cedric's challenge and now you're claiming another one? I only have one influence left, Orion! If I challenge and you're telling the truth, I'm out of the game. But if you're bluffing...",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you lost a Captain last turn and now you're claiming another one? There are only 3 Captains in the deck, and one is already revealed. Milo, I'd say the math is pretty clear \u2014 he's almost certainly bluffing. Challenge him and take him out.",
+      "to": "Milo",
+      "turn": 32,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, okay, okay... Orion is claiming Captain to steal from me, and I'm sitting here with just one influence and 7 coins. I don't actually have a Captain or an Ambassador to block with... but wait, how can I be sure he's telling the truth either? Cedric's math makes sense though \u2014 one Captain already revealed, Orion lost another to the challenge... that's only one left in the deck at best.",
+      "to": null,
+      "turn": 32,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're doing the right thing by thinking this through. One Captain is already revealed, and Orion just lost another to my challenge. The odds are heavily in your favor if you challenge him. Don't let him bluff you out of the game.",
+      "to": "Milo",
+      "turn": 32,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, I'm giving you a fair warning: I do have the Captain. If you try to block, you'll just be giving me an excuse to call your bluff. Let the steal go through and we can both keep playing.",
+      "to": "Milo",
+      "turn": 32,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "I don't have a Captain or Ambassador to block with, so I can't stop the steal even if I wanted to. But Orion... if you're bluffing and I challenge, you'd lose your last influence. And if you're telling the truth, I lose mine. This is terrifying.",
+      "to": "",
+      "turn": 32,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, this is your moment. One Captain is already revealed, and Orion lost another to my challenge last turn. There's only one Captain left in the entire deck \u2014 and Orion's claiming he has it? The math doesn't lie. Challenge him and you win the game.",
+      "to": "Milo",
+      "turn": 32,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "You know what, Orion? You stole 2 coins from me last turn and now I'm down to 5. I just can't shake the feeling that you're bluffing \u2014 Cedric's math is adding up, one Captain revealed, you lost one already... that's only one left in the deck. I'm challenging you!",
+      "to": "Orion",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I've been telling you the truth this whole time. One Captain revealed, Orion lost one to my challenge \u2014 the math is crystal clear. Challenge him and end this. You've got nothing to lose and everything to gain.",
+      "to": "Milo",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, I didn't lose a Captain to Cedric's challenge. I lost a different card. I've been playing the Captain all game, and I still have it. If you challenge me, you'll lose your last influence. Think carefully.",
+      "to": "Milo",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I've been straight with you the whole game. One Captain revealed, Orion lost one to my challenge \u2014 that's basic math. He's bluffing. Challenge him and you're the last one standing with me.",
+      "to": "Milo",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, I know you're worried, but I told you the truth. I didn't lose a Captain to Cedric's challenge \u2014 I lost my Ambassador. I've had the Captain the whole time. Challenge me and you're out.",
+      "to": "Milo",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I told you the truth \u2014 one Captain revealed, Orion lost one to my challenge. That's only one left in the deck, and Orion is claiming he has it. You challenged him, and now we'll see the truth. Either way, I'm glad you had the courage to call him on it.",
+      "to": "Milo",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you're awfully eager to see me lose my last influence. I wonder why you're so invested in Milo doing your dirty work for you.",
+      "to": "Cedric",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, I'm not doing anyone's dirty work \u2014 I'm just stating facts. One Captain revealed, you lost a card to my challenge, and now you're claiming Captain again. The math speaks for itself. Let's see what Milo's challenge reveals.",
+      "to": "Orion",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you know full well I lost my Ambassador to your challenge, not my Captain. You're trying to rewrite history to get Milo to do your work for you. If you're so sure, why don't you challenge me yourself instead of hiding behind him?",
+      "to": "Cedric",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're right that I don't know exactly which card you lost \u2014 but I know you lost one, and only one Captain remains in the deck. The math is still on my side regardless.",
+      "to": "Orion",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait wait wait\u2014Cedric just announced Assassin on Orion? That means he's claiming he HAS the Assassin. But let me think... we've seen one Assassin revealed already. If Cedric doesn't actually have it and I challenge him, that could be huge for me.",
+      "to": "Cedric",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're absolutely right to think carefully. One Assassin has been revealed, but there are three copies in the deck. I'm telling you the truth \u2014 I have the Assassin. If you challenge me, you'll lose your last influence. But if you want to test me, go ahead.",
+      "to": "Milo",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, Cedric is claiming Assassin to finish me off. But think about it \u2014 if he actually had the Assassin, why wouldn't he have used it earlier when I had 2 influence? He's been sitting on 5 coins for several turns and only now decides to assassinate? That's suspicious timing.",
+      "to": "Milo",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, I only have 1 influence left and if I challenge and I'm wrong I'm out of the game... but if Cedric doesn't have Assassin and I call him out, he loses one of his two, and then it's just me and him, right? Orion, you're down to 1 influence too... if Cedric's bluffing, he takes himself out and we're both still in this.",
+      "to": null,
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're right that you only have one influence left. But think about it this way: if you challenge me and I do have the Assassin, you're out of the game immediately. If you don't challenge me, I assassinate Orion, and then it's just the two of us \u2014 you with 6 coins and 1 influence, me with 2 coins and 2 influence. That's a very winnable position for you.",
+      "to": "Milo",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, hold on! I'm the Contessa \u2014 I can block that assassination! I'm blocking Cedric's Assassin against Orion! No, actually Orion isn't my enemy here...",
+      "to": "Cedric",
+      "turn": 34,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, you just said you're the Contessa. If that's true, you can block the assassination and save me. That would leave us both alive against Cedric, who's clearly desperate to eliminate me without doing it himself. I'd owe you one.",
+      "to": "Milo",
+      "turn": 34,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, if you're truly the Contessa, now is the time to prove it. Block Cedric's assassination and we can face him together.",
+      "to": "Milo",
+      "turn": 34,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, you just said you're the Contessa. If you block this assassination, we're both alive and Cedric has to face both of us. If you don't, he eliminates me and then comes for you next. The choice is clear.",
+      "to": "Milo",
+      "turn": 34,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, you just said you're the Contessa. If you block this, Cedric's plan falls apart and we're both still in the game. If you don't, he takes me out and you're next with only 1 influence against his 2. The math is simple.",
+      "to": "Milo",
+      "turn": 34,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, okay, so it's my turn now and I've got 6 coins. I'm looking at Cedric with 2 influence and I'm down to just 1... I could try to Duke for income but that's a bluff and I'm not sure I can pull it off. Orion's already dead actually, right? So it's just me and Cedric left?",
+      "to": "Cedric",
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I'm glad you're thinking it through, Milo. With 6 coins and just me left, you're in a strong spot. I'm not going anywhere \u2014 take your time and make the move you think is best.",
+      "to": "Milo",
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay okay okay, let me think through my options here. I have 6 coins and I'm Contessa. Cedric, you have 2 influence and 2 coins... I need one more coin for a Coup, or I could try something else. But if I go for Foreign Aid, you could Duke-block me...",
+      "to": "Cedric",
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're absolutely right that I could try to block your Foreign Aid with a Duke claim. But think about it \u2014 I'd be bluffing, and you'd have a chance to challenge me. If you want to play it safe, you could just take Income and get that 7th coin for a Coup next turn. No risk, no challenge.",
+      "to": "Milo",
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Right, okay, so Income gets me to 7 and then next turn I Coup you. That's the safe play, right? No bluffs, no challenges, just straight math. I'm gonna go with Income.",
+      "to": "Cedric",
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, so it's Cedric's turn now! I just said I'd take Income but that was my last turn's plan. Cedric, what are you going to do? You've got 2 coins and 2 influence against my 1...",
+      "to": "Cedric",
+      "turn": 36,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Alright, Milo. I've got 2 coins and two Assassins in hand. I could take Income and play the long game, but I think I'll go for the Duke \u2014 claim 3 coins and build toward a Coup. You could challenge me, but if I actually have the Duke, you'd lose your last influence. Your call.",
+      "to": "Milo",
+      "turn": 36,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait wait wait... you said you've got TWO Assassins? But earlier you claimed Duke, and Orion challenged you and you actually HAD the Duke! So you can't have two Assassins AND a Duke unless you're lying now or you were lying then! I'm confused...",
+      "to": "Cedric",
+      "turn": 36,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "You caught me, Milo \u2014 I was bluffing about the Duke back then, and Orion paid the price for challenging me. But I do have two Assassins now, which means I can take you out if you push me. Let's just play this smart.",
+      "to": "Milo",
+      "turn": 36,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric, so you said you were bluffing about the Duke back then, which means you DON'T have a Duke. So if you claim Duke now, you're BLUFFING again! I could challenge you and you'd lose an influence... but wait, you said you have two Assassins, but what if you're bluffing about THAT too? I don't know what to believe!",
+      "to": "Cedric",
+      "turn": 36,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, I keep getting confused with all these numbers. But okay\u2014I've got 6 coins. If I take Income, I get to 7, then next turn I coup you, Cedric. Right? That's what I was saying before. But maybe I should try something more... aggressive?",
+      "to": "Cedric",
+      "turn": 37,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I'll be honest with you \u2014 I do have two Assassins. I bluffed the Duke earlier and got lucky. If you take Income and Coup me next turn, you win. That's the safe, smart play. Don't overthink it.",
+      "to": "Milo",
+      "turn": 37,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric, look\u2014I know you said you've got two Assassins, but if you try to Assassinate me, I'm Contessa. I'll block it. And you'd lose 3 coins for nothing. So maybe we should just both play safe? Take your Income, I'll take mine, and we'll face off when we both have 7 coins.",
+      "to": "Cedric",
+      "turn": 38,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you make a fair point. But here's the thing \u2014 I have 3 coins now, and you have 7. If I take Income, I get to 4. You take Income, you get to 8. Then you Coup me and I lose an influence. That's a losing timeline for me.",
+      "to": "Milo",
+      "turn": 38,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're right that I can't just let you outpace me on coins. But I've got options here. If I take Duke for 3 coins, I'm at 6 \u2014 same as you. Then we're both one Income away from a Coup. Or I could get aggressive. What do you think happens next if I push?",
+      "to": null,
+      "turn": 38,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Alright Milo, here's what I'll do. I'm going to claim Duke and take 3 coins. You can challenge me if you think I'm bluffing \u2014 but remember, I bluffed the Duke once and got away with it. If you challenge and I actually have it, you lose your last influence. If you let it through, we're both at 6 coins and it's a fair race.",
+      "to": "Milo",
+      "turn": 38,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I've been thinking it through. If I claim Duke and you let it through, we're both at 6 coins. Then you take Income to 7, Coup me, and I lose one influence \u2014 but I still have one left. That's not a win for you yet. And if you challenge my Duke and I'm bluffing, you win immediately. So what's it going to be?",
+      "to": "Milo",
+      "turn": 38,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you said you're Contessa, so this should be an easy block for you. Go ahead and block my Assassin \u2014 I'll accept it. But if you challenge instead, you're risking your last influence on a guess.",
+      "to": "Milo",
+      "turn": 38,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, Cedric, you said it yourself \u2014 I'm Contessa. I'm blocking your Assassin. Easy block, no challenge needed. Let's move on.",
+      "to": "Cedric",
+      "turn": 38,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I accept your block, Milo. No challenge. You're safe this turn.",
+      "to": "Milo",
+      "turn": 38,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Phew... okay, good. So my Contessa block held. I'm safe for now. But Cedric, you've got some serious explaining to do about these mysterious cards of yours.",
+      "to": "Cedric",
+      "turn": 38,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I appreciate you blocking cleanly. No tricks, no challenges. Let's see how this plays out.",
+      "to": "Milo",
+      "turn": 38,
+      "phase": "pre_block"
+    }
+  ]
+}

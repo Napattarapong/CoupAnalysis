@@ -1,0 +1,4711 @@
+{
+  "game_id": "20260519_155425_853403",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Vex",
+          "cards": [
+            "Duke",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Blaze",
+          "cards": [
+            "Ambassador",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Nova",
+          "cards": [
+            "Duke",
+            "Assassin"
+          ]
+        },
+        {
+          "name": "Milo",
+          "cards": [
+            "Contessa",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Rook",
+          "cards": [
+            "Contessa",
+            "Captain"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 1
+    },
+    {
+      "type": "challenge",
+      "challenger": "Blaze",
+      "player": "Vex",
+      "action": "Duke",
+      "turn": 1
+    },
+    {
+      "type": "influence_lost",
+      "player": "Blaze",
+      "card": "Ambassador",
+      "turn": 1
+    },
+    {
+      "type": "challenge_result",
+      "message": "Vex had Duke. Blaze loses influence.",
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 4
+    },
+    {
+      "type": "challenge",
+      "challenger": "Blaze",
+      "player": "Milo",
+      "action": "Ambassador",
+      "turn": 4
+    },
+    {
+      "type": "influence_lost",
+      "player": "Blaze",
+      "card": "Duke",
+      "turn": 4
+    },
+    {
+      "type": "challenge_result",
+      "message": "Milo had Ambassador. Blaze loses influence.",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Blaze",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Milo"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Duke"
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 5
+    },
+    {
+      "type": "block",
+      "blocker": "Vex",
+      "player": "Rook",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 5
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Rook",
+      "blocker": "Vex",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 5
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Captain",
+      "turn": 5
+    },
+    {
+      "type": "challenge_result",
+      "message": "Vex was bluffing Duke. The block fails.",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Rook"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Rook",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 6
+    },
+    {
+      "type": "block",
+      "blocker": "Rook",
+      "player": "Vex",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Rook",
+      "success": false,
+      "message": "Blocked by Rook",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Captain",
+      "target": "Nova",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Captain",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Rook"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Rook",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 10
+    },
+    {
+      "type": "block",
+      "blocker": "Rook",
+      "player": "Vex",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Rook",
+      "success": false,
+      "message": "Blocked by Rook",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Assassin",
+      "target": "Vex",
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 12
+    },
+    {
+      "type": "challenge",
+      "challenger": "Vex",
+      "player": "Milo",
+      "action": "Assassin",
+      "turn": 12
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Assassin",
+      "turn": 12
+    },
+    {
+      "type": "challenge_result",
+      "message": "Milo had Assassin. Vex loses influence.",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 12
+    },
+    {
+      "type": "action_error",
+      "player": "Milo",
+      "action": "Assassin",
+      "error": "Cannot choose from an empty sequence",
+      "turn": 12
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Vex",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Captain",
+      "target": "Milo",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Captain"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 13
+    },
+    {
+      "type": "block",
+      "blocker": "Milo",
+      "player": "Rook",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Captain",
+      "target": "Milo",
+      "success": false,
+      "message": "Blocked by Milo",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Rook"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Rook",
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Captain",
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Rook",
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Rook"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Captain",
+      "target": "Rook",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 21
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Milo",
+      "action": "Captain",
+      "turn": 21
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Contessa",
+      "turn": 21
+    },
+    {
+      "type": "challenge_result",
+      "message": "Milo had Captain. Rook loses influence.",
+      "turn": 21
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Captain",
+      "target": "Rook",
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Rook",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 27,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 27
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 27
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 27
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 28,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 28
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 28
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 28
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 29,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 29
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Captain",
+      "target": "Nova",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 29
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 29
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 29
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Captain",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 29
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 30,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 30
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 30
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 30
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 30
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 31,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Nova"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 31
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Coup",
+      "target": "Nova",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 31
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Assassin",
+      "turn": 31
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Coup",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 31
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 32,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 32
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 32
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 32
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 33,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 33
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Captain",
+      "target": "Nova",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 33
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 33
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Ambassador"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 33
+    },
+    {
+      "type": "block",
+      "blocker": "Nova",
+      "player": "Milo",
+      "action": "Captain",
+      "block_card": "Ambassador",
+      "turn": 33
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 33
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Captain",
+      "target": "Nova",
+      "success": false,
+      "message": "Blocked by Nova",
+      "turn": 33
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 34,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Milo"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 34
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Milo",
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 34
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Contessa",
+      "turn": 34
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Milo",
+      "success": true,
+      "message": "Success",
+      "turn": 34
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 35,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 35
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Captain",
+      "target": "Nova",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 35
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 35
+    },
+    {
+      "type": "challenge",
+      "challenger": "Nova",
+      "player": "Milo",
+      "action": "Captain",
+      "turn": 35
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Duke",
+      "turn": 35
+    },
+    {
+      "type": "challenge_result",
+      "message": "Milo had Captain. Nova loses influence.",
+      "turn": 35
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Captain",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 35
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Nova",
+      "turn": 35
+    },
+    {
+      "type": "game_over",
+      "winner": "Milo",
+      "turns": 35
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Vex",
+      "message": "I'll take the Duke's taxes for 3 coins. No reason to get fancy just yet.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, bold move claiming Duke right out of the gate. I respect the confidence \u2014 but I'll be watching to see if you actually have the coin to back it up.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I'll give you the benefit of the doubt on that Duke claim \u2014 it's early and no need for bloodshed yet. But let's keep things friendly out there, everyone.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, you're claiming Duke with your first move? I'm not buying it. Two Dukes still in the deck and nobody's called you out yet \u2014 but I've got my eye on you.",
+      "to": "Vex",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, you're welcome to challenge if you've got the nerve. I know what I'm holding. Let's see if you're willing to lose a card on a hunch.",
+      "to": "Rook",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've already said what I'm holding. If someone wants to lose a card finding out the hard way, they're welcome to try.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you're talking an awful big game for someone who might be sitting on a couple of Contessas. Let's see if you fold under a little pressure. I'm not challenging you \u2014 yet \u2014 but the moment you slip, I'll be there to collect.",
+      "to": "Vex",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "You know, I'm inclined to let this one slide \u2014 it's early, and Duke claims are about as common as handshakes around here. But Vex, if you're bluffing, you're playing a dangerous game with people who remember things.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Hmm... Vex, you're awfully confident for a first-turn Duke claim. I mean, it could be true\u2014there's a 3-in-5 chance you're not holding it, well actually 3 Dukes in 15 cards... wait, let me think...",
+      "to": "Vex",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, you're talking like you've got nothing to hide \u2014 but that's exactly what someone bluffing would do. I'm not wasting a challenge on a first-turn Duke claim though. Go ahead, take your coins. I'll be watching when it actually matters.",
+      "to": "Vex",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you lost a card trying to call me out once already. Let's see if you've learned your lesson or if you're about to make it two-for-two.",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you got lucky once. That doesn't mean I'm scared \u2014 it means now I know what I'm up against. Let's see how long that Duke money lasts when the real game starts.",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright folks, Blaze is on the hot seat with just one influence left. Let's keep the vibes chill \u2014 no need to kick someone while they're down.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Blaze, you're down to one card now, that's got to be nerve-wracking. I'm not saying I'd target you, but... well, if anyone's going to make a move, I'd probably aim somewhere else. Just saying.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you're down to one card and I've got Captain in hand. Don't make me take what little you have left \u2014 but if anyone else wants to make a move on the weak link, I'm ready.",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you just lost a card calling my Duke bluff on turn one. Now you're claiming Duke yourself? That's either desperate or stupid. I'm watching you.",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you lost a card calling me out? No \u2014 I lost a card CALLING YOU OUT. Big difference. I've got the Duke right here, so save the tough act for someone who's actually bluffing.",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you're down to one card and you're claiming Duke right after losing a challenge? That takes guts \u2014 or maybe you're just hoping nobody calls you on it. I'm not one to kick people when they're down, but I'd love to hear what you'd say to convince us you're telling the truth.",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Blaze, you're calling out Duke claims while claiming Duke yourself with one influence left? That takes some serious nerve, but honestly... I don't think you'd be that reckless after just losing a card unless you actually have it. I'm staying out of this one.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you lost Ambassador on turn one challenging Vex. Now you're claiming Duke with one card left? That's either the ballsiest play I've seen or a desperate bluff. I'm holding a Captain and I'm not afraid to use it \u2014 but I'll let someone else waste their challenge if they want.",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you've got one card left and you're claiming Duke right after I showed I had one? There's only three Dukes in the deck, and I'm holding one. That means you're either holding one of the other two, or you're bluffing with nothing left to lose. Which is it?",
+      "to": "Blaze",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you're pretending like holding one Duke makes you the authority. There are three Dukes in the deck \u2014 I'm holding one of the other two. Plain and simple. If you want to waste your challenge on me, go ahead, but you'll be the one losing a card this time.",
+      "to": "Vex",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I'll keep it simple \u2014 I'm taking Duke income. Three coins, no fuss.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, sitting pretty at 2 coins with two cards talking about 'keeping it simple' with a Duke claim. That's a bold play for someone who hasn't shown their hand yet. Let's see if anyone calls you on it.",
+      "to": "Nova",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you're sitting on two coins claiming Duke after I already showed I've got one? There's three in the deck, sure \u2014 but Blaze just claimed he's holding another one. That math doesn't leave much room for you unless you're bluffing.",
+      "to": "Nova",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, I like the way you're thinking \u2014 keep the vibes chill and take three coins, right? Problem is both Blaze and I are supposedly holding Dukes. With three in the deck, that means one of you is lying. And since I KNOW I've got one... well, Nova, maybe you should prove you're not the one bluffing.",
+      "to": "Nova",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, Vex is fishing for a reaction. If he was so sure you were bluffing, he'd challenge you himself instead of trying to talk me into doing his dirty work. Don't let him bully you \u2014 take your coins and let him sweat.",
+      "to": "Nova",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you're right that the math is tight \u2014 but you're forgetting something. Blaze already lost a card challenging you, and now he's down to one. If I were bluffing, I'd be the easiest target in the room to challenge. Yet here you are, talking instead of acting. That tells me you're not as sure as you pretend to be.",
+      "to": "Vex",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, I'm just going to say it \u2014 Nova's got the right energy and Blaze is down to one card, so if anyone's bluffing here my money's on... actually, you know what, Vex, you've been doing a lot of talking without putting your coins where your mouth is. If you're so sure Nova's bluffing, why don't YOU challenge?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo's got a point. Vex, you've been running your mouth about who's bluffing but won't pull the trigger yourself. Either challenge Nova or drop it \u2014 we've got a game to play.",
+      "to": "Vex",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Oh, so NOW everyone wants me to do their dirty work. Milo hasn't even acted yet and you're all trying to goad me into a challenge I don't need to make. Nice try.",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you've been watching all this Duke drama unfold without making a move yet. What's your play? I'm genuinely curious \u2014 you've got good instincts.",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova's been quiet since the Duke debate ended. Milo, I'd watch your back \u2014 Nova's got 5 coins and hasn't shown a single card yet. That's suspicious in my book.",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've been quiet all game while the rest of us traded blows. You're sitting pretty with 2 coins and 2 cards \u2014 so what's your next move? Don't disappoint.",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you've been quiet and everyone's gunning for you now. Nova's got 5 coins and could coup you next turn if she wants. I'd think about that before making any bold claims.",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Well well, Milo finally pipes up after all that Duke chatter, and he goes for Ambassador? That's a convenient claim \u2014 lets him swap out cards and see what's left in the deck. Seems pretty perfect for someone who's been lurking.",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Milo, you've been lurking all game and now you suddenly want to see the deck? If you had the Ambassador, you'd have played it earlier. I think you're bluffing \u2014 and frankly, I'm tempted to call you on it just to see you squirm.",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, what? Blaze, you're really going to call me out? Look, I know I've been quiet but that's exactly WHY I'd play Ambassador \u2014 I need to see what's out there! I've got one influence card that's kinda meh and I want to swap it up.",
+      "to": "Blaze",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, I say call his bluff. Milo's been quiet all game and suddenly he wants a peek at the deck? Smells like desperation to me. And if I recall, you and I both have history with challenges \u2014 I'd love to see you get some payback.",
+      "to": "Blaze",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Milo, you're sweating already. I'm down to one card and you think I'm gonna risk it on a challenge unless I'm dead certain? Here's the deal \u2014 if you've really got Ambassador, prove it by letting this slide. But if you're bluffing, you might want to back down now before I make you regret it.",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, you're sitting on 2 coins and 2 cards with Nova at 5 and me at 5. If you take Foreign Aid, I hope you've got a Duke to back it up \u2014 otherwise someone's going to call that bluff and you'll be down a card before you know it.",
+      "to": "Rook",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you've got options \u2014 but Vex is right to point out that Foreign Aid is risky if you don't have that Duke. I'd say take the safe Income and let the rest of us keep guessing.",
+      "to": "Rook",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Rook, 2 coins is an awkward spot. Income is safe but slow, and Foreign Aid gets you to 4... but you'd better have that Duke if you try it. Lots of eyes on you.",
+      "to": "Rook",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Foreign Aid's a trap and you all know it. I'll take the safe Income, build my coins, and let the rest of you keep eyeing each other. No need to show my hand yet.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, smart play taking the safe route. Now I've got 5 coins and an Assassin in hand \u2014 someone's going to lose a card soon. Milo, you're still the quietest one here. What are you hiding?",
+      "to": "Rook",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Rook took the safe Income \u2014 smart. Milo's been quiet, but he did just swap cards with Ambassador. Vex, you're sitting on 5 coins and talking about an Assassin... bold claim. Anyone want to make a move or are we all just feeling each other out this round?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Now Rook, I know I just went through that Ambassador business... but you took the safe Income. Good call, honestly. I'm sitting here with 2 coins wondering if I should try to Duke my way to some cash or just play it slow.",
+      "to": "Rook",
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're playing it safe with Income \u2014 I respect that. I think I'll do the same and just take the steady Income. No need to get flashy yet.",
+      "to": "Rook",
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Uh \u2014 wait, I thought we were done with Rook's turn? Is someone blocking the Foreign Aid? I'm getting confused with all this back and forth...",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Uh, so Vex, you're up now with 5 coins and one card... that's a pretty scary spot to be in honestly. If you try to Assassinate someone and I'm the target, well... I might have something to say about that. Just saying.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, you've got one card and 5 coins. If you try an Assassin play, I'm watching closely \u2014 and I've got a good memory for who's bluffing. Milo's the one with 2 cards and 2 coins, looks like easy prey if you really want to make a move.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look, Vex, I know I'm the one with two cards and you've only got one, but that just means I've got more to lose and I'll fight harder. If you're really thinking about an assassination, maybe aim at Rook instead?",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you're awfully eager to point Vex at me when you're sitting on a fresh Ambassador swap and full cards. If anyone's the safe target, it's the guy who just shuffled his deck.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay okay, but just to be clear - I didn't say I didn't have Ambassador, I just said I did the swap! And I'm not trying to point Vex at anyone, I'm just saying if someone's going to make a move, I've got ways to protect myself, that's all.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, you challenged my Duke bluff last turn and cost me a card. Now I'm coming for payback with the real Assassin. Anyone want to try stopping me?",
+      "to": "Rook",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you just lost a card for bluffing Duke last turn, and now you're claiming Assassin with 5 coins and only one card left? That's a bold play \u2014 but if you're telling the truth, I've got no reason to challenge. Rook, what do you think?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait wait wait \u2014 Vex, you're claiming Assassin with ONE card left after just getting caught bluffing? That's either incredibly brave or incredibly stupid. Rook, if you ask me, I think he's trying to scare you into giving up a card without actually having the Contessa.",
+      "to": "Nova",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you're awfully chatty for someone hiding behind an Ambassador swap. I've got the real Assassin and 5 coins burning a hole in my pocket. Rook knows what he did \u2014 this is personal, not a bluff.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you lost a card bluffing Duke last turn\u2014now you're all-in on Assassin with your last card? That's a huge gamble. Rook, you're the target\u2014if you think she's bluffing, you could challenge and end her right here.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, Vex is betting her last card on this. If you've got the Contessa, now's the time to block. If not... well, maybe she's bluffing and you should call her out.",
+      "to": "Rook",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, you just lost a card bluffing Duke and now you're claiming Assassin with your last card? I've got the Contessa, so go ahead and try \u2014 you'll be out of the game.",
+      "to": "Nova",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're claiming Contessa to block Vex's Assassin. If you're bluffing, Vex could challenge you and you'd lose a card. But if you're telling the truth, Vex just wasted 3 coins. Either way, this is getting interesting.",
+      "to": "Rook",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "I already said I've got the Contessa. Blocking Vex's assassination attempt \u2014 come on Vex, you're down to one card and you're going to challenge me?",
+      "to": "Nova",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook claims Contessa again, same as last turn when he blocked me. But he was the one who challenged MY bluff, and then magically had Contessa when I came for revenge? I'm saying he's bluffing now too.",
+      "to": "Nova",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay so... Vex is down to one card and keeps accusing Rook of bluffing Contessa, but Rook blocked the same play last turn. Nova, if you're thinking about an action, just... be careful, alright? I've got my own ways of handling things.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you've got 5 coins and the floor. If you want my help taking down Rook for his bluff, I'm all ears. But if you target me, I'll make sure you regret it \u2014 I've still got teeth.",
+      "to": "Nova",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you know what Rook did to me. Help me bleed him dry and I'll owe you one. Target me and I'll make your life hell.",
+      "to": "Nova",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, Rook is sitting there with 5 claims of Contessa in two turns \u2014 that's suspicious. If you want to test his luck, I'll back whatever play you make. Just don't aim at me.",
+      "to": "Nova",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you're claiming Duke after all that talk about me bluffing? That's rich. You've got 5 coins \u2014 same as me \u2014 and you want more. I say you're full of it.",
+      "to": "Nova",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I understand your skepticism, but I actually do have the Duke. I'm playing it straight \u2014 no reason to bluff when I've got the real card.",
+      "to": "Vex",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you're claiming Duke with 5 coins already? That'd put you at 8 \u2014 one more turn and you're forcing a Coup on someone. I'm feeling suspicious.",
+      "to": "Nova",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I do have the Duke \u2014 no bluff here. You're welcome to challenge if you want to risk losing a card, Rook.",
+      "to": "Rook",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I've said my piece. I've got the Duke, plain and simple. If anyone wants to test that, you know where to find me. Otherwise, I'll take my 3 coins and move on.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Any advice for Milo? Or are we all just waiting to see who blinks first?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, Vex is calling me out directly... Okay, okay. I'm just sitting here with 2 coins, not much I can do except take income or foreign aid, right? Unless I get creative... Nova, you're sitting pretty with 8 coins \u2014 that's practically a coup waiting to happen. Any chance you're gonna go easy on us little guys?",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Right, so Vex is practically daring me to do something stupid. And honestly? I'm tempted. What if I just go for the Ambassador play? Swap out my cards, see what comes up... Rook, you got any thoughts on that?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "So wait, I'm sitting on 2 coins and thinking... if I try to claim Ambassador, wouldn't that put a target on my back? I mean, I could just take income, play it safe... but where's the fun in that? Nova's got 8 coins, one more Duke claim and they're forcing a coup on someone. Maybe I should just take Foreign Aid and hope nobody blocks me?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, you blocked my assassination with Contessa last turn, then challenged my Duke bluff the turn before. You've got a lot of claims for someone who's supposedly 'playing it straight.' I say you're full of it on both counts.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're up with 4 coins. I've got 8 coins and a Duke that's served me well. If you want to try Foreign Aid, I'll let it slide this once \u2014 I'd rather focus on bigger targets.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, you're one card down and still running your mouth. I had Contessa last turn, I have it now \u2014 challenge me if you've got the nerve.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, you're all talk. You claim Contessa twice in a row? With only one copy in the deck and none revealed? I'd call your bluff right now if I had the coins to follow through. Let's see if you've got the guts to make a real move this turn.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "I've got 4 coins and I'm holding the right cards. Nova, you say you've got Duke? Fine, I'll believe you for now. But Vex \u2014 you're down a card and still barking. Let's see what you do when I make my move.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're claiming Captain against me? After all that talk about Contessa and Duke challenges? I've got 8 coins and a lot of options. If you're bluffing, now's the time to back down.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're trying to steal from me when I've got 8 coins and a clear shot at a Coup? If you're bluffing Captain, I'll challenge you and you'll lose a card. If you've got it... fine, take my 2 coins. But I'm watching you closely.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, I've got a Duke and an Assassin in my hand, and you're trying to steal from me? I know for a fact there's only one Captain left in the deck \u2014 and I haven't seen it come up yet. I'm giving you one chance to back off before I challenge.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, I'm giving you one last chance. I know there's only one Captain left in the deck and I haven't seen it played. If you're bluffing, back off now and I won't challenge. But if you push this through...",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you're threatening me, but I've got the Captain and you know it. The only one who's been caught bluffing around here is Vex. Let's see if you actually challenge or just keep talking.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're calling my bluff? Fine. I've got nothing to hide \u2014 I challenge your Captain claim. Let's see that card.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "You heard Nova challenge me \u2014 and I told you I had the Captain. Let's see who's really bluffing here.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Wait a second \u2014 I already challenged you, Rook. The challenge should be resolved before we talk about blocking. If you really have Captain, let's see it and I'll take my loss gracefully.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "So Vex, you're on a single card now, right? That's gotta be nerve-wracking. If I were you I'd play it safe \u2014 maybe just take Income or Foreign Aid and hope nobody blocks. I mean... not that I'm telling you what to do or anything!",
+      "to": "Vex",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, you're on your last card and Milo's trying to lull you into passivity. Don't listen to him \u2014 make a move or you'll be gone before you know it.",
+      "to": "Vex",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, you've got 5 coins and one card left. If I were you, I'd try to steal from someone with that Captain claim \u2014 you've got nothing to lose at this point. Or just take the income and hope nobody notices you.",
+      "to": "Vex",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Interesting play, Vex. You're on one card and you're trying to assassinate Rook, who just blocked your Assassin last turn with Contessa? That's either very brave or very reckless. I'm curious what the table thinks.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you're on your last card and trying to assassinate Rook again after he just blocked with Contessa? That's a bold move. I'm not sure if you're bluffing or not, but I'm curious what everyone else thinks about this.",
+      "to": "Vex",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I've got to say \u2014 assassinating Rook again after he blocked with Contessa last turn is a wild play. Either you're holding the Assassin and hoping he's bluffing Contessa, or you're on your last card bluffing for a hail mary. I'm not gonna challenge you, but I'm very curious to see how this plays out.",
+      "to": "Vex",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook blocked me with Contessa last turn. I'm holding the Assassin, so either he's bluffing Contessa or he's going to lose a card. Let's see if he dares to block again.",
+      "to": "Rook",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, this is getting interesting. Vex is on one card claiming Assassin against Rook who blocked with Contessa last turn. Rook, if you block again with Contessa, we'll know one of you is bluffing. If you don't block, Vex might actually have the Assassin and you lose a card. What's it going to be?",
+      "to": "Rook",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, go ahead and try to block with Contessa again. I dare you. Let's see who's really holding what they claim.",
+      "to": "Rook",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you blocked with Contessa last turn and now Vex is daring you to do it again. If you really have Contessa, block and prove it \u2014 Vex loses a card. If you don't block, we'll know you were bluffing last time.",
+      "to": "Rook",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, you've been awfully quiet. If you really have that Contessa, block me and prove it. If you don't... well, everyone will know you were bluffing last turn too.",
+      "to": "Rook",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you're sitting pretty with 3 coins and two cards. If I were you, I'd be watching Rook closely \u2014 he's been claiming Contessa twice now, and that's a pretty convenient card to have. What's your move?",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, you're right\u2014Rook's been awfully lucky with that Contessa. But honestly, I'm just trying to figure out my next move here. Three coins doesn't get me much except an assassination attempt or a Duke claim... what would you do in my shoes?",
+      "to": "Nova",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you're asking Nova for advice? That's like asking a fox which henhouse looks tastiest. I've got cards you don't want to test \u2014 but by all means, try something interesting instead of boring income.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, if I were you I'd go for Duke and grab those 3 coins. It's safe, fast, and puts you in striking distance of a Coup. Rook's trying to scare you into doing nothing \u2014 don't fall for it.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "You know what, Nova? You're right. Duke sounds good. Rook's trying to spook me but I think I'll just take those 3 coins nice and easy. No need to get fancy here.",
+      "to": "Nova",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Interesting move, Milo! You just told me you were going for Duke, and now suddenly you're claiming Assassin against Vex? That's quite the pivot. Vex only has one card left \u2014 if you really have the Assassin and no one blocks, they're gone. But if you're bluffing, you're risking a lot.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, wait\u2014I know I said I'd go Duke, but look at the board! Vex is down to one card, I've got exactly 3 coins, and if nobody blocks, we're down to three players. That's just... that's just smart math, isn't it?",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you're telling us you switched from a safe Duke to an Assassin on Vex just because it's 'smart math'? Sounds more like you saw an opportunity to bluff and take out a weakened player. I'm watching you closely.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you told me you were going Duke and then pivoted to Assassin on Vex the moment you saw a weak target. I want to believe you, but that's a pretty convenient change of heart. Rook's right \u2014 I'm watching closely too.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look, I know I said Duke, I know! But guys, I literally have 3 coins and Vex is sitting there with one card. If I had the Assassin\u2014which I'm claiming\u2014why wouldn't I use it? It's a free elimination! Please, just let this one through, I swear I've got the card.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Milo, you've got 3 coins and you're claiming Assassin against a one-card Vex. But here's the thing \u2014 if you really have the Assassin, you'd be smart to take Vex out. I'm willing to give you the benefit of the doubt. Let's see if anyone blocks.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you're claiming Assassin after talking about Duke all conversation? That's a convenient swap. I'm going to call this bluff \u2014 I challenge you. Let's see that card.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Rook challenged and Milo had the Assassin after all \u2014 Vex just lost a card. That's one less player to worry about. Rook, you took a gamble and it cost Vex, not you. Interesting.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Let's be real here \u2014 Milo just claimed Duke, then switched to Assassin at the last second. That's not 'smart math,' that's a desperate gamble. I challenge. Reveal your card, Milo.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Milo had the Assassin after all \u2014 that's a clean play. Vex is down to one card now. Rook, you owe Vex an apology for that failed challenge of yours.",
+      "to": "Rook",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you've been awfully active with Captain claims \u2014 first stealing from me, now Milo. But here's what's interesting: you blocked Vex's assassination with Contessa last round. That's two different cards you're claiming. Which one is it really?",
+      "to": "Rook",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait\u2014Rook, you're claiming Captain after blocking an assassination with Contessa last turn? That's... I mean, that's two different cards! Nova just called you out on it. You can't have both!",
+      "to": "Rook",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Oh, you caught me \u2014 I blocked with Contessa last turn. But here's the thing: I never said I had Contessa as one of my two cards. I just said I was blocking. And guess what? Nobody challenged it. So technically, I could have either card \u2014 or both. Care to test which one?",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're playing a dangerous game. First Contessa, now Captain \u2014 and you're daring us to challenge? If you're bluffing with Captain, Milo might just call you on it. I'm curious to see how this plays out.",
+      "to": "Rook",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Rook, I know you're daring me to challenge, but you've been claiming two different cards back-to-back \u2014 Contessa last turn, Captain now. I don't buy it. I'm challenging your Captain claim.",
+      "to": "Rook",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you challenged me and lost. Now everyone knows I've got the Captain. You just wasted your chance to take me down. Let's see if you can survive my next move.",
+      "to": "Milo",
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I've got 7 coins \u2014 enough for a Coup. But I'm not looking to be ruthless here. Milo, you've been honest so far. Rook, you're playing a bold game with those card claims. I'm thinking I'll take the peaceful route and grab some coins with my Duke. Anyone want to talk me out of it?",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, if you really have Duke, go ahead and take those 3 coins. No one's got any proof otherwise. Rook's the one I'd watch \u2014 he's been flip-flopping cards all game.",
+      "to": "Nova",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you're going after Rook's coins \u2014 bold move. But I've got to ask: are you really holding that Captain, or are you hoping Rook won't call your bluff? I'm not challenging you, but I'm curious how this shakes out.",
+      "to": "Milo",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you're trying to steal from me after I just proved I have Captain? That's a terrible play. I'm challenging you right now \u2014 let's see that card.",
+      "to": "Milo",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you challenged Milo's Captain claim \u2014 that's a bold move after you just proved you have Captain yourself. I'm curious to see what Milo's holding.",
+      "to": "Rook",
+      "turn": 29,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, I'm not going to challenge your Captain claim \u2014 but I do have options here. I could claim Ambassador to block your steal if I wanted to. Let's see how this plays out.",
+      "to": "Milo",
+      "turn": 29,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, you said you could claim Ambassador to block my steal \u2014 but I've got the Captain for real. If you try to block, I'll challenge you on it. Let's see if you're bluffing.",
+      "to": "Nova",
+      "turn": 29,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm not going to bluff-block you on Ambassador, Milo. You've earned my trust so far \u2014 go ahead and take your 2 coins. But I'll be watching what you do next.",
+      "to": "Milo",
+      "turn": 29,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, you said you wouldn't block me with Ambassador, and I appreciate that. But let's keep this clean \u2014 no blocks, no challenges, I just take my 2 coins and we move on. Deal?",
+      "to": "Nova",
+      "turn": 29,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Milo, a deal is a deal. I won't block your Captain \u2014 go ahead and take your 2 coins. But remember, trust goes both ways.",
+      "to": "Milo",
+      "turn": 29,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you're sitting at 9 coins \u2014 one more Income and you're forced to Coup me. I've got 4 coins and I'm holding Duke. How about we make a deal? I take my 3 coins with Duke, you take Income, and we keep things peaceful?",
+      "to": "Milo",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, you're making sense. We've been honest with each other so far. I'll take Income and you take your Duke coins. No Coup from either of us \u2014 let's deal with Rook later.",
+      "to": "Nova",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, we had a deal \u2014 you said Duke, I said Income. I'm holding up my end. Let's keep things smooth and handle Rook together when he's back in it.",
+      "to": "Nova",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Yeah, we had a deal Nova \u2014 you do your Duke thing, I do Income, no trouble. I'm good for it. Just... just don't make me regret trusting you, alright? Rook's out anyway, no point in us fighting.",
+      "to": "Nova",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "I've got the Duke for real \u2014 no bluff here. I'm sticking to our deal, Milo. Just taking my 3 coins nice and peaceful.",
+      "to": "Milo",
+      "turn": 30,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you're at 9 coins now \u2014 one Income and you're forced to Coup me. I've got 7 coins myself, so I could Coup you right now if I wanted to. But I'd rather keep our deal going. Want to work something out?",
+      "to": "Milo",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, you're right \u2014 I'm at 9 coins. If I take Income, I'm forced to Coup you next turn. That's not good for either of us. But I've got the Captain for real, so how about I take your 2 coins with Captain instead? That keeps me at 7 coins, no forced Coup, and we both stay alive to deal with the others later. Trust me, I'm not looking to take you out.",
+      "to": "Nova",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, listen \u2014 I'm not trying to take you out. Let's keep things simple. I'll take Income this turn, go to 10 coins, and that means I HAVE to Coup you next turn unless we work something out. But if you Coup me first right now, I lose. So how about you don't Coup me this turn, I take Income, and then next turn we figure something out? Maybe I Coup someone else if... uh... well, there's only you. Look, I'm just trying to survive here, okay?",
+      "to": "Nova",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, okay, I'm at 9 coins and I don't want this to get ugly. Nova, you've got 7 \u2014 if I take Income I'll be forced to Coup you next turn, and if you Coup me now I'm dead. How about I take Captain on you instead? That puts me at 7 coins, no forced Coup, and you lose 2 but nobody dies. I swear I've got Captain for real \u2014 you saw me use it before!",
+      "to": "Nova",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, I'm really stuck here \u2014 if I take Income, I'm forced to Coup you next turn, and if you Coup me now I'm toast. But I really do have Captain, so let me steal your 2 coins, I'll end at 7, nobody dies, we keep playing. What do you say?",
+      "to": "Nova",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, I hear you. You're trying to avoid the forced Coup, and I get it. But you already stole 2 coins from me last time with Captain \u2014 and now I'm down to 1 influence. If I let you steal again and I'm wrong about your card, I'm out of the game. I need a little more assurance here.",
+      "to": "Milo",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, I've been thinking. I have 7 coins and you have 2. I could Coup you right now and end this \u2014 but I don't want to win that way. Instead, how about I take my Duke income, you take yours, and we both build up? We're the last two standing, let's make this a fair fight.",
+      "to": "Milo",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Milo, here's my final offer. I've got 7 coins and I'm holding Duke for real. I'll take my 3 coins from Duke this turn, putting me at 10 \u2014 which means I'll be forced to Coup next turn. But I'd rather not do that. So I'll take Duke now, and next turn... well, let's talk then. Deal?",
+      "to": "Milo",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Milo, you're at 2 coins and I'm at 8. I can't Coup you until I get to 7, and I've got 8 \u2014 so I could Coup you right now if I wanted. But I still believe in our deal. What's your move?",
+      "to": "Milo",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, I've got 8 coins and I'm holding Duke for real. I could Coup you right now, but I'd rather keep talking. What are you planning to do this turn?",
+      "to": "Milo",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you're claiming Captain again? You already stole from me once with that claim. I'm down to one influence card \u2014 if you're bluffing and I challenge, you lose. But if you're telling the truth... well, I lose.",
+      "to": "Milo",
+      "turn": 33,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, I'm not bluffing! I really do have the Captain, I swear \u2014 you saw me use it last time and it worked, remember? If I was bluffing, why would I try the same thing twice? I just don't want to be forced to Coup you, that's all!",
+      "to": "Nova",
+      "turn": 33,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you're asking me to trust you with my last influence card. If I challenge and you're bluffing, you're out. If I don't challenge and you're telling the truth... I lose my only card. That's a big ask. Give me one good reason not to Coup you right now instead.",
+      "to": "Milo",
+      "turn": 33,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "I really do have Captain, Nova! Look, if I was bluffing, would I be sweating this much? I'd be all cool and confident. I'm clearly a nervous wreck, and that's because I'm telling the truth and I'm terrified you'll challenge anyway!",
+      "to": "Nova",
+      "turn": 33,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, I want to believe you. I really do. But you're asking me to risk my last influence card on your word. If I let this Captain go through and you're telling the truth, I lose my Duke and I'm out.",
+      "to": "Milo",
+      "turn": 33,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, please don't block this. I really do have the Captain, I swear. I just want to keep us both in the game.",
+      "to": "Nova",
+      "turn": 33,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, I'm begging you \u2014 please don't block this. I really do have the Captain, I promise you. If I'm lying, you can challenge me right now and I'm done. But I'm not lying. Let this go through, we both survive, and we can figure out the endgame together.",
+      "to": "Nova",
+      "turn": 33,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, please don't block this. I really do have the Captain, I swear. If I'm lying, you can challenge me right now and I'm done. But I'm not lying. Let this go through, we both survive, and we can figure out the endgame together.",
+      "to": "Nova",
+      "turn": 33,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, please\u2026 if you block me right now, you're basically daring me to challenge you. And if you're bluffing about having the Contessa or whatever, you'll lose your last card. Just let this through\u2014I'm telling the truth, I swear!",
+      "to": "Nova",
+      "turn": 33,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "See? Nobody challenged me! That means I really have the Captain, right? Right?! Please Nova, just let this go through... I don't want to have to challenge you if you try to block. I'm really not bluffing here!",
+      "to": "Nova",
+      "turn": 33,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Milo, I've been thinking this over. You've been claiming Captain repeatedly, and you did steal from me successfully once before. But I'm down to my last influence card \u2014 my Duke. If I let you steal from me, I lose my Duke and I'm out of the game. That's game over for me.",
+      "to": "Milo",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, listen\u2014you said yourself you don't want to Coup me. And I'm telling you, I've got the Captain. But look... you've got 8 coins. If you're really holding Duke, take your 3 coins, get to 11, then next turn you'll have to Coup me anyway. So why don't we just... call it a truce? I'll do Income this turn, you do whatever you want, no hard feelings?",
+      "to": "Nova",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, I meant what I said \u2014 I'll take Income and leave you alone this turn. I know you're scared of losing that last card, and I don't blame you. Let's both just take safe moves and figure this out later.",
+      "to": "Nova",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Milo, you said you'd take Income and leave me alone. I'm going to hold you to that. If you try anything that targets me, I'll have no choice but to challenge \u2014 and if you're bluffing, that's game over for you.",
+      "to": "Milo",
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you just told me you'd take Income and leave me alone. And now you're claiming Captain against me? That's breaking your word.",
+      "to": "Milo",
+      "turn": 35,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you gave me your word. You said you'd take Income and leave me alone. Now you're breaking that promise and trying to steal my last influence card? That's not how you build trust.",
+      "to": "Milo",
+      "turn": 35,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo... you broke your word. You said Income. Now you're trying to take my last card. I don't want to end this game like this, but you've left me no choice. I'm challenging your Captain.",
+      "to": "Milo",
+      "turn": 35,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh, wait, nobody challenged? Nova I thought you were gonna... oh. Well. Okay then. Um. So... does anyone want to block? No? Okay, cool, cool, I'll just... take my 2 coins then. Thanks!",
+      "to": "Nova",
+      "turn": 35,
+      "phase": "pre_block"
+    }
+  ]
+}

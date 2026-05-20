@@ -1,0 +1,4107 @@
+{
+  "game_id": "20260519_191409_167090",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Milo",
+          "cards": [
+            "Contessa",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Finn",
+          "cards": [
+            "Captain",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Rook",
+          "cards": [
+            "Assassin",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Silas",
+          "cards": [
+            "Assassin",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Eli",
+          "cards": [
+            "Ambassador",
+            "Contessa"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Milo"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Milo",
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Captain"
+      },
+      "s2_decision": {
+        "block_with": "Captain"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 2
+    },
+    {
+      "type": "block",
+      "blocker": "Milo",
+      "player": "Finn",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 2
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Finn",
+      "blocker": "Milo",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 2
+    },
+    {
+      "type": "influence_lost",
+      "player": "Finn",
+      "card": "Captain",
+      "turn": 2
+    },
+    {
+      "type": "challenge_result",
+      "message": "Player Milo has Captain. Player Finn loses influence.",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Milo",
+      "success": false,
+      "message": "Player Milo has Captain. Player Finn loses influence.",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Eli",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 7
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Finn",
+      "action": "Captain",
+      "turn": 7
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Assassin",
+      "turn": 7
+    },
+    {
+      "type": "challenge_result",
+      "message": "Finn had Captain. Rook loses influence.",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Ambassador"
+      },
+      "s2_decision": {
+        "block_with": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 7
+    },
+    {
+      "type": "block",
+      "blocker": "Eli",
+      "player": "Finn",
+      "action": "Captain",
+      "block_card": "Ambassador",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Eli",
+      "success": false,
+      "message": "Blocked by Eli",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Rook"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Assassin",
+      "target": "Rook",
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 9
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Silas",
+      "action": "Assassin",
+      "turn": 9
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Duke",
+      "turn": 9
+    },
+    {
+      "type": "challenge_result",
+      "message": "Silas had Assassin. Rook loses influence.",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 9
+    },
+    {
+      "type": "block",
+      "blocker": "Eli",
+      "player": "Silas",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Assassin",
+      "target": "Rook",
+      "success": false,
+      "message": "Blocked by Eli",
+      "turn": 9
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Rook",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Captain",
+      "target": "Silas",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 11
+    },
+    {
+      "type": "challenge",
+      "challenger": "Silas",
+      "player": "Milo",
+      "action": "Captain",
+      "turn": 11
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Duke",
+      "turn": 11
+    },
+    {
+      "type": "challenge_result",
+      "message": "Milo had Captain. Silas loses influence.",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Ambassador"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 11
+    },
+    {
+      "type": "block",
+      "blocker": "Finn",
+      "player": "Milo",
+      "action": "Captain",
+      "block_card": "Ambassador",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Captain",
+      "target": "Silas",
+      "success": false,
+      "message": "Blocked by Finn",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Milo"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Milo",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Ambassador"
+      },
+      "s2_decision": {
+        "block_with": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 13
+    },
+    {
+      "type": "block",
+      "blocker": "Milo",
+      "player": "Silas",
+      "action": "Captain",
+      "block_card": "Ambassador",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Milo",
+      "success": false,
+      "message": "Blocked by Milo",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 22
+    },
+    {
+      "type": "challenge",
+      "challenger": "Milo",
+      "player": "Eli",
+      "action": "Ambassador",
+      "turn": 22
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Ambassador",
+      "turn": 22
+    },
+    {
+      "type": "challenge_result",
+      "message": "Eli had Ambassador. Milo loses influence.",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Coup",
+      "target": "Silas",
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "action_error",
+      "player": "Milo",
+      "action": "Coup",
+      "error": "7",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 24
+    },
+    {
+      "type": "challenge",
+      "challenger": "Milo",
+      "player": "Finn",
+      "action": "Duke",
+      "turn": 24
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Contessa",
+      "turn": 24
+    },
+    {
+      "type": "challenge_result",
+      "message": "Finn had Duke. Milo loses influence.",
+      "turn": 24
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 24
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Milo",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Finn"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Finn"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Finn",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "influence_lost",
+      "player": "Finn",
+      "card": "Assassin",
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Finn",
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Finn",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Milo",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Assassin",
+      "target": "Silas",
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 26
+    },
+    {
+      "type": "challenge",
+      "challenger": "Silas",
+      "player": "Eli",
+      "action": "Assassin",
+      "turn": 26
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Captain",
+      "turn": 26
+    },
+    {
+      "type": "challenge_result",
+      "message": "Eli had Assassin. Silas loses influence.",
+      "turn": 26
+    },
+    {
+      "type": "action_error",
+      "player": "Eli",
+      "action": "Assassin",
+      "error": "Cannot choose from an empty sequence",
+      "turn": 26
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Silas",
+      "turn": 26
+    },
+    {
+      "type": "game_over",
+      "winner": "Eli",
+      "turns": 26
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Eli",
+      "message": "Hey everyone, let's keep it friendly out there. I'm just going to sit back and see how things unfold. No need for bloodshed on turn one.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "No hard feelings, Milo. Take whatever action feels right to you.",
+      "to": "Milo",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "No pressure, Milo! Take your time. We're all friends here... for now.",
+      "to": "Milo",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Welcome to the game, everyone! Good luck out there.",
+      "to": "",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Milo, the floor is yours! I'm just going to chill with my income for now, no tricks up my sleeve.",
+      "to": "Milo",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Finn, let's see what you've got! No pressure or anything... just, you know, the whole table watching your every move.",
+      "to": "Finn",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey everyone! Well Milo, I'll try not to disappoint. I think I'll start things off simple and maybe just take some coins for now.",
+      "to": "Milo",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn, if you try to claim Duke for that extra coin, I'll be watching closely. Let's keep things honest out here.",
+      "to": "Finn",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook's already laying down threats, and we haven't even seen a real play yet. Finn, if you're smart, you'll keep them guessing \u2014 but I'd start with something safe.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, take your time. Rook's just rattling cages \u2014 no need to overthink it. Simple and safe is fine by me.",
+      "to": "Finn",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait wait wait\u2014Finn, you're targeting ME with a Captain steal? I mean, I only have 3 coins, that's not exactly a jackpot!",
+      "to": "Finn",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I promise I'm not trying to shake you down! I just figured a small steal would be a good way to get things moving without anyone losing influence. No hard feelings?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Interesting play, Finn. Captain on turn two with only 2 coins yourself? That's either bold or desperate. I'm wondering if you actually have the card to back it up.",
+      "to": "Finn",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, Finn\u2014you're trying to steal from ME? Come on, I've only got 3 coins! And you're claiming Captain on turn two? That's... that's a bold move. I'm just saying, if I had a Captain, I'd probably try that too. But you've got everyone watching now.",
+      "to": "Finn",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Rook, I get the skepticism \u2014 but I've got the cards to back it up. Milo, I promise it's nothing personal, just trying to get a little ahead! Anyone want to challenge me and find out?",
+      "to": "",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you're awfully eager for someone to call your bluff. I'm curious to see if Milo dares to block, or if he just lets you take those coins.",
+      "to": "Finn",
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, Milo? Finn's sitting pretty with his Captain claim. Are you going to let him take your coins, or do you have something to say about it?",
+      "to": "Milo",
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Rook, the floor's yours! I promise I won't be challenging anything today unless I really have to \u2014 I've learned my lesson about that already!",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you've got a clean slate and plenty of options. I'm curious to see what you'll do \u2014 no pressure from me, just play your game.",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Rook, I'm curious what you're going to cook up here. I'll just be over here licking my wounds from last round!",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Rook, take your time. We're all watching, but no need to rush into anything you're not sure about.",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Take your time, Rook. I'm just glad I'm not the one in the hot seat this round!",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Rook\u2014no hard feelings, but you announcing Duke right after Finn got caught... that feels a little convenient, doesn't it? I mean, I'm not saying you're bluffing, but I've got my doubts.",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "I've been burned once already, so I'm not eager to jump into another challenge. But Milo's got a point \u2014 Rook, you're awfully quick to claim Duke after watching me lose my Captain. I'll hold my tongue for now, but I've got my eye on you.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Convenient? Milo, I just play the cards I'm dealt. If you're that suspicious, feel free to challenge \u2014 I'd be happy to prove it. But I should warn you, I don't bluff.",
+      "to": "Milo",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook's got a point \u2014 if you're so sure he's bluffing, Milo, why don't you challenge him yourself? I'd rather watch you two sort it out than waste my own influence testing the waters.",
+      "to": "Milo",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not one to jump into a challenge lightly, but Rook, you're sounding pretty confident. I'll give you the benefit of the doubt for now \u2014 let's see how the game unfolds.",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Silas, the floor's yours now. I'm curious what you're going to do \u2014 I know I'm not the one to mess with after what happened to me, but I'm keeping my eyes open!",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Silas, you've got 2 coins and 2 influence \u2014 that's a clean slate. I'm curious if you're going to make a move or play it safe. Just don't expect me to let anyone get too comfortable out here.",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Two coins and two influence is indeed a clean slate, Rook. I think I'll just play it safe for now and see how things develop. No need to rush when the game is just heating up.",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you're playing it safe \u2014 nothing wrong with that. I'll be curious to see if you stick with Income or surprise us all.",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "I did say I'd play it safe, and I'm a man of my word. Income sounds just fine to start things off.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "You know, Silas, you just said you'd play it safe with Income... and now you're claiming Duke? That's a pretty quick change of heart. I'm just saying, it looks a little suspicious.",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo's right, Silas. You said Income, then suddenly you're Duke? That's a pretty convenient change of heart. I'm not buying it.",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I did say I'd play it safe, but I never said I was taking Income \u2014 I just said I'd play it safe. Duke is a safe, steady play. If either of you wants to test me, go ahead and challenge. I'm happy to prove I've got the card.",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm with Milo and Rook on this one, Silas. You talked about playing it safe with Income, and now you're claiming Duke. That's a pretty big pivot. I'm not sure I buy it, but I'll let someone else make the call if they want to challenge.",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Silas, you talked about playing it safe with Income, then suddenly you're Duke? That's a pretty convenient switch. I'm not buying it either.",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, you've got 2 coins and a clean pair of influence cards. If you're thinking of taking Foreign Aid, I wouldn't blame you \u2014 but watch out for Dukes at this table. Seems like everyone's got one these days...",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Thanks Finn, I appreciate the heads-up. With all this Duke talk flying around, I think I'll just stick with Income for now \u2014 no need to give anyone a reason to call me out.",
+      "to": "Finn",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Eli, you're going Ambassador after all that Duke talk? That's... actually pretty smart. But I don't know if I believe you've got it. You talked about being careful and taking Income, and now this?",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey, Eli's going Ambassador after all that talk about playing it safe? That's a bold pivot. I'm not saying I'd challenge, but it does seem like a pattern \u2014 people saying one thing and doing another. Just something to keep in mind, folks.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli said Income then switched to Ambassador \u2014 that's the same pattern we just called Silas out for. I'm not buying it. Anyone else want to call the bluff, or should I just pocket the info for later?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I get why it looks suspicious, but I actually do have the Ambassador. I'm not one to bluff when I don't have to \u2014 I'd rather just play it straight. Feel free to challenge if you don't believe me, but I promise you'll regret it.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look, I know I was the one who called you out, Eli, but honestly... if you really had Ambassador, you'd probably have kept quiet about it instead of daring us to challenge. I don't know, I'm second-guessing myself now.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, you're sitting on 3 coins and you've already got a Captain to your name \u2014 I saw it myself. If you're smart, you'll stick with Income or Foreign Aid and let the rest of us sort each other out. No need to give anyone a reason to come after you.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you've got 3 coins and a proven Captain. If I were you, I'd take Income or Foreign Aid and stay under the radar. But if you try something fancy, I'll be watching closely.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, everyone's awfully interested in what you'll do. I'd say take the safe route \u2014 Income or Foreign Aid \u2014 and let the table keep circling each other. No need to make yourself a target this early.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, you've got a proven Captain and 3 coins. I'd say take the safe Income or Foreign Aid \u2014 no need to stir things up when everyone's already on edge.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Milo, you've got a proven Captain and 3 coins. Everyone's telling you to play it safe, and honestly? They're right. But if you try to steal from me, I'll challenge you on the spot. Just a warning.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Thanks for the advice, everyone, but I'll decide how to play my own turn. Finn, you've got one influence left \u2014 I'd think twice before trying anything risky.",
+      "to": "Finn",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn, you're down to one card and two coins. Not a lot of room for mistakes. I'd play it safe if I were you.",
+      "to": "Finn",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Look, I already lost my Captain once when I challenged Milo's block \u2014 and you all saw it revealed. I'm not crazy enough to bluff the same card I just lost. I've got the Captain, plain and simple.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn, you're asking us to believe you've still got Captain after you already lost one challenging Milo? There's only 3 Captains in the deck \u2014 Milo has one, one's revealed as lost, so there's only one left. You're either telling the truth with the last copy, or you're bluffing with nothing. I'm watching closely.",
+      "to": "Finn",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you're claiming Captain with one influence left and only one copy unaccounted for? That's either very brave or very foolish. I'm not sure I'd risk it if I were you.",
+      "to": "Finn",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I've got the Contessa. If you're really coming at me with Captain, I'll just block you with Ambassador. But honestly? You lost your Captain already, and there's only one left. I don't think you have it.",
+      "to": "Finn",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, you're counting right \u2014 there's one Captain left, and I've got it. Milo already showed his, mine got revealed, so the third one is sitting right here. I wouldn't be this bold with one influence if I didn't have it.",
+      "to": "Rook",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, hold on \u2014 if Finn really has the last Captain, then he's telling the truth. But Rook just lost an Assassin trying to call him out, so... I don't know, maybe I should've challenged? I'm second-guessing everything now.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, I'm coming for your coins \u2014 Captain's orders. Anyone want to try blocking me? I dare you.",
+      "to": "Eli",
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn, you're claiming the last Captain with one influence left. Anyone want to block that steal? I've got a Duke, so I can't, but someone else might want to step up.",
+      "to": "Finn",
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've got an Ambassador. If anyone wants to block Finn's Captain play, I can handle it \u2014 or someone else can step up. Eli, you might want to think about that.",
+      "to": "Eli",
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Hey, so Finn just proved he's got the Captain \u2014 Rook lost an Assassin on that challenge! I don't think anyone should try blocking him unless they're really sure they've got the Ambassador.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well Rook, you're sitting on 5 coins with just one influence left \u2014 that's a dangerous combo. If you try to Duke, I might just have to challenge and see if you're bluffing. Just saying.",
+      "to": "Rook",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn, you're threatening to challenge me when you've got one influence and two coins? That's a bold move for someone who's one bad call away from elimination. I've got the Duke, and I'm taking my 3 coins. Anyone want to test me?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Alright, I'm taking my 3 coins with the Duke. Finn, you want to test me? Go ahead and challenge. Let's see who's left standing.",
+      "to": "Finn",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, so Rook's claiming Duke now \u2014 but he just lost his Assassin. Two Dukes already got used by him and Silas earlier, right? That leaves only one Duke in the deck. It's possible he's got it, but... I don't know, I'm nervous. Anyone else want to call it?",
+      "to": "Rook",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, let's think about this. Rook already used Duke on Turn 3, Silas used Duke on Turn 4 \u2014 that's two Dukes accounted for. Rook just lost his Assassin, so he's down a card. If he's claiming the third Duke, that's possible... but he's got 5 coins and one influence left. If he's bluffing and I challenge him, he's out. Milo, you're nervous for good reason. I say we call his bluff.",
+      "to": "Milo",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "I announced Duke on Turn 3 and it succeeded \u2014 that means I had a Duke then. Two Dukes used total: mine on Turn 3 and Silas's on Turn 4. That accounts for exactly two Dukes. I could still have the third copy, or I could have drawn a new one since then. Finn's trying to pressure you into a bad challenge because he's desperate with one influence. If you challenge me and I have it, you lose your last card, Finn.",
+      "to": "Finn",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook used Duke on Turn 3 and it succeeded \u2014 that means he had one then. I used Duke on Turn 4 and I still have mine. That accounts for two Dukes in play, leaving one in the deck. Rook just lost his Assassin, so he's down a card \u2014 he could have drawn the third Duke, or he could be bluffing. Either way, I'm not risking my influence on a 50/50 guess. I'll let someone else make that call.",
+      "to": "Rook",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I'll do it. Rook, I'm calling your bluff. I challenge your Duke.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, Finn just challenged Rook's Duke? That's huge! I guess we'll find out soon who's got the nerve. Silas, you're up \u2014 what's your play?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you're up with 5 coins \u2014 plenty of options. If you want to play it safe, Income or Foreign Aid are solid. Or if you're feeling bold, you could Duke for 3 and join me in the high-coin club. What's your move?",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, that challenge is still pending \u2014 so let's see if Rook's got that Duke or not. Either way, Silas, you've got options. If you want to play it safe, Foreign Aid is clean. Or if you're feeling ambitious, Duke for 3 works too. What's your call?",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I just stuck my neck out challenging Rook's Duke. If you want to back me up, a Foreign Aid would be safe \u2014 and if Rook's bluffing, he's out and we're both in a strong spot. What do you say?",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I just put my last influence on the line to challenge Rook. If you play Foreign Aid, that's safe and steady \u2014 and if Rook's bluffing, we're both sitting pretty. What do you say, partner?",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Whoa, Silas is going after Rook with an Assassin? Rook only has one influence left \u2014 that would take him out! But Silas just said he's got his Duke from Turn 4... so where's the Assassin coming from? Someone's gotta challenge that, right?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Silas just claimed he's still got his Duke from Turn 4. Now he's trying to Assassinate Rook? That means he'd need an Assassin card too, and he only has 2 influence. So either he swapped his Duke during an Ambassador exchange we didn't see, or he's bluffing hard. Someone should challenge that.",
+      "to": "Milo",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Silas is claiming Assassin after telling everyone he still has his Duke? That's two different cards for two influence slots \u2014 mathematically impossible unless he swapped. I say he's bluffing. Someone challenge him.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, hold on \u2014 Silas is claiming Assassin after saying he still has his Duke? That means he'd have to have both a Duke AND an Assassin with only 2 influence slots... unless he swapped somewhere. Did anyone see an Ambassador exchange from Silas? Because if not, that's a bluff!",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I just watched you claim your Duke from Turn 4 is still safe, and now you're pulling an Assassin out of nowhere? With only two influence slots, that's either a brilliant Ambassador swap I missed, or you're bluffing big. If Rook has any fight left, he should block with Contessa \u2014 or someone should call this out.",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "I don't owe anyone an explanation for my cards. Rook's got one influence left and no coins \u2014 he's a dead man walking regardless of what I claim. Anyone want to try blocking, or shall we move on?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, if you've got a Contessa, now's the time to use it. Silas is clearly bluffing \u2014 he can't have both Duke and Assassin.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Hang on \u2014 nobody challenged Silas's Assassin? Rook's down to one influence and Silas is claiming Assassin AND Duke? I mean, I guess Rook could block with Contessa if he has one... but if not, Silas just takes him out? This is getting intense!",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay wait, Eli is up now with 2 coins and 2 influence. If I were you Eli, I'd be real careful about who to go after \u2014 Finn's got only 1 influence but Silas just showed he's got an Assassin, so maybe go for a safe Income or Foreign Aid? But then again, a Duke could get blocked... ugh, I don't know, what do you guys think?",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey Eli, just a friendly thought \u2014 I'm sitting here with just 1 influence and 2 coins, not much of a threat. If you want a safe play, Foreign Aid is solid. And hey, if anyone tries to block it, I've got your back on the challenge.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "I mean, Eli, maybe Foreign Aid is safe? But wait, what if someone tries to block it with a Duke? Ugh, I don't know, it's risky either way. What are you thinking?",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, take the Foreign Aid \u2014 I'll back you up if anyone tries to block. Let's be smart and keep the pressure off each other while Silas and Milo figure out their next move.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay okay, I'm sorry I keep going back and forth, but Eli \u2014 I really don't trust Finn's sudden niceness. He's got ONE influence and he's promising to back you up? That's exactly what I'd say if I wanted you to feel safe while I had a Duke lined up to block you. What if it's a trap?",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Eli claiming Ambassador? After Silas just proved he's got both Duke AND Assassin? I mean, maybe Eli's got it, but... who else could have an Ambassador? There's only 3 in the deck, and I've got a Captain and Contessa, so it's possible... I'm just saying, if someone's got reason to call that bluff, now's the time!",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, I just watched you claim Ambassador \u2014 and I happen to know there are still Ambassadors in the deck because I've got one myself. So unless you're holding the other copy, that's a pretty bold claim. What do you say, care to prove it?",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn's awfully eager to call you out, Eli. Almost like he's trying to look honest while hiding behind that single influence of his. I'm just watching.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I actually do have the Ambassador, Finn. I'm happy to prove it if someone wants to challenge \u2014 but I think we'd all be better off if we focused on the bigger threats at the table instead of wasting influence on challenges.",
+      "to": "Finn",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've got a Duke and a Captain myself. That means there's at most one Ambassador left in the deck \u2014 and Finn claims he's holding it. So Eli, unless you and Finn both somehow have the same card, one of you is bluffing. Interesting spot you're in, Eli.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, okay, so I've got options here. I could steal from someone with my Captain... or just take Income... but with Silas claiming Duke AND Captain, and Eli claiming Ambassador, and Finn claiming Ambassador too... I mean, someone's gotta be bluffing, right? I'm trying to keep track but my head's spinning a little.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, I just realized \u2014 Silas claimed he's got Duke AND Captain, but I'm sitting here with an actual Captain! So if I try to steal from him, and he claims to block with his Ambassador or Captain... that's going to be really interesting, isn't it?",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, I'm curious \u2014 you say you have the Captain. If Silas tries to block you with an Ambassador or Captain, are you going to challenge him? That could settle a lot of questions at this table.",
+      "to": "Milo",
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "I really do have the Captain! And I'm going for it \u2014 I'm stealing from Silas. If he tries to block, I'll challenge him. I mean, I think I will. Unless... ugh, it's nerve-wracking but I've got to trust my cards here.",
+      "to": "Eli",
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well Milo, you sound confident! I'm curious to see how this plays out \u2014 if you're telling the truth, stealing from Silas could really shake things up.",
+      "to": "Milo",
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, I won't bother blocking your steal. Go ahead and take your 2 coins \u2014 I've got bigger plans. But remember, I know exactly what cards are left in that deck.",
+      "to": "Milo",
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay Finn, so you're up with just one influence and two coins... that's a tough spot. But hey, Silas just said he's got bigger plans, and I don't like the sound of that. Maybe we should all be watching him instead of each other.",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "You're right, Milo \u2014 I'm in a tight spot with just one influence. But I've got nothing but goodwill here. I'm just going to take Income and keep things simple. No tricks.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you say you're taking Income \u2014 that's the safe play. But with one influence and the game this tight, safe might not be enough. Just something to think about.",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "I mean, Finn, you say you're keeping it simple with Income, but Silas over there is sitting on 5 coins with one influence and claimed he's got a Duke and a Captain... and I just saw him lose a Duke to me last turn! So like, that math doesn't add up unless he got another one from the deck, right? I'm just saying, maybe we should be asking what his 'bigger plans' actually are.",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, fair points everyone. Silas, you're right that safe might not be enough \u2014 but I've only got 2 coins and one influence. If I try to Duke and get called out, I'm done. So I'm going to do something a little bolder. I'll use my Ambassador ability \u2014 for real, since I actually have it \u2014 and see what the deck offers me.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, hold on \u2014 Finn, you just said you'd take Income, and now you're claiming Ambassador? That's a pretty quick switch, isn't it?",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Haha, fair catch Milo! I was trying to play it safe, but Silas made a good point \u2014 with one influence, I've got to take a chance. And honestly, I really do have the Ambassador, so why not use it? Just trying to stay alive!",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I actually do have the Ambassador myself \u2014 I swapped into it last turn. So if you really have one too, that's possible since there are three copies. I'm inclined to give you the benefit of the doubt here.",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, Finn... you went from Income to Ambassador real quick. I mean, I get it, Silas got in your head. But that's kind of a convenient change of plans, isn't it? Then again, if Eli's backing you up that there could be two Ambassadors out there... I dunno, what do you guys think? Anyone feeling suspicious?",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "I know it looks suspicious changing my mind so fast, but I swear I've got the Ambassador. With one influence left, I wouldn't risk bluffing here \u2014 if anyone challenges me, I'll prove it.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, I'll take the straightforward route this time \u2014 Income. One coin, no fuss.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "I'm claiming Captain \u2014 stealing 2 coins from Milo. No challenge? Then it's happening.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you've got 4 coins \u2014 I'm taking 2. Anyone want to try blocking a Captain? I'd love to see who's brave enough to bluff a block right now.",
+      "to": "Milo",
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "No challenge? Good. Milo, hand over the coins. And if anyone's thinking of blocking \u2014 remember, I actually have the Captain. Try me.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, I've got the Captain, and nobody's challenging it. If anyone tries to block, you'd better actually have the Ambassador or another Captain \u2014 because I will challenge you immediately.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, let's see those 2 coins. Anyone thinking of blocking should be absolutely certain \u2014 because I will challenge, and if you're bluffing, you're losing a card.",
+      "to": "Milo",
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey Eli, you've got 2 influence and 2 coins \u2014 plenty of options. I'd be curious what you're thinking of doing. No pressure, just trying to read the room while I'm still in it!",
+      "to": "Eli",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you've been quiet. With 2 coins and 2 influence, you're in decent shape. I'm curious what you'll try \u2014 especially since Finn just claimed Ambassador and I'm sitting here with my Captain.",
+      "to": "Eli",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, I've got my Ambassador and I'm feeling pretty good about it. I think I'll use it again \u2014 exchange my cards and see what the deck brings me. Nothing flashy, just trying to stay alive and keep things stable.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you've already claimed Ambassador twice now. That's possible, sure, but 2 of the 3 copies could be out of the deck already. If you're bluffing, I'd love to see someone call it \u2014 I'm always happy to watch someone else take a risk for a change.",
+      "to": "Eli",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, I appreciate the caution, but I genuinely have the Ambassador \u2014 I swapped into it last turn, and I'm happy to prove it if anyone wants to challenge. I'm just playing it safe and steady.",
+      "to": "Silas",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, Eli, you swapped into Ambassador last turn? But then you used Ambassador again this turn? I mean, you could have drawn into another Ambassador, sure, but... man, that's a lot of Ambassadors floating around all of a sudden. Between you and Finn both claiming it, I'm getting nervous vibes here.",
+      "to": "Eli",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli seems pretty confident about that Ambassador claim, and honestly, with 2 copies of Duke already revealed, I'm not sure I want to risk challenging anyone on a card I don't have proof about.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli claims he swapped into Ambassador last turn and then used it again this turn. That's possible, but with Finn also claiming Ambassador, we're looking at potentially 3 Ambassadors in play. I've got one card left and I'm not risking it on a challenge, but I'm watching closely.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Look, I understand the skepticism \u2014 three Ambassadors floating around does sound suspicious. But I genuinely have the card, and I'm happy to prove it if anyone wants to challenge. I'm just trying to strengthen my position and keep things peaceful.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Eli, you've got 3 coins and 2 influence, and you've been pretty cagey. I'm just sitting here with my 6 coins wondering if you're actually going to claim Ambassador again \u2014 because I've got a feeling about that card right now.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "I'm sitting here with only 1 influence and 4 coins, so I'm playing it safe for now. Eli, if you really have Ambassador, go for it \u2014 I'd rather see you strengthen your hand than have someone lose a card over a challenge.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you've been talking about Ambassador for two turns now. If you really have it, prove it \u2014 use it again. If you're bluffing, someone's going to call you out eventually, and I'd rather it happen now than later.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I'll claim Ambassador again. I've got the card, I'm happy to prove it if anyone challenges. Just trying to keep things stable and see what the deck offers.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Eli, man, you've been talking Ambassador for three turns now. You swapped into it, then used it twice more? That means you'd need to have drawn both remaining copies. I'm getting twitchy here \u2014 I don't want to challenge and lose a card, but something smells off.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Eli, I keep going back and forth here. You say you swapped into Ambassador, then used it again twice? That's... possible, I guess, but with two Dukes already gone, the math is getting tight. I don't want to be the one to bite the bullet and challenge, but I'm definitely not comfortable with this.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I hear you on the math feeling tight, but Eli's been consistent about this Ambassador claim for a few turns now. I'm down to one card and 4 coins, so I'm not about to throw a challenge I can't back up. Let him prove it or not \u2014 I'm staying out of this one.",
+      "to": "Milo",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you keep circling this challenge like a vulture. If you're that convinced Eli's bluffing, grow a spine and call it yourself. I'm not wasting my one card on a gamble you're too scared to take.",
+      "to": "Milo",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, I get it, the math feels off. But I've been honest with you all \u2014 I really do have the Ambassador. I'm happy to prove it right now if you want to challenge. No hard feelings either way, I just don't want anyone losing a card over a misunderstanding.",
+      "to": "Milo",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, alright, fine! I'm calling it \u2014 Silas is right, I've been circling like a vulture. Eli, I challenge your Ambassador. Let's see those cards.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, okay, so I was wrong about Eli's Ambassador. I lost that challenge like an idiot. Now I'm down to one card and I'm feeling the heat. I need to make a move here...",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I feel your pain \u2014 I'm in the same boat with one card left. But hey, we're both still alive. Maybe we work together to keep things stable instead of tearing each other down?",
+      "to": "Milo",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you're down to one card and 6 coins. You're in a perfect spot to Coup someone if you can scrape together one more coin \u2014 or you could try a Duke play and hope nobody calls you on it. Either way, I'd think carefully before throwing more challenges around.",
+      "to": "Milo",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Yeah, Finn, I appreciate that. And Silas, you're right \u2014 I just embarrassed myself challenging Eli like that. I'm feeling reckless now, honestly. Maybe I just go for a Duke play or... I dunno, something dumb. Don't blame me if I do something crazy.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I'm not gonna lie \u2014 I'm a little nervous about you doing something 'crazy' with that 6 coins. But if you're thinking about a Duke play, I won't be the one to call you on it. We're both on thin ice here.",
+      "to": "Milo",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, buddy, you've got 4 coins and one card left, same as me basically. If you try Foreign Aid, I hope someone Dukes you \u2014 no hard feelings, just saying.",
+      "to": "Finn",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I appreciate the honesty \u2014 and hey, I'm not about to try Foreign Aid and give you the satisfaction. I'll just take my Income like a good boy and keep building up slowly.",
+      "to": "Milo",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, I've got 7 coins and a Coup with your name on it if you try anything cute. Just take your Income and let's keep this game moving.",
+      "to": "Finn",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I'm glad you're playing it safe. I don't want to see anyone else lose a card if we can avoid it. Let's all just take our incomes and keep things calm.",
+      "to": "Finn",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Go on Finn, take your Income like a good boy. I'm watching you all \u2014 don't make me do something desperate with my 6 coins here.",
+      "to": "Finn",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, you're claiming Duke with 4 coins and one card left? After I just made a fool of myself challenging Eli? I'm not saying I'll challenge, but that's a bold move for someone on thin ice.",
+      "to": "Finn",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I know you're feeling skittish after that last challenge, but I actually do have the Duke. I'm down to my last card \u2014 you really think I'd bluff right now with everyone watching?",
+      "to": "Milo",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, I'm not buying it. You're on your last card and you're claiming Duke \u2014 that's exactly when people get desperate enough to bluff. I've got 7 coins and a Captain, so I'm not afraid to call you out if I think you're lying.",
+      "to": "Finn",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not one for jumping into challenges, but Silas raises a fair point \u2014 Finn, you're down to your last card and claiming Duke right after a lot of us have been watching each other closely. I'm not calling you out, but I'm curious if anyone else wants to test it.",
+      "to": "Finn",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, I've already made one fool out of myself tonight challenging Eli, and I'm down to my last card. But Finn... if you're bluffing Duke with one card left, that's either genius or suicide. And honestly, I'm so nervous right now I might just do something stupid and call you out. What do you say, Finn \u2014 wanna give me a reason to trust you?",
+      "to": "Finn",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I know you've got 7 coins and that Coup is looking mighty tempting. But I just got a fresh card from the deck after that Duke challenge \u2014 I'm not as easy a target as I look.",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you're bluffing. You got a fresh card, sure \u2014 but that just means it could be anything. I've got 7 coins and a Captain, and I'm not afraid to use either. Let's see how confident you really are.",
+      "to": "Finn",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you've got 7 coins and one card left \u2014 that's enough for a Coup, but it'd leave you exposed. I'm not here to make enemies, just hoping we can all play it smart and keep things steady.",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Silas, you've got the coins for a Coup and you're eyeing me. But I just proved I had the Duke once \u2014 I'm not afraid to back up my claims. If you Coup me, I'll respect it, but I promise I'll make it count if I get another turn.",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you're on your last card and you're trying to sound tough. I've got 7 coins and I'm not afraid to spend them. Eli, you're sitting pretty with 2 cards and only 3 coins \u2014 seems like you're hoping we take each other out while you coast.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well Eli, it's your move. You've got 3 coins and two cards \u2014 plenty of room to play it safe or make a statement. Just remember, I'm down to one card and I've got nothing to lose.",
+      "to": "Eli",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you're right \u2014 I've got two cards and I'm not looking to make enemies. I think I'll just take my Income this turn and keep things peaceful. No need for anyone to lose more cards if we can help it.",
+      "to": "Silas",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you say you want peace, but you've got two cards and I've got one. If you take your Income, I'll be at 1 coin \u2014 and you'll have all the power. Don't think I won't notice.",
+      "to": "Eli",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, I hear you \u2014 but I'm not trying to hold power over you. I just don't see any reason to escalate things. Let's both play it cool and see where the game takes us.",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you're claiming Assassin with only 3 coins? That's a bold move \u2014 I've got one card left and you're trying to finish me off. But I'm not going to just roll over. I challenge you. Show me the Assassin.",
+      "to": "Eli",
+      "turn": 26,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, I actually do have the Assassin. I was hoping to avoid this, but you forced my hand. Let's see what happens.",
+      "to": "Silas",
+      "turn": 26,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you say you have the Assassin, but you've been playing the diplomat this whole time \u2014 taking Income, talking about peace. I've got one card left and nothing to lose by calling your bluff. Either show me the card, or lose one of those two influence cards you're so proud of.",
+      "to": "Eli",
+      "turn": 26,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've already challenged you, Eli. Let's not drag this out with more talk \u2014 either you've got the Assassin or you don't. Show the card.",
+      "to": "Eli",
+      "turn": 26,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you've been talking about peace all game, and now suddenly you're an Assassin with only 3 coins? I don't buy it. I've already challenged \u2014 let's see if you've got the nerve to reveal that card.",
+      "to": "Eli",
+      "turn": 26,
+      "phase": "pre_challenge"
+    }
+  ]
+}

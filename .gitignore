@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.DS_Store
+Thumbs.db
+
+# API Keys — keep these OUT of version control
+**/config.yaml
+!**/config/config.yaml.example
+
+# OS
+*.log

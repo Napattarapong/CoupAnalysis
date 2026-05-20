@@ -1,0 +1,5207 @@
+{
+  "game_id": "20260519_130610_282613",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Finn",
+          "cards": [
+            "Contessa",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Orion",
+          "cards": [
+            "Ambassador",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Rook",
+          "cards": [
+            "Assassin",
+            "Assassin"
+          ]
+        },
+        {
+          "name": "Blaze",
+          "cards": [
+            "Contessa",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Cedric",
+          "cards": [
+            "Duke",
+            "Contessa"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Finn"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Finn",
+      "actual_cards": [
+        "Ambassador",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": ""
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Finn",
+      "success": true,
+      "message": "Success",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 6
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Finn",
+      "action": "Duke",
+      "turn": 6
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Assassin",
+      "turn": 6
+    },
+    {
+      "type": "challenge_result",
+      "message": "Finn had Duke. Rook loses influence.",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Blaze"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Finn"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Assassin",
+      "target": "Blaze",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 8
+    },
+    {
+      "type": "block",
+      "blocker": "Blaze",
+      "player": "Rook",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Assassin",
+      "target": "Blaze",
+      "success": false,
+      "message": "Blocked by Blaze",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 9
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Blaze",
+      "action": "Duke",
+      "turn": 9
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Assassin",
+      "turn": 9
+    },
+    {
+      "type": "challenge_result",
+      "message": "Blaze had Duke. Rook loses influence.",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Rook",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Orion"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Orion",
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Captain",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Orion",
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 10,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 10,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 20
+    },
+    {
+      "type": "challenge",
+      "challenger": "Finn",
+      "player": "Orion",
+      "action": "Ambassador",
+      "turn": 20
+    },
+    {
+      "type": "influence_lost",
+      "player": "Finn",
+      "card": "Ambassador",
+      "turn": 20
+    },
+    {
+      "type": "challenge_result",
+      "message": "Orion had Ambassador. Finn loses influence.",
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 10,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 21
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 21
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 10,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Coup",
+      "target": "Blaze",
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "influence_lost",
+      "player": "Blaze",
+      "card": "Contessa",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Coup",
+      "target": "Blaze",
+      "success": true,
+      "message": "Success",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 27,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 27
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 27
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 27
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 28,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 28
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 28
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 28
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 29,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 29
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 29
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 29
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 30,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 30
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 30
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 30
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 31,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 31
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 31
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 31
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 32,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Blaze"
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 32
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 32
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 32
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 32
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 32
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 32
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 33,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Finn"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Finn"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 33
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Finn",
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 33
+    },
+    {
+      "type": "influence_lost",
+      "player": "Finn",
+      "card": "Duke",
+      "turn": 33
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Finn",
+      "success": true,
+      "message": "Success",
+      "turn": 33
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Finn",
+      "turn": 33
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 34,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 34
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 34
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 34
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 34
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 34
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 35,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Cedric"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 35
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Coup",
+      "target": "Cedric",
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 35
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Duke",
+      "turn": 35
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Coup",
+      "target": "Cedric",
+      "success": true,
+      "message": "Success",
+      "turn": 35
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 36,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 36
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 36
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 36
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 37,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Orion"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 37
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Coup",
+      "target": "Orion",
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 37
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Ambassador",
+      "turn": 37
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Coup",
+      "target": "Orion",
+      "success": true,
+      "message": "Success",
+      "turn": 37
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Orion",
+      "turn": 37
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 38,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 38
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 38
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 38
+    },
+    {
+      "type": "challenge",
+      "challenger": "Cedric",
+      "player": "Blaze",
+      "action": "Duke",
+      "turn": 38
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Contessa",
+      "turn": 38
+    },
+    {
+      "type": "challenge_result",
+      "message": "Blaze had Duke. Cedric loses influence.",
+      "turn": 38
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 38
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Cedric",
+      "turn": 38
+    },
+    {
+      "type": "game_over",
+      "winner": "Blaze",
+      "turns": 38
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Rook",
+      "message": "Let's get this game moving. I'm watching closely for bluffs \u2014 I don't like being lied to.",
+      "to": "Finn",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I'm in no rush. Let's see what Finn does first \u2014 actions speak louder than words.",
+      "to": "Rook",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I'll kick things off with a Duke claim. I actually have the card \u2014 no bluff here. Anyone want to challenge and find out the hard way?",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn, I'll take you at your word for now. No need to escalate this early \u2014 let's see how the game unfolds.",
+      "to": "Finn",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn, you sound awfully confident for someone sitting on a Duke. I've got one too \u2014 which means there are only two left in the deck. You sure you want to bet your influence on that claim?",
+      "to": "Finn",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook's telling us he has a Duke too. That means at most two Dukes left in the deck, and Finn's claiming one. I'm not one to gamble on a 50/50 this early \u2014 I'll let it pass.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, you're welcome to challenge if you want. But I'll say it plainly \u2014 I do have the Duke. That means there's only one left in the deck, not two. I'm just being honest about my play.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, I'm curious what you're thinking here. You've got 2 coins \u2014 plenty of options. I'd be happy to team up with you if you want to keep the heat off each other.",
+      "to": "Orion",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I appreciate the offer, Finn, but I play my own game. I'll be taking a straightforward approach this turn \u2014 nothing flashy, just steady play.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Orion, you say you're playing your own game. That's fine \u2014 but with 2 coins and no claims yet, you're either about to take income or foreign aid. If it's foreign aid, I'm going to assume someone at this table will block it. Just a heads up.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, you've been quiet. Steady play sounds boring \u2014 I'm more interested in seeing if you've got the guts to make a real move or if you're just going to collect your 2 coins like a good little citizen.",
+      "to": "Orion",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you've got options. If you're going for Foreign Aid, just know someone might try to block it. But if you're feeling bold, there are other paths. I'm just watching for now.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, I like you, so I'll give you one chance to back off. I'm holding a Contessa \u2014 you try to assassinate me and you'll waste your 3 coins. But if you're actually trying to steal from me as a Captain... well, I've got a Duke, not an Ambassador. So that part would work. Which is it?",
+      "to": "Orion",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm playing my Captain card, which I actually hold. Finn, you admitted you don't have an Ambassador to block me \u2014 so this steal is going through. Simple as that.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Orion, you're awfully quick to announce your Captain. Finn practically dared you to steal from him \u2014 and you took the bait without hesitation. That's either gutsy or foolish. I'm leaning toward the latter.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, I say let him try it. Finn practically laid out his whole hand for us \u2014 Duke and Contessa, apparently. If Orion's really got that Captain, Finn's losing 2 coins, and we get to see what cards are really out there. I'm not challenging \u2014 let's see who's bluffing who.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, I'll be honest with you \u2014 I don't have an Ambassador to block your Captain. So if you really have it, go ahead and take my coins. But if you're bluffing, now's your last chance to back down before someone calls you on it.",
+      "to": "Orion",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "I'm calling it now \u2014 Finn's been talking too much. He claimed Duke and Contessa both? That's two different cards he supposedly holds. I've got one of those cards myself, so I know at least one of his claims is a lie.",
+      "to": "Finn",
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook's got a point \u2014 Finn's been running his mouth a little too freely. Duke AND Contessa? That's convenient. I say let Orion's Captain go through and see what Finn's really holding.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Interesting situation. Finn claimed Duke and Contessa \u2014 statistically unlikely but not impossible. I'm curious to see how this resolves before I make any moves. No need for me to intervene here.",
+      "to": "",
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "The block window's open. If anyone here has an Ambassador or Captain, now's the time to speak up and stop this steal. Otherwise, Orion's taking Finn's coins and we learn nothing.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I've got nothing to block with, and I'm not about to lie about having an Ambassador. Let the steal go through \u2014 I want to see what Finn's made of.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Orion already took 2 of my coins, and I'm still standing. Rook, you're up with 2 coins \u2014 if you're thinking Foreign Aid, I won't block you. I'm not here to bully anyone. Let's keep this table friendly.",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Rook, I'm not going to block your Foreign Aid if that's what you're considering. I've got nothing against steady play \u2014 take your 2 coins and let's keep this game moving.",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "I've got two Assassins in my hand. Finn claimed Duke AND Contessa \u2014 that's two different cards. I'm sitting on one of those, so I know he's lying about at least one. Anyone want to help me call his bluff and thin the herd?",
+      "to": "Blaze",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, if you've really got two Assassins, you should know better than anyone how easy it is to talk big. Finn's mouth is running, sure \u2014 but you've been threatening a challenge for two turns now without pulling the trigger. Either put up or shut up.",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook, I've been watching this table carefully. You've been threatening a challenge for a while now. If you actually have two Assassins, that's interesting \u2014 but I'd rather see what you do on your turn than hear more claims. Actions speak louder than words.",
+      "to": "Rook",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you've got 2 coins and a lot of opinions. Let's see if you've got cards to back them up \u2014 or if you're just another mouth at the table.",
+      "to": "Blaze",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, you want to see my cards? Fine. I'll play it simple \u2014 I'm taking Income. No bluffs, no drama. That's the kind of player I am. Now what's your excuse for all that talk?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, playing it safe with Income is fine \u2014 but with 2 coins, you could also claim Duke for 3 and nobody here has proven they'd challenge you. Just something to consider.",
+      "to": "Blaze",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you said Income. That's safe. But Cedric's right \u2014 with 2 coins, you could claim Duke and nobody's challenged a Duke yet this game. What are you hiding?",
+      "to": "Blaze",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric and Rook, you're both awfully interested in what I'm hiding. Fine \u2014 since you're so curious, I'll claim Duke and take 3 coins. Anyone want to challenge me, or are we done with the questions?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "I actually do have Duke. Rook's been running his mouth claiming he knows what I'm holding, but let's see if Blaze here is bluffing or not. I'll hold my challenge for now.",
+      "to": "Blaze",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Blaze, you're claiming Duke after just saying you'd play Income. That's a quick pivot. I'm not going to challenge you \u2014 I prefer to play my own hand rather than gamble on yours. But the table's watching.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze pivoted from Income to Duke real fast after I called you out. That's a tell if I've ever seen one. I'll challenge you right now \u2014 prove you've got Duke or lose a card.",
+      "to": "Blaze",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, you want to challenge me? Go ahead. I've got the Duke. But I'll warn you \u2014 if you waste your influence on a bad challenge, you're not going to last long at this table.",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook, you're already committed to the challenge. Let's see if Blaze has the Duke or not. I'll stay out of this one \u2014 I'd rather watch and learn.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Cedric, you've got 2 coins and the floor. If you want to claim Duke, I won't challenge you \u2014 I know there's at least one Duke out here besides mine, and I'd rather see us all build up than tear each other down.",
+      "to": "Cedric",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm staying out of this one. Let Cedric play his turn however he sees fit.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Cedric, you've got 2 coins and Finn's practically begging you to claim Duke. I don't trust that for a second \u2014 he's setting you up. Don't fall for it.",
+      "to": "Cedric",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, the whole table's watching your move. Finn's offering you free reign on Duke, but Rook smells a trap. I've got your back either way \u2014 I'd rather see you take those coins than let them dictate your play.",
+      "to": "Cedric",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I appreciate the advice from all sides, but I'll play this one straight. I'm claiming Duke and taking 3 coins. If anyone wants to challenge, now's the time.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I've got 3 coins and plenty of options. I'm thinking I'll claim Duke and take 3 \u2014 unless anyone's feeling brave enough to challenge me. I've got the card, so you'd be wasting an influence.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn, you're claiming Duke again. That's the third time tonight. I'm not going to challenge you \u2014 I'll let the deck sort it out eventually. But just know I've got my eyes on the numbers.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "That's a third straight Duke claim from you, Finn. Two Dukes are already accounted for \u2014 Blaze proved it when I challenged him. That means there's only one Duke left in the deck. You're either holding it or bluffing. I'm feeling lucky \u2014 I challenge you.",
+      "to": "Finn",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook's calling you out, Finn. I've already shown my Duke, so he's right \u2014 there's only one left. If you've got it, prove him wrong and take his influence.",
+      "to": "Finn",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Rook, you're calling my bluff? Let's settle this. I've got the Duke right here \u2014 I'll reveal it and you'll be down an influence.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Rook already challenged Finn, so the challenge window is closed. Let's see the reveal and move on.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "I already called you out, Finn. Put up or shut up \u2014 show us the Duke.",
+      "to": "Finn",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook already issued the challenge \u2014 let's see Finn's reveal before we pile on. If he's bluffing, we'll know soon enough. If he's not, Rook just lost an influence for nothing.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm staying out of this challenge. Rook's made his call, and we'll see the result soon enough. No need for more noise.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Rook's already called the challenge, and Finn claims he has the Duke. Let's see the reveal \u2014 no point in more debate until we know who's telling the truth.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Rook \u2014 you challenged my Duke and lost your Assassin. That's one influence down for you. Hope you've got something good left in that last card.",
+      "to": "Rook",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'll take a measured approach here. I'm claiming Captain and stealing 2 coins from Rook. He's down to one influence, so I'd rather take from someone who's already weakened than provoke a stronger player.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Orion, you're coming after me with a Captain claim? I've only got one card left \u2014 and you're betting I can't block it. That's a bold move for someone who hasn't shown a single card all game.",
+      "to": "Orion",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, you're going after Rook while he's down? That's a smart move, but let's be real \u2014 you haven't shown a single card all game. If you're bluffing that Captain claim, Rook might just call you out and flip the script.",
+      "to": "Orion",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I have the Captain, Rook. You can challenge if you want, but you'll lose your last influence. I'm playing a clean game \u2014 no bluffs, no risks.",
+      "to": "Rook",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, you're claiming Ambassador now? You just left the challenge window open \u2014 and you've been playing it safe all game. I'm curious, are you actually holding that Ambassador, or are you fishing for cards?",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I do have the Ambassador, Finn. I'm not one to bluff \u2014 I prefer to play with actual cards in hand. You're welcome to challenge if you think otherwise.",
+      "to": "Finn",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Orion, you've been playing coy all game \u2014 no one's seen a single card from you. Now suddenly you're an Ambassador? Finn's right to be suspicious. I've got nothing left to lose, and I'm watching you closely.",
+      "to": "Orion",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, you've been riding that 'clean game' claim all match, but nobody's seen a single card from you. Rook's got nothing to lose, and Finn's already suspicious. I say if you're bluffing, now's the time for someone to call you out.",
+      "to": "Orion",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion's been playing it safe all game, but no one's seen a card from him yet. I'm not convinced he's bluffing \u2014 he's too careful for that. Let him have his Ambassador exchange, I say.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, you're down to one influence and I know you're hurting from that challenge you lost. But hey \u2014 I respect you for having the guts to call me out. No hard feelings. If you want to rebuild, I'd say play it safe with an Income or Foreign Aid this turn.",
+      "to": "Rook",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Rook, you're down to one influence and sitting on 3 coins. If you play it safe with Income or Foreign Aid, no one's going to challenge you. Don't let pride cost you the game.",
+      "to": "Rook",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Sitting here with 3 coins, one card, and a lot of you telling me to play nice. Finn, you stole my Assassin fair and square \u2014 I respect that. But both you and Orion telling me to play it safe? That's exactly what someone says when they want me weak and predictable.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, listen to me. Finn and Orion are both trying to talk you into playing soft \u2014 that's because they're afraid of what a desperate player with nothing to lose might do. You've got 3 coins and one card. If I were you, I'd make a move that keeps people guessing. Don't let them bully you into playing their game.",
+      "to": "Rook",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, you're awfully eager to push Rook into making a risky play. Sounds like someone wants to see Rook lose that last influence without having to do it yourself.",
+      "to": "Blaze",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, you're down to one influence and you're claiming Assassin against Blaze? That's a bold play for someone who just lost their Assassin to me. If you're bluffing and get challenged, you're out of the game. I almost respect the guts \u2014 but I'm not sure it's smart.",
+      "to": "Rook",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Rook just lost his Assassin to Finn's challenge. He's claiming Assassin again with only 3 coins and one influence left. That's either a desperate bluff or he drew a new Assassin from the deck. Given he's got nothing to lose, I'd say he's probably bluffing \u2014 but that's Blaze's call to challenge, not mine.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "You're all doing exactly what I'd expect \u2014 circling like vultures, trying to talk Blaze into challenging me so you don't have to get your hands dirty. Blaze, you've got 5 coins and two cards. If I were bluffing, you'd be stupid not to call me out. So go ahead \u2014 call it.",
+      "to": "Blaze",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, you just lost your Assassin to Finn two turns ago. You're telling me you magically drew another one from the deck? That's a hell of a coincidence. I'm calling your bluff \u2014 challenge.",
+      "to": "Rook",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze made the right call. Rook just lost his Assassin \u2014 drawing another one is possible but unlikely. If Rook had a real Assassin, he'd have played it safer earlier. I'm with Blaze on this one.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Rook \u2014 Blaze called you out and you didn't fold. You're either holding that Assassin or you're the bravest bluffer at this table. Either way, I'm not the one who needs to challenge here.",
+      "to": "Rook",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Rook didn't fold when Blaze challenged him. That means he's either got the Assassin or he's committed to the bluff. Either way, Blaze is about to lose an influence if no one blocks. I'd say Blaze should be hoping for a Contessa right about now.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you challenged me and lost. Now I'm coming for you. Anyone want to claim Contessa and try to save him?",
+      "to": "Blaze",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, everyone's waiting to see if I claim Contessa. Well, I'm not going down that easy. I'm blocking Rook's assassination. Contessa.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze claims Contessa, but no one's seen a Contessa all game. Rook's already proven he's holding the Assassin. If Blaze is bluffing, this is the moment to call him out, Rook. You've got nothing to lose.",
+      "to": "Rook",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, you claimed Contessa to block Rook's assassination. That's a bold defensive claim \u2014 but if you're bluffing, Rook's got you dead to rights. I'm just watching to see how this plays out.",
+      "to": "Blaze",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Blaze, you're in a tough spot. Rook proved he has the Assassin, and you're claiming Contessa with no evidence. If Rook challenges you, you lose an influence. If he doesn't, you survive. Either way, this is between you two.",
+      "to": "Blaze",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you claimed Contessa to block my Assassin. I've got one card left and nothing to lose. I'm calling your bluff \u2014 challenge.",
+      "to": "Blaze",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook's challenge is the right move here. If Blaze had a Contessa, she'd have revealed it by now to prove Rook wrong. This should be an easy call.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, well \u2014 Rook challenged Blaze's Contessa and Blaze didn't immediately reveal. That's usually a bad sign for Blaze. Looks like Rook's about to even the score.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze just claimed Duke, and I'm sitting here thinking \u2014 we've already seen one Duke (mine) and Blaze claimed Duke on turn 4 too. Two Dukes in play already? That's possible, but with only 5 cards left in the deck, the odds are getting thin. Anyone else curious about Blaze's finances?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, you're really grasping at straws here. I've claimed Duke twice \u2014 once on turn 4, and now. You think I'd be stupid enough to bluff the same card twice when I know you're holding one? I've got the Duke, plain and simple. Anyone who wants to challenge me can step up and lose an influence just like Rook did.",
+      "to": "Finn",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you claimed Duke on turn 4 and now again. Finn revealed his Duke when challenged. That's two Dukes accounted for. With only 3 copies in the deck and 5 cards left, the odds you're holding the third Duke are plausible but not certain. I'm not ready to lose an influence over a hunch, so I'll let this one pass.",
+      "to": "Blaze",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey Blaze, you make a good point \u2014 I wouldn't expect you to bluff the same card twice knowing I held one. But here's the thing: I had the Duke, yes, but I swapped it out when I played Ambassador last turn. So right now? I have no idea how many Dukes are actually left. Could be zero, could be one. I'm just saying, it's worth thinking about.",
+      "to": "Blaze",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, you're really trying to stir up doubt because you swapped your Duke. That's cute. But I've got the third Duke, and I'll prove it to anyone dumb enough to challenge me. Cedric already said it \u2014 he's not losing an influence over a hunch. Anyone else want to take that risk?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Cedric, you've got 3 coins and a lot of options. If you're smart, you'll go for a safe Income or Foreign Aid \u2014 but if you're feeling bold, I've got your back if things get messy. Just saying.",
+      "to": "Cedric",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, with 3 coins you're in a decent spot. Income or Ambassador would be safe plays \u2014 no need to take unnecessary risks this early.",
+      "to": "Cedric",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, don't let them talk you into being timid. You've got 3 coins \u2014 plenty of room to make a real play. These guys are handing you safe advice because they want an easy target later.",
+      "to": "Cedric",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I appreciate the advice from all sides. With 3 coins and two solid cards, I'm in no rush. I'll take the safe route for now \u2014 no need to tip my hand or make enemies this early.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, you're awfully chatty for someone who just dumped his Duke. You're trying to scare everyone into playing slow while you rebuild. I see right through it.",
+      "to": "Finn",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Cedric, you just watched Blaze survive a challenge on Duke, and you know I had one earlier. That's two Dukes accounted for. You're either holding the third copy... or you're bluffing into a minefield. What's your play here?",
+      "to": "Cedric",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, you're trying to set up Cedric to take a fall. I've got the third Duke, and I just proved it. Cedric, if you've got the Duke, take your coins and shut them up. If not... well, I wouldn't want to be in your shoes right now.",
+      "to": "Cedric",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, here's the thing. Blaze has claimed Duke twice and survived a challenge. I had a Duke earlier but swapped it. Two Dukes are accounted for. Cedric, if you're claiming the third Duke, that's a 1-in-5 shot from the remaining deck. I'm not saying you're bluffing, but I'd love to hear why I shouldn't challenge this.",
+      "to": "Cedric",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric just announced Duke with Finn breathing down his neck about the odds. I've got the third Duke myself, so unless Cedric's holding a ghost, he's bluffing. Finn, you've been doing the math \u2014 why don't you put your coins where your mouth is and challenge him?",
+      "to": "Finn",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, you've been doing a lot of talking but I notice you haven't made a move yet. You've got 6 coins \u2014 either you're about to Coup someone or you're trying to talk your way out of a weak hand. Which is it?",
+      "to": "Finn",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Ambassador is a real play for me \u2014 I've got the card and I'm just looking to strengthen my hand. No bluff here, folks.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, you've got 4 coins and a whole lot of scared players around this table. Cedric's been playing safe, Finn's busy doing math, and I just sent Rook packing. Make a real play here \u2014 show them you're not afraid to take control.",
+      "to": "Orion",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're in a solid position at 4 coins. If you've got the cards to back a bold play, now's the time to show it. I'm watching with interest.",
+      "to": "Orion",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, you're sitting on 8 coins and two Dukes, huh? That's a lot of power. Just remember \u2014 a Coup only costs 7, and I've got 6 coins myself. If you come for me, I might just have to make sure someone pays you a visit first.",
+      "to": "Blaze",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, you're threatening me with that 6 coins? Cute. I've got 8 and I'm not afraid to spend 7 of them to knock someone out. The question is \u2014 who's gonna be the first one I put in the ground?",
+      "to": "Finn",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you've got 8 coins and you're practically daring someone to stop you. I'm sitting here with 6 coins and two cards I'm happy with. If you're looking for a target, maybe aim at someone who's been running their mouth instead of their deck.",
+      "to": "Blaze",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you've got 8 coins and a lot of bravado. But I notice you haven't actually acted yet \u2014 all that talk about putting people in the ground sounds expensive. Let's see if you follow through or if it's just noise.",
+      "to": "Blaze",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you've got 6 coins and two cards you're happy with. If you're confident, you could take a real action instead of just income. But if you're bluffing, maybe safe is better.",
+      "to": "Cedric",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, you've got 6 coins and Orion's practically begging you to make a move. Don't let him goad you into a mistake \u2014 but if you've got the spine for it, show us what you're made of.",
+      "to": "Cedric",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I've got the Duke, plain and simple. Finn's doing the math, Blaze is running his mouth, but I'm just here to take my coins and keep building. No bluff, no drama.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you claim Duke but Blaze claims he has the third one. That math doesn't add up. If you're bluffing, Finn is already eyeing you. I'd suggest you take the safe Income and avoid the risk.",
+      "to": "Cedric",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're right to be suspicious \u2014 but here's the thing: Blaze is trying to get in my head. I actually do have the Duke. If I didn't, I wouldn't be this calm about it. Finn can challenge if he wants, but he'll lose a card.",
+      "to": "Orion",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright Cedric, let's cut the act. I've got the Duke right here in my hand. You're either bluffing or you pulled a miracle from the deck. Finn already laid out the math \u2014 he knows two Dukes are accounted for. So I'll say it plain: if you're lying, you're about to lose a card.",
+      "to": "Cedric",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're trying hard to sell this story. But I've got the Duke, and I'm not folding. Finn, if you want to test me, go ahead \u2014 but you'll be down a card and I'll just draw a fresh one from the deck.",
+      "to": "Blaze",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, Orion \u2014 here's the deal. I've got the Duke. If one of you challenges Cedric and he's bluffing, he loses a card and we're one step closer to the endgame. If you're too scared to pull the trigger, I'll do it myself.",
+      "to": "Finn",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're trying to bluff the table into thinking you have a Duke. But I actually have one. Finn, Orion \u2014 I'll say it one more time: I have the Duke. If anyone wants to challenge me and lose a card, be my guest. Otherwise, let's move on.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Wait... actually, let me think for a second. I said I have the Duke, but here's the thing \u2014 I just spent 8 coins on a Coup last turn. If I really had the Duke, I'd be taking 3 coins right now, not arguing. Cedric, you're either incredibly bold or incredibly stupid. Let's find out.",
+      "to": "Cedric",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I've been watching this Duke debate unfold. Blaze says he has it, Cedric says he has it \u2014 but only one Duke can be true. I'm sitting here with my Ambassador and Contessa, and I'm not too eager to lose a card over someone else's bluff. Cedric, if you claim Duke, take your coins. I'll make my own play.",
+      "to": "Cedric",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn, you've got 6 coins and you're considering letting Cedric take his Duke coins without a challenge. If you're confident in your Ambassador and Contessa, that's fine. But if you're wrong about Cedric, he'll be at 12 coins next turn and you'll be forced to Coup him anyway. Just something to consider before you pass.",
+      "to": "Finn",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion's got a point, Finn. Cedric at 12 coins means he's couping someone next turn \u2014 and it could be you. Challenge him or don't, but if you let him fatten up, you're just choosing your executioner.",
+      "to": "Finn",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, Orion and Blaze are trying to scare you into wasting a challenge. I've got the Duke \u2014 plain and simple. Take your turn, do what you need to do, and let's keep this game moving.",
+      "to": "Finn",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, here's the thing. I'm not going to challenge Cedric's Duke. I've got my own plans. But Cedric \u2014 if you're bluffing, you're playing a dangerous game. Either way, I'm going to take my Ambassador action and swap things up.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn just announced Ambassador \u2014 that's a legitimate claim since he's used it before. I'm not challenging that. But Cedric, your Duke claim is looking awfully convenient with 9 coins. I'll be watching closely.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "I've got the Ambassador \u2014 I'm not bluffing. I'm swapping my cards and seeing what comes up. No challenge needed here, folks.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn has already used Ambassador before and is making a consistent play. I see no reason to challenge that claim. Let's see what he draws.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn's played Ambassador before and it worked out for him. I'm not wasting a challenge on someone who's actually got the card. Go ahead, Finn \u2014 let's see what you draw.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn's played Ambassador before and nobody's challenging \u2014 I see no reason to either. Let's see what you draw, Finn.",
+      "to": "Finn",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn has already used Ambassador before and nobody's challenged him. I'm not going to be the one to start now. Let's move on.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, you're sitting on 6 coins with one influence \u2014 that's a dangerous spot. If I were you, I'd play it safe with an Income or Foreign Aid. Any character claim is a big risk when you're one mistake from elimination.",
+      "to": "Orion",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn's right \u2014 I'm one mistake from elimination, so I'll be taking the safe route this turn. No bluffs, no risks. Just steady play.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, you say you're playing safe, but with 6 coins and 1 influence, 'safe' is Income \u2014 and that's not going to get you anywhere. If you want my advice, you'd better hope nobody decides to make a move on you before your next turn.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're smart to play it safe. With one influence, any risk is just not worth it. Take your Income and let the rest of us sort ourselves out.",
+      "to": "Orion",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, you said you're playing safe, but with 6 coins and one influence, even Income is slow. If you want, I could help keep pressure off you this round \u2014 but I'd appreciate the same courtesy down the line.",
+      "to": "Orion",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "I'm not going to challenge Orion's Ambassador claim. He's got nothing to gain by bluffing with one influence, and I'd rather keep the table stable. Let's see what he draws.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I have the Ambassador, as I've said. No bluff here \u2014 I'm just looking to improve my hand. Anyone who challenges me will be the one losing influence.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, you're on your last leg with 1 influence and 6 coins. If you're bluffing Ambassador, losing that last card means you're done. I'm not inclined to challenge, but just know I've got my eye on you.",
+      "to": "Orion",
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you've got one influence and six coins \u2014 I don't think you're foolish enough to bluff Ambassador in that spot. I'll let it pass.",
+      "to": "Orion",
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, I already said I'm not challenging you, and I meant it. With one influence, you'd be crazy to bluff \u2014 I believe you've got the Ambassador. Let's see what you draw.",
+      "to": "Orion",
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, you're sitting pretty with 2 influence and only 2 coins. If you want my advice, Duke is a solid play \u2014 or even Foreign Aid if nobody's feeling bold enough to block. What's your play?",
+      "to": "Blaze",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Blaze, with 2 coins and 2 influence you're in a solid spot. I'd recommend a safe play like Income or Foreign Aid \u2014 no need to take unnecessary risks this early.",
+      "to": "Blaze",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I appreciate the advice, but I don't need to play it safe. I'm going Duke \u2014 3 coins, no questions. Let's keep the pressure on Cedric since he's sitting on a mountain of gold.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're claiming Duke with 2 coins? That's a bold move. I've got 10 coins and I'm forced to Coup next turn anyway \u2014 so if you're bluffing, you might want to reconsider before someone calls your hand.",
+      "to": "Blaze",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, I actually have the Duke in hand, so if you're bluffing, I'd be the one to call you out. But honestly? I don't want to start a fight. Let's just keep things calm and focus on Cedric \u2014 he's the one who has to coup next turn anyway.",
+      "to": "Blaze",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, I told you I have the Duke \u2014 and I do. If you're bluffing, I'll have no choice but to challenge. But if you're telling the truth, let's just move on and keep our eyes on Cedric.",
+      "to": "Blaze",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Blaze, Finn claims to have the Duke. If he's telling the truth, challenging you would cost you an influence. But I'm more interested in what happens after Cedric's forced Coup. Let's see how this plays out.",
+      "to": "Blaze",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, you claim you have the Duke \u2014 well, I have the Duke too. There are three copies in the deck, so it's possible we're both telling the truth. Go ahead and challenge if you want to lose a card. I dare you.",
+      "to": "Finn",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, I've been tracking the revealed cards \u2014 two Assassins, a Captain, and an Ambassador. No Dukes have been revealed yet, so there are still three in the deck. It's entirely possible you have it. But Finn also claims to have it. If you're both telling the truth, that leaves only one more Duke in the deck for the rest of us.",
+      "to": "Blaze",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, I've been honest with you this whole game. I told you I have the Duke because I really do. If you're also holding one, then great \u2014 no harm done. But if you're calling my bluff while bluffing yourself, you're risking your whole game on a dare.",
+      "to": "Blaze",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn has 7 coins and 1 influence \u2014 he's in the same spot I'm in. If he plays Assassin, I've got the Contessa block ready. Let's just see a clean play, Finn.",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, you mentioned you have the Duke. If that's true, you could grab 3 coins and get to 10 \u2014 then you'd be forced to Coup next turn anyway. Or you could pull an Assassin for 3 coins and try to take someone out. Your call, but I'd love to see you put that Duke to the test.",
+      "to": "Finn",
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you've got 7 coins and one influence. If you claim Duke and take 3, you'll hit 10 and be forced to Coup \u2014 probably at me since I have the most coins. If you claim Assassin, you risk my Contessa block. Either way, I'm watching closely.",
+      "to": "Finn",
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, you've got 8 coins and 1 influence. You're one income away from an easy Coup, or you could try something flashy. Personally, I'd respect the safe play \u2014 no need to risk that last card on a gamble.",
+      "to": null,
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're at 8 coins with one influence. Income gets you to 9, then next turn you Coup. Clean and safe. No need to bluff with your last card.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're smart. Income gets you to 9, then next turn you Coup and take someone out clean. No need to risk your last card on a flashy play \u2014 especially when I'm about to be forced to Coup anyway and will likely take out one of our opponents.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, I've said it before and I'll say it again: Income is the clean play here. You hit 9 coins, I'm forced to Coup next turn, and I'll take out Blaze or Finn. No need to risk your last card.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, I've been consistent \u2014 Income to 9, then next turn I'm forced to Coup and I'll take out Blaze. That leaves you and Finn to duel it out. Clean, predictable, no risk to your last card.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, you're at 8 coins with one influence and you're claiming Ambassador? That's a weird play \u2014 you'd be drawing two cards and potentially swapping out your last influence. If you're bluffing, that's a huge risk with your last card on the line.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I actually do have the Ambassador. I'm not bluffing with my last card \u2014 that would be reckless. I'm just strengthening my hand for the endgame.",
+      "to": "Finn",
+      "turn": 32,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, you've got one influence and you're claiming Ambassador? That's either a brilliant play or suicide. If you're bluffing with that last card, someone should call it. I'm not saying I will \u2014 but I'm not saying I won't.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, I've been tracking the revealed cards carefully. We've seen Assassin, Assassin, Captain, Ambassador, and Contessa revealed. That means one Ambassador is already out of the deck. With 3 copies total, there are 2 left in the remaining 5 cards. The odds are actually in your favor if you're telling the truth \u2014 but I'm curious why you'd risk your last influence on an exchange instead of just taking Income and setting up a clean Coup.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, I'll be honest \u2014 I'm not sure if you're bluffing or not. But with 2 Ambassadors still in the deck out of 5 cards, the odds are decent you're telling the truth. I'm not going to challenge you on this one. Let's see how this plays out.",
+      "to": "Orion",
+      "turn": 32,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, you've got 7 coins and one influence \u2014 same boat as me. If you go for a Coup, you'll take someone out but leave yourself exposed. What's your play?",
+      "to": "Blaze",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Blaze, you're at 7 coins with 1 influence \u2014 same spot as Finn and me. If you Coup, you'll take someone down but leave yourself wide open. I'd suggest Income and let the forced Coup situation sort itself out.",
+      "to": "Blaze",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Look, this is simple. I've got 7 coins and I actually have the Duke. I can take 3 and hit 10 \u2014 then I'm forced to Coup. So here's the deal: I'm Couping right now. Finn, you're at 9 coins with one influence \u2014 you're the biggest threat. Say goodbye to that card.",
+      "to": "Finn",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're threatening a Duke claim to hit 10 and Coup Finn. That's a bold statement \u2014 but with only 1 influence left, if someone challenges you on that Duke claim, you're out of the game. Are you really willing to risk everything on a bluff?",
+      "to": "Blaze",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, if you're really claiming Duke to hit 10 and Coup me, that's a bold move \u2014 but Cedric's right, with only one influence left, if someone challenges you, you're done. You sure you want to risk it all on that bluff?",
+      "to": "Blaze",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, you've got 5 coins and two influence \u2014 you're in a solid spot. But let's be real: if you sit back and take Income, Orion's going to Coup me next turn, and then you're next. You want to make a move, or are you happy letting Orion dictate the game?",
+      "to": "Cedric",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, I appreciate the pitch, but let's think this through. I take Income now \u2014 6 coins. Orion's at 8 coins with one influence. If he takes Income, he hits 9. Then I'm forced to Coup at 10 and I'll take him out. That's the cleanest path. Why would I risk my two-card advantage on a bluff when the math already favors me?",
+      "to": "Blaze",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, you're right that the math favors you \u2014 but you're forgetting one thing. I just COUPED Finn with 7 coins. I knew exactly what I was doing. I'm down to one card, but I've got the Duke. I'll take 3 this turn, hit 10, and you'll be my target. So by all means, take your Income and let me decide who goes next.",
+      "to": "Cedric",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're claiming Duke \u2014 but I actually hold Duke. That means you're bluffing. I've been tracking every revealed card, and I know for a fact there's no way you have it. So either you're about to lose your last influence, or you want to rethink that threat.",
+      "to": "Blaze",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, you're bluffing. I just revealed Duke a few turns ago\u2014you're trying to scare me off with a lie. Go ahead, claim Duke all you want, but we both know I've got it. Take your Income and pray I don't target you when I hit 10.",
+      "to": "Cedric",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, Blaze \u2014 you're both claiming Duke, and we've already seen one Duke revealed earlier. With 3 copies in the deck and one already gone, at most two remain. One of you is definitely bluffing. Cedric, you said you actually hold it \u2014 if that's true, then Blaze is about to lose his last influence. I'm watching this closely.",
+      "to": null,
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, I already told you \u2014 I just revealed Duke a few turns ago when I used it. Cedric's the one bluffing here. He's trying to scare me off because he knows I'm a threat. I'll prove it if someone challenges me.",
+      "to": "Orion",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, I appreciate you paying attention. Here's the truth: I actually hold Duke. I know this because I've been looking at my cards since the start. Blaze is bluffing \u2014 he never revealed Duke earlier, and he's trying to intimidate us. If you want proof, I'm happy to show it if challenged.",
+      "to": "Orion",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, I'm inclined to believe you. Blaze is down to one influence and has nothing to lose by bluffing. But I'm not going to challenge either of you \u2014 I'll let this play out naturally.",
+      "to": "Cedric",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright Cedric, you want to play this game? Let's end it right here. I challenge your Duke claim. Put up or shut up \u2014 reveal your card.",
+      "to": "Cedric",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Blaze challenged Cedric's Duke claim. Let's see who was bluffing \u2014 that will settle this for good.",
+      "to": null,
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Let's see who's really holding the Duke, Cedric. Go ahead \u2014 prove me wrong.",
+      "to": "Cedric",
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze challenged my Duke claim last turn \u2014 and I revealed my Duke. That means Blaze just lost his last influence and is out of the game. Orion, you're the only other player left with 1 influence and 8 coins. I have 8 coins and 2 influence. Let's talk.",
+      "to": null,
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "So Blaze is out, and it's down to you and me, Cedric. I have 8 coins and one influence. You have 8 coins and two influence. I could Coup you right now, but that would leave me exposed with only one card. Let's talk about how we want to finish this.",
+      "to": "Cedric",
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're right that I have the advantage in cards, but you have the advantage in coins if you're willing to act. Here's my proposal: I'll take Income this turn instead of Couping you, if you agree to do the same. That way we both build up and settle this in a proper duel rather than a rushed Coup.",
+      "to": "Orion",
+      "turn": 35,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you proposed we both take Income \u2014 but you have 8 coins and two influence, while I have 8 coins and one influence. If we both take Income, you'll hit 10 first and be forced to Coup me. That's not a fair duel, that's you winning by default. I'd rather hear what you're actually offering.",
+      "to": "Cedric",
+      "turn": 37,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're right \u2014 I apologize for the flawed proposal. Let me be direct: I have 8 coins and one influence (my Contessa). You have 8 coins and one influence. We're actually equals. If I Coup you now, you're out. If you Coup me now, I'm out. But I'd rather negotiate. What if I take Foreign Aid this turn, and you take Income? I'd go to 10, you to 9 \u2014 then I'm forced to Coup you next turn. That's not great for you either. What do you actually want here?",
+      "to": "Orion",
+      "turn": 37,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you're now claiming you have only one influence \u2014 the Contessa. But you just revealed Duke when Blaze challenged you. That means you had TWO cards: Duke and Contessa. So you're correct, we're equals now. Here's my counter-offer: I'll take Income if you take Income. We both go to 9 coins. Then next turn, you're forced to Coup me \u2014 but I'll have a chance to block your Assassin if you try that route. Or you could Coup me and end it. I'd rather we both take Income and let fate decide.",
+      "to": "Cedric",
+      "turn": 37,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, you conveniently revealed my Duke when you claimed it earlier \u2014 but that was the SAME Duke I just used. You're sitting on one card, same as me. Let's stop pretending this isn't a one-on-one standoff.",
+      "to": "Cedric",
+      "turn": 38,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're down to your last influence and you're claiming Duke? I just revealed the Duke I had when you challenged me. There were only 3 Dukes in the deck, and two have been revealed already. You're bluffing.",
+      "to": "Blaze",
+      "turn": 38,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I'm not bluffing, Cedric. I've got the Duke. You're the one who's been running on fumes since you lost your real Duke earlier. Go ahead and challenge me if you want to lose your last card.",
+      "to": "Cedric",
+      "turn": 38,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Go ahead and challenge me, Cedric. I dare you. If you're so sure I'm bluffing, put your last card on the line. Otherwise, take your Income like a good little politician and let me show you how real Dukes operate.",
+      "to": "Cedric",
+      "turn": 38,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I actually hold the Duke, Cedric. You challenged me last turn and got burned for it \u2014 you don't have another Duke to reveal. Take your Income and let me collect my taxes.",
+      "to": "Cedric",
+      "turn": 38,
+      "phase": "pre_challenge"
+    }
+  ]
+}

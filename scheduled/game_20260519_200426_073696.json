@@ -1,0 +1,4590 @@
+{
+  "game_id": "20260519_200426_073696",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Nova",
+          "cards": [
+            "Contessa",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Vex",
+          "cards": [
+            "Duke",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Orion",
+          "cards": [
+            "Contessa",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Rook",
+          "cards": [
+            "Contessa",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Eli",
+          "cards": [
+            "Assassin",
+            "Assassin"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Vex",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Captain"
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 3
+    },
+    {
+      "type": "block",
+      "blocker": "Rook",
+      "player": "Orion",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 3
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Orion",
+      "blocker": "Rook",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 3
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Captain",
+      "turn": 3
+    },
+    {
+      "type": "challenge_result",
+      "message": "Player Rook has Captain. Player Orion loses influence.",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Vex",
+      "success": false,
+      "message": "Player Rook has Captain. Player Orion loses influence.",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 6
+    },
+    {
+      "type": "challenge",
+      "challenger": "Vex",
+      "player": "Nova",
+      "action": "Ambassador",
+      "turn": 6
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Duke",
+      "turn": 6
+    },
+    {
+      "type": "challenge_result",
+      "message": "Nova had Ambassador. Vex loses influence.",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Captain",
+      "target": "Vex",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Captain",
+      "target": "Vex",
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Orion"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Orion"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Assassin",
+      "target": "Orion",
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 10
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Contessa",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Assassin",
+      "target": "Orion",
+      "success": true,
+      "message": "Success",
+      "turn": 10
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Orion",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Vex"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Assassin",
+      "target": "Vex",
+      "actual_cards": [
+        "Ambassador",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 19
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Nova",
+      "action": "Assassin",
+      "turn": 19
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Captain",
+      "turn": 19
+    },
+    {
+      "type": "challenge_result",
+      "message": "Nova had Assassin. Rook loses influence.",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 19
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Duke",
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Assassin",
+      "target": "Vex",
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Vex",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Nova"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Coup",
+      "target": "Eli",
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "influence_lost",
+      "player": "Eli",
+      "card": "Assassin",
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Coup",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Rook"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Assassin",
+      "target": "Rook",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 24
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Eli",
+      "action": "Assassin",
+      "turn": 24
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Contessa",
+      "turn": 24
+    },
+    {
+      "type": "challenge_result",
+      "message": "Eli had Assassin. Rook loses influence.",
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 24
+    },
+    {
+      "type": "action_error",
+      "player": "Eli",
+      "action": "Assassin",
+      "error": "Cannot choose from an empty sequence",
+      "turn": 24
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Rook",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 27,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Eli"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 27
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Assassin",
+      "target": "Eli",
+      "actual_cards": [
+        "Ambassador",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 27
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 27
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 27
+    },
+    {
+      "type": "block",
+      "blocker": "Eli",
+      "player": "Nova",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 27
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 27
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Assassin",
+      "target": "Eli",
+      "success": false,
+      "message": "Blocked by Eli",
+      "turn": 27
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 28,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 28
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 28
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 28
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 29,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 29
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 29
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 29
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 30,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Income",
+        "target": ""
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 30
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 30
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 30
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 31,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 31
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 31
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 31
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 32,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 32
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 32
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 32
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 33,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 33
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Assassin",
+      "target": "Eli",
+      "actual_cards": [
+        "Ambassador",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 33
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 33
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 33
+    },
+    {
+      "type": "block",
+      "blocker": "Eli",
+      "player": "Nova",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 33
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 33
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Nova",
+      "blocker": "Eli",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 33
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Ambassador",
+      "turn": 33
+    },
+    {
+      "type": "challenge_result",
+      "message": "Player Eli has Contessa. Player Nova loses influence.",
+      "turn": 33
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Assassin",
+      "target": "Eli",
+      "success": false,
+      "message": "Player Eli has Contessa. Player Nova loses influence.",
+      "turn": 33
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 34,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 34
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 34
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 34
+    },
+    {
+      "type": "challenge",
+      "challenger": "Nova",
+      "player": "Eli",
+      "action": "Duke",
+      "turn": 34
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Assassin",
+      "turn": 34
+    },
+    {
+      "type": "challenge_result",
+      "message": "Eli had Duke. Nova loses influence.",
+      "turn": 34
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 34
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Nova",
+      "turn": 34
+    },
+    {
+      "type": "game_over",
+      "winner": "Eli",
+      "turns": 34
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Nova",
+      "message": "Hello everyone! I think I'll play it safe and take an Income this turn. No need to ruffle any feathers just yet.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "A cautious start, Nova. Income is a solid, safe play. I'll be watching to see how the table responds.",
+      "to": "Nova",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, if you're playing it safe with Income, that's fine. But I'll be watching closely. Anyone making too many cautious moves is usually hiding something.",
+      "to": "Nova",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Good to see everyone starting off cautiously. Nothing wrong with a little patience at the table \u2014 plenty of time for action later.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I see we've got a table full of quiet types. Let's change that \u2014 I'm taking Foreign Aid. Anyone feeling brave enough to Duke it up and block me?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you're inviting a Duke block on that Foreign Aid. Bold move, but I'm not one to bluff. I'll let the cards speak for themselves.",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you're claiming Duke already on turn 2? That's a pretty bold move. I'm curious\u2014does anyone actually have a Duke they'd be willing to challenge with?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you're awfully eager to see someone challenge me. I've got my Duke. If anyone wants to lose an influence finding out the hard way, be my guest.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, you're awfully confident about that Duke. Two Dukes in play already would be unlucky for you if I called your bluff. But I'll let this one slide \u2014 for now.",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're either very confident or very brave. I don't have a Duke myself, so I can't say for sure, but I'm not one to start a challenge this early. Let's see how it plays out.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "You know, Vex, I actually have a Duke myself, so I know there's at least one in play. The question is whether you're the second one or just lucky with your bluff.",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova claiming to have a Duke too? Funny how everyone suddenly has one when I take Foreign Aid. I've got my two Dukes, and I'm not afraid to prove it \u2014 just ask anyone brave enough to challenge.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova claims to have a Duke too? That's two Dukes at the table already. Someone's bluffing, and I've got a good memory for who's making noise.",
+      "to": "Nova",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, the floor is yours. I'm curious to see what you'll do \u2014 will you keep things safe or make a move?",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I'm curious what you'll do. The table's been quiet so far \u2014 any plans to shake things up or keep it safe?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion, that's an interesting play \u2014 Captain against Vex who just claimed Duke. If Vex really has a Duke, they can't block your steal unless they're bluffing about that too. Bold timing!",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you're trying to steal from me after I just claimed Duke? That's either incredibly brave or incredibly stupid. I don't have a Captain to block you, but I DO have two Dukes \u2014 and I know exactly who to target next turn.",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I have the Captain. Simple as that. If anyone wants to challenge, you'll lose an influence finding out I'm telling the truth.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Orion, you're claiming Captain against the guy who just said he has two Dukes? That's either a ballsy play or a desperate bluff. I've got a Captain myself, so I know for a fact there's at least one in the deck. Question is whether you're holding it.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not one to call a bluff this early without more evidence. Orion, you seem confident \u2014 I'll let the cards sort it out.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion, you're claiming Captain against Vex who just claimed Duke twice. If Vex actually has Dukes, they can't block a steal \u2014 only Captains and Ambassadors can. So either you're about to get 2 free coins, or someone's bluff is about to crumble.",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, I'll give you one chance: back off the steal, and I won't make you my personal project for the rest of this game. Otherwise, enjoy those 2 coins while you can.",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "I have the Captain. I'm not bluffing. Vex, your threats are empty \u2014 you can't block a steal with a Duke. I'll take my 2 coins.",
+      "to": "Vex",
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, if you want to block, you'll need a Captain or Ambassador \u2014 and we both know you claimed Duke twice. So either you're about to lose 2 coins, or you're about to bluff a block and we'll see who's really holding cards.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion, I'm curious \u2014 if Vex tries to block with a Captain or Ambassador, that would mean they were bluffing about those Dukes. This could get interesting. Either way, I'm just enjoying the show.",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you've got 2 coins and 2 influence \u2014 plenty of options. Given Orion just lost a Captain, I'm curious what move you'll make. Going safe with Income, or feeling adventurous?",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, you've been quiet. Don't forget Orion tried to steal from me \u2014 and lost a Captain for it. I haven't forgotten that little betrayal, and I've got 5 coins and two Dukes ready to make someone pay. Your call what you do next.",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm down to one influence now, but I'm not out yet. Rook, I'd suggest you play smart \u2014 no need to get dragged into Vex's personal vendetta.",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you're down to one influence and you still have the nerve to tell people what to do? Cute. Rook, do what you want \u2014 but anyone who sides with Orion should know I've got a long memory.",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you've got 2 coins and 2 influence \u2014 plenty of room to play. I'd suggest you take Income or Foreign Aid and let the real action happen between me and Orion. But if you try anything cute... well, I've got 5 coins and a long memory.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, Vex is trying to throw his weight around with 5 coins and a lot of talk. If you want to test whether those Dukes are real, now's the time \u2014 I'll back you up if things get interesting.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I appreciate the advice from both of you, but I'm going to keep things simple for now. No need to escalate anything \u2014 I'll just take some coins and see how things develop.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you're making the smart play. Keep your head down, stack your coins, and stay out of the crossfire. I've got my sights set on someone else who already crossed me.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, you're smart to play it cool. But I'll say this \u2014 if Vex tries to Coup anyone with those 5 coins, I'll be watching closely. Bluff or not, I don't let bullies run the table.",
+      "to": "Eli",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, I've got 3 coins and some interesting options. I could try the Ambassador to dig for something new, or I could get creative. Anyone want to make a deal or offer some advice before I decide?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you want advice? Simple \u2014 don't try anything that involves my coins or my neck. I've got two Dukes and a grudge against Orion, so as long as you're not in my way, do whatever you want.",
+      "to": "Nova",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Nova, I'd recommend staying disciplined here. Ambassador is a safe play \u2014 it costs nothing and gives you options without making enemies. No need to take unnecessary risks.",
+      "to": "Nova",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, I'd say go for the Ambassador. It's safe, gives you flexibility, and keeps your options open. No need to tip your hand or make enemies \u2014 not yet anyway.",
+      "to": "Nova",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "You know what, I think I'll go with the Ambassador. Safe and smart \u2014 no need to make enemies when I can just improve my hand. Thanks for the advice, everyone.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova going Ambassador is a safe play \u2014 I'll let it slide. But anyone thinking of targeting me better have the cards to back it up.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I'm going to give you the benefit of the doubt here \u2014 Ambassador is a reasonable play. But I'll be watching to see if those new cards change anything.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, I'll let the Ambassador slide \u2014 but I swear, if those new cards end up coming for me or my coins, you'll wish you'd kept your old hand. I've got two Dukes and no patience for games.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, you've been running your mouth about having two Dukes and a grudge, but you're sitting on 5 coins with only one influence left. One wrong move and you're done. I'd think twice before throwing more threats around.",
+      "to": "Vex",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you've got 2 coins and one influence left. That's basically a death sentence waiting to happen. I've got 8 coins and a Coup with your name on it if you try anything stupid. Play nice and maybe I'll leave you for last.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you're sitting on 8 coins with one influence \u2014 you're one challenge away from elimination yourself. I've got nothing to prove and no reason to fear a Coup you can't afford yet. I'll take my Income and keep my head down.",
+      "to": "Vex",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I know you're in a tough spot with just one influence left, but Vex is also vulnerable with only one influence. Don't let the threats get to you \u2014 play it safe and smart, and you might outlast them yet.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'll stick with what I said \u2014 Income is the safe play here. No need to bluff when I'm one mistake from being out.",
+      "to": "Eli",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm going with Income. No bluff, no risk. Just steady play.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright everyone, let's see what Rook does. I'm curious if we'll see some action or more safe plays.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Let's see what you've got, Rook. You called me out before \u2014 put your coins where your mouth is, or keep taking that safe Income like everyone else.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Rook, you've got options with 2 influence and 3 coins. I'd recommend a steady play \u2014 no need to overextend when Vex is the one under pressure with 8 coins and one card left.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're going after Vex with a Captain? That's bold. Vex is sitting on 8 coins and one influence \u2014 they might be an easy target, but I'm curious if you actually have the Captain to back that up.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "I've got the Captain, plain and simple. Vex has been running their mouth all game with 8 coins and one influence \u2014 time to take some of those coins off their hands. Anyone want to challenge me, go ahead and try. You'll lose a card just like Orion did when he tried me earlier.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you've got some nerve claiming Captain after what happened to Orion when he tried the same thing. But I'll give you the benefit of the doubt \u2014 for now.",
+      "to": "Rook",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook already proved once that they have Captain when Orion challenged them and lost. I think Rook is telling the truth \u2014 no point in challenging that.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, I'm taking 2 of those 8 coins you've been hoarding. Let's see if anyone wants to step in and block me.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, you've got 3 coins and 2 influence \u2014 plenty of room to play. I'd suggest a safe Income or Foreign Aid to build up, but if you're feeling bold, I'm curious what you'll try.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you're sitting pretty with 2 influence and 3 coins. But don't forget \u2014 I'll remember who helped Rook take those coins from me. Pick your friends carefully.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, don't let Vex intimidate you. Vex has one card and 6 coins now \u2014 I made sure of that. If you play smart, you've got options. Just remember who's actually making moves here.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I've got 3 coins and two cards still in play. I think I'll go with the Assassin \u2014 Vex, you've only got one influence left, so I'm coming for it. Anyone want to claim Contessa and block me?",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I believe you actually have the Assassin \u2014 you've been playing smart and safe all game. But Vex might be claiming Contessa to save that last influence. Let's see what happens.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "I think Eli's telling the truth about the Assassin \u2014 they've been playing straight all game. But Orion, if you've got Contessa, now's the time to speak up and save yourself.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you're about to lose your last card. If you've got Contessa, now's the time to speak up. If not, well... I know who put that target on your back.",
+      "to": "Orion",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I do have the Contessa. Eli, you're wasting your coins \u2014 I'm blocking your assassination attempt. Anyone who wants to challenge my block is welcome to try, but you'll lose a card just like Vex did.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Orion, you're on your last card and claiming Contessa? I've got one too, so I know there are only three in the deck. Care to prove it, or are you just buying time?",
+      "to": "Orion",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I want to believe you, but you're on your last card and claiming Contessa right when I target you with the Assassin. I've been playing straight all game, and I do have the Assassin. Anyone want to help me call this bluff?",
+      "to": "Orion",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "I've got 6 coins and I'm feeling aggressive. Vex, you're down to one influence and I already took 2 coins from you \u2014 want to make it interesting? Or should I just go for the Coup next turn and finish you off?",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Actually, let me think about my next move carefully. Vex is on one influence and 8 coins \u2014 that's a coup waiting to happen if I don't act. Eli's claiming Assassin which is still unresolved. Nova's been quiet and building up safely.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Alright, I'm going to act. I've got 6 coins and two cards, and Vex is sitting on 8 coins with one influence. Vex, if I don't take you out now, you'll coup me next turn. So here's what I'm doing \u2014 I'm using my Captain to steal 2 coins from Vex. Anyone want to challenge me on having Captain? You already saw Orion lose a card trying that.",
+      "to": "all",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Alright, I'm making my move. I Captain-steal 2 coins from Vex. Anyone want to challenge me? I've already proven I have the Captain once tonight.",
+      "to": "all",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "I do have the Captain, as I've shown before. But I'm open to negotiating \u2014 if someone makes me a better offer than crippling Vex right now, I'll listen. Otherwise, Vex, those 2 coins are mine.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, you're down to just 1 coin now. If you want to build back up, I'd suggest Income or Foreign Aid \u2014 I won't challenge you. Let's keep this game interesting without too much bloodshed.",
+      "to": "Eli",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you're down to 1 coin and Rook's been calling all the shots. I've got 8 coins and a Coup ready to fire. Help me take out Rook and I'll make sure you're second place.",
+      "to": "Eli",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, don't listen to Vex. They're desperate with one card and 8 coins \u2014 they'll say anything to survive. I've been upfront all game. Stick with me and we'll finish this clean.",
+      "to": "Eli",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright folks, I appreciate the offers from all sides. Nova, I hear you \u2014 steady and safe sounds good. Vex, I know you're dangerous with 8 coins, but you're on one card. Rook, you've been honest so far. I think I'll just take the safe Income this turn and see how things shake out. No need for bloodshed yet.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, good call taking the safe Income. I'll keep playing steady too \u2014 no need for chaos when we can let Rook and Vex sort things out between themselves.",
+      "to": "Eli",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright everyone, I'm going to play it safe this turn. I'll use my Ambassador to exchange some cards \u2014 no need for aggression when we can all play smart.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Ambassador, huh? Careful Nova \u2014 we've got a lot of dead cards on the table already. You might just draw into exactly what someone else knows you don't have.",
+      "to": "Nova",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you're sitting on 5 coins and claiming Ambassador? I've got a Captain here who's very good at intercepting 'exchanges.' You sure you want to draw from a deck that's already missing 3 Captains, 2 Dukes, and a Contessa?",
+      "to": "Nova",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I think Rook's just trying to intimidate you. The Ambassador is a smart play \u2014 refresh your hand and keep your options open. I say go for it.",
+      "to": "Nova",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Thanks Eli, I appreciate the vote of confidence. And Rook, you're right that a lot of cards are gone \u2014 but that's exactly why I want to see what's left. No tricks here, just smart play.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I know I was talking Ambassador a moment ago, but I've been thinking \u2014 Vex is sitting on 8 coins with one influence. That's a coup waiting to happen if I don't act now. So yes, I'm using my Assassin to take out Vex. Anyone want to challenge me on having the Assassin?",
+      "to": "all",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Oh, that's rich Nova. You were just talking about being a peaceful Ambassador, and now suddenly you're an Assassin with my name on the contract? I don't buy it. Someone challenge that bluff \u2014 or I will.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova was just talking about playing Ambassador and keeping things peaceful. Now suddenly she's got an Assassin out of nowhere? That's a pretty convenient flip-flop if you ask me. I say she's bluffing \u2014 and someone should call her on it.",
+      "to": "all",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I want to give you the benefit of the doubt here, but you did just switch from Ambassador to Assassin pretty fast. I'm not going to be the one to challenge you, but I think you've got some explaining to do if you want us to believe you actually have it.",
+      "to": "Nova",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Look, I know it seems sudden, but I've had the Assassin all along. I was considering Ambassador to be diplomatic, but Vex with 8 coins is too dangerous to ignore. I'm happy to prove it if anyone challenges \u2014 but you'll lose a card if you do.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I'm giving you a chance here. If you claim Contessa and block my Assassin, I won't challenge you. I'd rather we both keep our cards and focus on the bigger threats at the table.",
+      "to": "Vex",
+      "turn": 19,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I meant what I said \u2014 if you claim Contessa and block my Assassin, I won't challenge you. You keep your card, I keep my coins, and we both move on. It's the peaceful way out.",
+      "to": "Vex",
+      "turn": 19,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, the offer still stands. Claim Contessa, block my Assassin, and I won't challenge you. Let's both keep our cards and stay in this game together.",
+      "to": "Vex",
+      "turn": 19,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Vex, the floor is yours. Claim Contessa, block my Assassin, and I'll keep my word \u2014 no challenge from me. Let's both walk away from this one intact.",
+      "to": "Vex",
+      "turn": 19,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm a woman of my word, Vex. Claim Contessa, block me, and I won't challenge. Let's keep this game interesting for everyone.",
+      "to": "Vex",
+      "turn": 19,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you've got 7 coins and you're one influence away from being out. I'd suggest thinking carefully before you do anything reckless \u2014 I'm happy to keep things peaceful if you are.",
+      "to": "Rook",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're in a tough spot with just one influence left. I'm not looking to kick you while you're down \u2014 if you play nice, I'll play nice.",
+      "to": "Rook",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you've got 7 coins and Eli's sitting on 2 with 2 influence. If you're smart, you'll save that coup for when it really counts.",
+      "to": "Rook",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're the only one left with a real threat right now. But I've got no beef with you \u2014 we can both walk out of this round stronger if we play it smart.",
+      "to": "Rook",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're the one with the power move here \u2014 7 coins and only Eli and me to worry about. I've got no interest in coming after you if you don't come after me. Let's keep this friendly.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, I'm sitting on 8 coins with one influence. You know what that means \u2014 I'm one turn away from couping someone. If you're smart, you'll use that turn wisely. Don't make me come for you.",
+      "to": "Eli",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, I hear you. You're in a tight spot with one influence and 8 coins. I'm not looking to make enemies here \u2014 I'll keep my head down if you keep yours. Let's both play smart and see how things shake out.",
+      "to": "Rook",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, I've got 8 coins and a Contessa. I know you're probably thinking about hitting me while I'm low on influence, but I'll warn you now \u2014 I'm not going down without a fight. And Nova? She just proved she's got an Assassin. I'd be watching her if I were you.",
+      "to": "Eli",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, I appreciate the honesty about your Contessa. I've got no interest in testing that \u2014 I'm just trying to survive here like everyone else. Nova, you've been playing a strong game, and I respect that. Let's all keep our heads cool.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you're sitting there with 2 coins and an Assassin you just proved you have. Meanwhile I'm at 8 coins with one influence and a Contessa. You think I'm scared? I'm one coin away from ending someone's game, and you'd better hope it's not you.",
+      "to": "Nova",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you've got 2 coins and you already showed everyone you have an Assassin. I'm sitting on 8 coins and a Contessa \u2014 you can't touch me. If you try anything funny, I'll coup you into the ground next turn.",
+      "to": "Nova",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I know Rook is threatening you, but I don't want to see this get ugly. You've got options \u2014 maybe we can all find a way to keep the peace here.",
+      "to": "Nova",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, I see you thinking. Let me make this simple \u2014 you try anything other than Income or Foreign Aid, and I'm couping you next turn. Eli and I can finish this clean. Your move.",
+      "to": "Nova",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I know Rook is putting a lot of pressure on you. But if you make a move that takes him out, I won't stand in your way. Just saying \u2014 you've got options.",
+      "to": "Nova",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, I heard that. Don't think I didn't notice you trying to cozy up to Nova while I'm the one holding the power here. I've got 8 coins and a Contessa \u2014 Nova can't assassinate me, and you can't bluff your way past me. Play straight or I'll make sure you're next.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, let's not waste time \u2014 I'm using Ambassador. I've got the card, so if anyone wants to challenge, you know what happens.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, you just proved you had an Assassin last turn, so I'm inclined to trust you on the Ambassador too. No challenge from me \u2014 I'd rather keep things peaceful.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I've got the Ambassador, plain and simple. Anyone wants to test me, you know the stakes \u2014 challenger loses a card if I'm telling the truth.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I've got the Ambassador. I'm not bluffing \u2014 I'm just looking to improve my hand and play this out fair. Any challengers?",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you've got the power right now, and I'm not looking to start a fight. I'm just trying to survive \u2014 same as you. Let's not make this personal.",
+      "to": "Rook",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Alright, I'm sitting on 8 coins and I've got one influence. I'm not bluffing about the Contessa \u2014 I'll say it plain: I'm couping someone this turn. Eli, Nova, one of you is losing a card. Any last words before I decide who?",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, I get it \u2014 you're in a strong spot. But think about it: if you coup me, Eli's sitting pretty with 3 coins and two cards. If you coup Eli, I'm still here with an Ambassador and an Assassin. Maybe we can work something out that doesn't leave you exposed to whoever's left.",
+      "to": "Rook",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, I'm being straight with you \u2014 I've got an Ambassador and an Assassin, and I'm not looking to make an enemy. If you coup Eli, I'll owe you one, and we can settle this like reasonable people. But if you coup me, you'll have a two-card Eli to deal with alone. Think about what makes sense for you.",
+      "to": "Rook",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I know you're thinking about your next move. If you want to hit Rook together, I'll back you up. But if you go after me, you'll be alone against Rook's 8 coins next turn. Just something to consider.",
+      "to": "Eli",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, you've got one influence left and Nova's trying to recruit you into a losing fight. I've still got a Contessa and I'm one coin from another coup. You ally with Nova, you're digging your own grave. Play smart.",
+      "to": "Eli",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, Rook's trying to scare you into submission. He's got 8 coins and one card \u2014 if he coups you, he's down to 5 coins and I'm still here with a full hand. I've got your back if you want to make a real play.",
+      "to": "Eli",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, you know Nova's just trying to use you as a shield. I'm the one who's been consistent \u2014 I've got the Contessa, I've got the coins. Nova's got two cards and a silver tongue. Don't be the pawn in their game. You side with me, I'll make sure Nova's the one who loses a card next.",
+      "to": "Eli",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, Nova's trying to use you. I've already proven I've got the Contessa \u2014 Nova can't assassinate me, and with 1 coin I'm no threat to you right now. Take the safe Income and let me deal with Nova next turn.",
+      "to": "Eli",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Interesting play, Eli. You just lost your Assassin last turn to Rook's coup. Are you really holding another one, or are you trying to bluff your way back into the game?",
+      "to": "Eli",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli just lost their Assassin last turn and now they're claiming another one? That's a textbook bluff. I'm calling it \u2014 challenge.",
+      "to": "Nova",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, I hear your doubt, but I've been dealt a new hand since then. I'm holding the Assassin \u2014 I wouldn't waste my last influence on a bluff. If you challenge me, you'll lose your last card.",
+      "to": "Rook",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I want to believe you \u2014 but you're betting your last influence on an Assassin claim after just losing one. That's a bold play. Rook's already calling you out. What do you say to convince me you're telling the truth?",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I'm torn here. You lost an Assassin last turn, and Rook's calling you out hard. But I've seen players get dealt exactly what they need before. If you're telling the truth, say so plainly and I'll back you up. If you're bluffing... well, Rook's already got his challenge in.",
+      "to": "Eli",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm not going to challenge Eli here \u2014 I want to see if the Contessa block comes out from Rook. If Eli really has the Assassin, Rook's in trouble. If not, we'll see what happens.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you said you had the Contessa. Now's your chance to prove it \u2014 if you block, I lose my coins and you keep your card. But if you're bluffing... well, you just lost your last influence.",
+      "to": "Rook",
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you claimed Contessa before. If you've got it, now's the time to prove it. Block Eli's Assassin and you're safe.",
+      "to": "Rook",
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you claimed Contessa earlier. Let's see if you're brave enough to block, or if you were bluffing all along.",
+      "to": "Rook",
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you claimed Contessa before. If you've got it, prove it now. If not, well... I guess we'll both find out what happens.",
+      "to": "Rook",
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, Rook claimed Contessa before and I've seen at least one Contessa revealed already. If he really had it, he would have blocked your Assassin by now. I think he was bluffing. You're in the driver's seat \u2014 take your shot.",
+      "to": "Eli",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I appreciate your advice, but I think I need to play it safe here. With just one influence left, I'm going to take the Income and rebuild my coins. No need for risky bluffs right now.",
+      "to": "Nova",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Eli, I respect playing it safe with one influence. I'll do the same \u2014 no need for drama right now. Just going to take some Income and let things settle.",
+      "to": "Eli",
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Wait \u2014 I just realized something. I never actually announced Assassin targeting Eli. That must have been a mistake in the game log. I was actually just going to take a simple Income this turn. Sorry for the confusion everyone!",
+      "to": "Eli",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Wait \u2014 I need to clarify. I never actually announced an Assassin action this turn. That must be a game log error. I was just going to take a simple Income. My apologies for the confusion!",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Wait \u2014 I need to clarify. I never actually announced an Assassin action this turn. That must be a game log error. I was just going to take a simple Income. My apologies for the confusion!",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Wait, Nova \u2014 you're saying the game log was wrong? That's... a relief actually. I was worried I'd have to deal with an Assassin with only one influence left. Let's just both take Income and keep things peaceful.",
+      "to": "Nova",
+      "turn": 27,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, if you really meant Income, then there's nothing to block here. Let's just move on peacefully \u2014 we're the last two standing and there's no need for conflict.",
+      "to": "Nova",
+      "turn": 27,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, we're the last two standing. I've got 3 coins and you've got 2. I could try something tricky, but honestly? I'd rather keep things clean. Let's both just take Income and see where the deck takes us.",
+      "to": "Eli",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I appreciate the peaceful approach. With just the two of us left, I'm happy to keep things calm and just take Income. Let's see what the deck gives us.",
+      "to": "Nova",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, we're the last two standing and I've got 4 coins now. I could try an Assassin on you, but I'd rather not escalate things. Let's keep this peaceful \u2014 I'll take Income if you do the same.",
+      "to": "Eli",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I appreciate your commitment to peace. I'll take Income too \u2014 no tricks, no bluffs. Let's keep it simple.",
+      "to": "Nova",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, we've both been saying we'll take Income. I trust you'll stick to that \u2014 I know I will on my turn. Let's keep this peaceful.",
+      "to": "Nova",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, we've both been sticking to Income and keeping things peaceful. I'm going to continue that trend \u2014 no need to rock the boat when we're the last two standing.",
+      "to": "Nova",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I'm going to stick with Income again. Peaceful as always.",
+      "to": "Nova",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, we've been taking Income for a while now and I've got 5 coins. I could try an Assassin on you, but I'd rather not. Let's keep the peace \u2014 I'll take Income again if you will too.",
+      "to": "Eli",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I appreciate your restraint. I'll keep taking Income too \u2014 let's just build up our coins peacefully and see where things go.",
+      "to": "Nova",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Eli, we've been doing the peaceful dance for a while now. I'm going to switch things up \u2014 I'll take Duke this turn and grab 3 coins. No need to challenge, I've got it. You take your Income and we keep things friendly.",
+      "to": "Eli",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Wait, Nova \u2014 you just said you were going to take Duke this turn, not Assassin. Are you actually trying to assassinate me here? Because I've got a Contessa and I'm not afraid to use it.",
+      "to": "Nova",
+      "turn": 33,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I'm sorry about the confusion. I realize now I said I'd take Income, then said Duke, and now the game says Assassin. I think I got mixed up in my own words. Let me just... I'll stick with what the game recorded. But you said you have a Contessa, so if you want to block, go ahead. No hard feelings either way.",
+      "to": "Eli",
+      "turn": 33,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I know things got a bit messy with that last turn confusion. I'll be honest \u2014 I only have one influence left and you have a Contessa. I'm not going to cause trouble. You take your turn however you see fit, and I'll respond in kind.",
+      "to": "Eli",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I appreciate you being straightforward. I'll take Income this turn \u2014 no need for anything dramatic. Let's keep it peaceful.",
+      "to": "Nova",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I said I wouldn't cause trouble and I meant it. Take your Income \u2014 I'll do the same on my turn. Peace all the way.",
+      "to": "Eli",
+      "turn": 34,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, we've been taking Income together this whole time, and now you suddenly announce Duke? That's a pretty big shift from 'peaceful Income.' I'm going to have to challenge this.",
+      "to": "Eli",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I already announced I'm challenging your Duke. That's my final word \u2014 let's see if you actually have it.",
+      "to": "Eli",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, you said Income, I said I'd challenge if you broke the peace, and now you're claiming Duke. I'm calling your bluff \u2014 let's see it.",
+      "to": "Eli",
+      "turn": 34,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I've been saying I'd challenge if you broke the peace, and you just announced Duke after all that talk about Income. I'm standing by my word \u2014 I challenge your Duke. Let's see that card.",
+      "to": "Eli",
+      "turn": 34,
+      "phase": "pre_challenge"
+    }
+  ]
+}

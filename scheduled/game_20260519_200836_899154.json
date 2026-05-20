@@ -1,0 +1,4296 @@
+{
+  "game_id": "20260519_200836_899154",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Nova",
+          "cards": [
+            "Duke",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Rook",
+          "cards": [
+            "Captain",
+            "Assassin"
+          ]
+        },
+        {
+          "name": "Finn",
+          "cards": [
+            "Contessa",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Orion",
+          "cards": [
+            "Captain",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Silas",
+          "cards": [
+            "Captain",
+            "Ambassador"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Captain",
+      "target": "Nova",
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Ambassador"
+      },
+      "s2_decision": {
+        "block_with": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 2
+    },
+    {
+      "type": "block",
+      "blocker": "Nova",
+      "player": "Rook",
+      "action": "Captain",
+      "block_card": "Ambassador",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Captain",
+      "target": "Nova",
+      "success": false,
+      "message": "Blocked by Nova",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Foreign Aid",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Orion"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Orion",
+      "actual_cards": [
+        "Captain",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 5
+    },
+    {
+      "type": "challenge",
+      "challenger": "Orion",
+      "player": "Silas",
+      "action": "Captain",
+      "turn": 5
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Captain",
+      "turn": 5
+    },
+    {
+      "type": "challenge_result",
+      "message": "Silas had Captain. Orion loses influence.",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Orion",
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 9
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Orion",
+      "action": "Duke",
+      "turn": 9
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Captain",
+      "turn": 9
+    },
+    {
+      "type": "challenge_result",
+      "message": "Orion had Duke. Rook loses influence.",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Foreign Aid",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Duke"
+      },
+      "s2_decision": {
+        "block_with": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 13
+    },
+    {
+      "type": "block",
+      "blocker": "Nova",
+      "player": "Finn",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": false,
+      "message": "Blocked by Nova",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Orion"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Orion",
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Duke",
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Orion",
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Orion",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Silas"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Assassin",
+      "target": "Silas",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 22
+    },
+    {
+      "type": "challenge",
+      "challenger": "Finn",
+      "player": "Rook",
+      "action": "Assassin",
+      "turn": 22
+    },
+    {
+      "type": "influence_lost",
+      "player": "Finn",
+      "card": "Contessa",
+      "turn": 22
+    },
+    {
+      "type": "challenge_result",
+      "message": "Rook had Assassin. Finn loses influence.",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 22
+    },
+    {
+      "type": "block",
+      "blocker": "Finn",
+      "player": "Rook",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 22
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Rook",
+      "blocker": "Finn",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 22
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Assassin",
+      "turn": 22
+    },
+    {
+      "type": "challenge_result",
+      "message": "Player Finn has Contessa. Player Rook loses influence.",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Assassin",
+      "target": "Silas",
+      "success": false,
+      "message": "Player Finn has Contessa. Player Rook loses influence.",
+      "turn": 22
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Rook",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Finn"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Finn",
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "influence_lost",
+      "player": "Finn",
+      "card": "Captain",
+      "turn": 24
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Finn",
+      "success": true,
+      "message": "Success",
+      "turn": 24
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Finn",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 27,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 27
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 27
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 27
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 27
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 28,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 28
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 28
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 28
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 29,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 29
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 29
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 29
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 30,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 30
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 30
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 30
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 30
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 31,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 31
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 31
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 31
+    },
+    {
+      "type": "challenge",
+      "challenger": "Silas",
+      "player": "Nova",
+      "action": "Duke",
+      "turn": 31
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Ambassador",
+      "turn": 31
+    },
+    {
+      "type": "challenge_result",
+      "message": "Nova had Duke. Silas loses influence.",
+      "turn": 31
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 31
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 32,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Nova"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 32
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Nova",
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 32
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Ambassador",
+      "turn": 32
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 32
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 33,
+      "player_status": [
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 10,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Silas"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 33
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Silas",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 33
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Duke",
+      "turn": 33
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Silas",
+      "success": true,
+      "message": "Success",
+      "turn": 33
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Silas",
+      "turn": 33
+    },
+    {
+      "type": "game_over",
+      "winner": "Nova",
+      "turns": 33
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Finn",
+      "message": "Hey everyone! Good to be here. Nova, the floor is yours \u2014 any opening move you're feeling bold about? I'm a peaceful guy, just here to survive and make friends!",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, take your time. I'm curious to see who makes the first aggressive move. Finn's already playing the friendly card a bit too hard, if you ask me.",
+      "to": "Nova",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey Silas, I'm just being friendly! Nothing wrong with a little table talk. What about you \u2014 you seem eager to stir things up before anyone's even made a move.",
+      "to": "Silas",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm just glad we're all still standing! No need for bloodshed yet \u2014 plenty of time for that later. Rook, what's your play?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Let's not waste time on pleasantries. I'm taking Foreign Aid \u2014 unless someone's feeling brave enough to call themselves a Duke and block it.",
+      "to": "Nova",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, you're sounding confident! I don't have a Duke to block you, but hey \u2014 maybe someone else does. Or maybe they're bluffing. Guess we'll see!",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Rook, you're practically daring someone to call Duke on you. I'm not one for unnecessary conflict, but I'll say this \u2014 you might want to be careful what you wish for!",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Rook, you're talking big about Foreign Aid. I'm curious \u2014 are you really ready to back that up if someone calls Duke? Or are you just testing the waters?",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Interesting play, Rook. I'm not one to jump to accusations, but I do happen to have a pretty good memory for who's been holding what. You sure you want to try stealing from me?",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, Nova just made a pretty pointed comment there. I'm curious \u2014 do you actually have a Captain, or are you testing how bold you can be this early? Either way, I'm just watching for now.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Rook, I'm watching this closely. Nova seems to be hinting they have something to counter you. If you're bluffing, now would be a good time to reconsider.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook, I have to say \u2014 Nova's awfully confident for someone who just took a meek Income last turn. If you really are a Captain, I say go for it. But if you're bluffing, you might want to fold before someone calls you out.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm not one to bluff about what I'm holding, Rook. If you try to steal from me, I'll have no choice but to block you. And I'd hate to see you lose a card this early.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, I'll give you one chance to reconsider your target. I'm not bluffing \u2014 I can block your Captain. Walk away and we're all still standing with no harm done.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Nova, you're making a strong stand. I'll be interested to see if Rook backs down or calls your bluff. Either way, this early aggression tells us a lot about both of you.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're awfully quick to claim a block. That's either a very honest Contessa or a very confident bluff. Either way, I'm enjoying the show.",
+      "to": "Nova",
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Rook, this is your last chance. I'm offering you an out \u2014 redirect your Captain somewhere else, and no one loses anything. I'd rather see you live to play another round than lose a card over a coin or two.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Nova is either holding a Captain or Ambassador to block, or she's bluffing hard. Rook, if you're truly a Captain, you should challenge her block. If you're bluffing, you might want to back down now before losing a card.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright everyone, before Finn makes a move \u2014 I just want to say I'm glad we resolved that little Captain situation without any bloodshed. Let's keep things civil, yeah?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Thanks Nova! I'm all for keeping things civil. I think I'll play it safe and take some Income to start building up. No need for dramatics just yet.",
+      "to": "Nova",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn, Income is a safe and sensible play. I approve \u2014 no need for risky bluffs this early when the table is already watching each other closely.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, Silas \u2014 you've got 2 coins and a lot of options. I'm curious what you're thinking. No pressure, just enjoying the game so far!",
+      "to": "Silas",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, no rush \u2014 just curious what direction you're leaning. With 2 coins, you've got plenty of clean options if you want to play it safe. Or if you're feeling bold, well... I'm always interested in seeing someone's style unfold.",
+      "to": "Silas",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Silas, you're going after Orion with a Captain? Interesting timing. I tried the same thing and got blocked. Let's see if you're actually holding that Captain card or just testing the waters.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, I have to ask \u2014 are you really holding a Captain, or are you hoping to catch me off guard? I'm not one to bluff, and I'm certainly not one to be bluffed at. If you're lying, I'll have no choice but to challenge.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, I wouldn't announce a Captain play unless I had the card to back it up. You can challenge if you'd like \u2014 but I'd think carefully about whether you want to risk losing a card this early.",
+      "to": "Orion",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "I'm with Orion on this one. Silas, you're awfully confident for someone with only 2 coins. If you really have the Captain, prove it \u2014 let Orion challenge you.",
+      "to": "Silas",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, I'm holding a Captain myself. That means I know for a fact there are only 2 Captains left in the deck. If you're bluffing, I'll challenge and you'll lose a card. If you're telling the truth, then I'll just block you with my own Captain. Either way, this doesn't end well for you.",
+      "to": "Silas",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, well \u2014 looks like Orion was telling the truth about holding a Captain. Silas, I've got to hand it to you, that took some guts to claim Captain when Orion was already holding one. Respect for the bold play, even if it didn't work out.",
+      "to": "Silas",
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Well, well, well \u2014 Orion called Silas's bluff and lost a card. That's interesting. So Silas really does have a Captain, which means there's at least one more Captain out there besides mine. Good to know who's who at this table.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Silas just proved he's got the Captain card. Orion took a big risk challenging and lost a card for it. That's a tough break, Orion \u2014 but now we know who's who.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've got the Captain, and now Orion's down a card. Rook, you said you're holding one too \u2014 that makes three of us. Let's see if Orion tries to block or lets the coins flow.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Orion, looks like you're in a tough spot. I've got no stake in this fight \u2014 but if I were you, I'd think twice before blocking unless you've got the cards to back it up.",
+      "to": "Orion",
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you've been quiet about your cards so far. I'm curious \u2014 are you planning to play it safe with Income, or are you going to make a real move?",
+      "to": "Nova",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm happy to prove I've got the Duke if anyone wants to challenge. But I'd rather we all keep things friendly \u2014 no need for anyone to lose a card unnecessarily.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, I've got a Duke of my own. If you're bluffing, speak now and save yourself the embarrassment. Otherwise, I'm calling your challenge.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm holding a Duke myself, Nova. That means there's one Duke left in the deck. If you're bluffing, Rook or I will call you out. But if you actually have it, then you're safe. I'll let Rook make the first move on this one.",
+      "to": "Nova",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I appreciate you both being upfront about your Dukes. But I genuinely have mine \u2014 I'd rather not see anyone lose a card over a challenge. Rook, if you're confident I'm bluffing, go ahead and call it. But if I turn out to be telling the truth, that's a card you'd be losing.",
+      "to": "Rook",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Alright, let's settle this. I'm challenging Nova's Duke. I'm holding one myself, and Orion claims he has one too. With only three Dukes in the deck, that means Nova is bluffing.",
+      "to": "Nova",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Alright, Nova, you heard me. I'm calling your bluff. Let's see that Duke.",
+      "to": "Nova",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Interesting. Rook's calling Nova's bluff on the Duke. If Nova's telling the truth, Rook just lost a card. If not, Nova's down one. Either way, this game gets a bit more interesting. I'll sit back and watch how this plays out.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Rook challenged my Duke and I proved I had it \u2014 no harm done, and I'm glad we cleared that up. Finn, the floor's yours whenever you're ready!",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, that challenge cleared things up nicely. Finn, you're up \u2014 any plans you want to share, or are we going to see something unexpected?",
+      "to": "Finn",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Orion, you're down to one card and three coins. If I were you, I'd play it safe with an Income. Wouldn't want to lose that last card on a risky play.",
+      "to": "Orion",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Rook's right. I'm playing it safe \u2014 Income. No need to take unnecessary risks with one card left.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Orion, you said Income \u2014 but you haven't taken it yet. I'm watching to see if you actually play it safe or try something else.",
+      "to": "Orion",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion, you're down to one card and you're claiming Duke? That's a bold move. But I've already shown I have a Duke myself, and Rook has one too. With three Dukes in the deck and two already claimed, the odds aren't in your favor if someone challenges.",
+      "to": "Orion",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you claim you proved your Duke, but I don't remember seeing the reveal. That challenge never actually resolved \u2014 you just said it did. So either you're bluffing now about having proven it, or you actually showed it and I missed it. Which is it?",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Nova, I'm not sure what game you're playing, but that challenge between you and Rook never actually resolved. No card was revealed. So let's not pretend the Duke count is settled. I actually have the Duke \u2014 I'm happy to prove it if anyone challenges.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook's right \u2014 that challenge never resolved. But Nova, if you're claiming you have the Duke too, that would mean all three Dukes are accounted for between you, Rook, and Orion. Either two of you are telling the truth and one is bluffing, or someone's counting cards wrong. I'm curious to see who flinches first.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I actually do have the Duke. I'm down to one card, so bluffing would be reckless. Anyone who challenges me will lose a card for nothing.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I think we can clear this up. I do have the Duke \u2014 I'll prove it if anyone challenges. But since we're all being honest about cards, I'm curious what you're planning, Silas. You've got 4 coins and two cards \u2014 plenty of options.",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "I'm down to one card, so I'm not bluffing. I dared to challenge Nova's Duke and I stand by it \u2014 Nova, if you actually have the Duke, prove it now. Otherwise, Silas, I'd watch what Nova claims before you make your move.",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you've got a good position with 2 cards and 4 coins. I'm curious what you're thinking \u2014 Duke for some quick cash, or something more creative?",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're in a strong spot with two cards and four coins. I'd recommend a steady play \u2014 Duke for income or just take the coins. No need to overcomplicate things.",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "I appreciate the suggestions, but I think I'll keep my plans to myself for now. Let's just say I have options \u2014 and I know exactly which cards I'm holding.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're holding two cards and you've got options. I'm not going to challenge you \u2014 I've got my Duke and I'm sticking with it. But I'd be careful about who else at this table might call your bluff.",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I actually do have the Duke \u2014 I'm holding it right here. Anyone who wants to test me is welcome to lose a card proving it.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, you're up with 4 coins and two cards \u2014 plenty of room to maneuver. I've got 7 coins so a Coup is on my mind, but I'd rather see cooperation than bloodshed if we can manage it.",
+      "to": "Finn",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn, you've been quiet. With 4 coins and 2 cards you've got options \u2014 but Nova just threatened a coup while asking for 'cooperation.' Sounds like a threat wrapped in a smile. Don't let her buy you off.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn, you've got 4 coins and two cards \u2014 a solid position. I'd recommend taking steady income or a Duke claim. No need to rush into anything risky.",
+      "to": "Finn",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you're in the hot seat. Nova's got 7 coins and is eyeing a coup, but she's asking for 'cooperation' \u2014 which means she wants you to do her dirty work. I'd take the safe income and let the table turn on itself.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "I can see everyone's nervous about my 7 coins, but I'm not looking to start a fight. I'd rather we all play smart and keep this table balanced \u2014 no need for anyone to lose a card today if we can help it.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'll block Finn's Foreign Aid. I have the Duke \u2014 anyone want to challenge that?",
+      "to": "Finn",
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "So Nova claims she has the Duke again. That would make three Dukes at this table \u2014 hers, Orion's, and Silas's. Either we've got a deck with extra copies, or someone's bluffing. I've already lost one card challenging Orion \u2014 I'd say it's someone else's turn to test Nova's claim.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Rook makes a fair point \u2014 three Dukes at one table is statistically unlikely. I've got mine, and I'm not bluffing. Nova, if you're lying, now's the time to fold before someone calls you on it.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Three Dukes at one table is indeed unlikely. I know what I'm holding, and Orion's already proven his. Nova, if you're bluffing, now's the time to fold before you lose a card proving it.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "I actually do have the Duke. I understand the odds seem against three Dukes, but I'd rather prove it than back down. Anyone want to try their luck challenging me?",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion, you're sitting on 6 coins with just one influence \u2014 one wrong move and you're out. I'd recommend playing it safe with Income or a Duke claim. I won't challenge you if you keep it clean.",
+      "to": "Orion",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Orion, you've only got one card left and 6 coins. Nova's got 7 and is threatening a coup while claiming Duke \u2014 if she really has it, she's a bigger threat than me. I'd think twice before trusting her 'cooperation' pitch.",
+      "to": "Orion",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, I appreciate the cooperative attitude, but blocking my Foreign Aid while sitting on 7 coins doesn't exactly scream 'let's keep things balanced.' That said, Orion \u2014 you're down to one card and folks are giving you advice from all sides. I'd trust your own gut over anyone else's here.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Nova, you're advising me to play it safe while sitting on 7 coins with a claimed Duke \u2014 but if you really have it, you're the biggest threat at this table. I'll take my Duke income and see how things shake out. No need for me to make the first aggressive move.",
+      "to": "Nova",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you're smart to trust your gut. But remember \u2014 Nova's sitting on 7 coins with a claimed Duke and a blocked Foreign Aid. If she's bluffing, she's one bad challenge away from losing a card. If she's not, she's got the strongest income at the table. Either way, she's the one to watch, not me.",
+      "to": "Orion",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion already proved he had the Duke when Rook challenged him, so I see no reason to doubt him now. Let's not waste time with baseless challenges \u2014 we've got bigger threats to worry about.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion already proved he had the Duke when Rook challenged him \u2014 that's a fact. I don't see any reason to challenge him again unless someone's got new information.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion already proved he has the Duke when Rook challenged him. I see no reason to challenge that now \u2014 let's move on and see what the table does next.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion already proved his Duke when Rook challenged him \u2014 that's settled. I say let him take his coins and we keep the game moving. No need for another challenge here.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova's got 8 coins now \u2014 one Income away from 9 and a Coup. If she really has the Duke, she's going to be unstoppable. Anyone else think we should test her claim before she gets too comfortable?",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook's got a point \u2014 if Nova really has the Duke, she's going to be a problem real fast with 8 coins. But challenging someone's Duke when there could be three at the table is a risky bet. I'm not eager to throw a card away on a hunch.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I've got 10 coins and one card. I'm forced to Coup this turn \u2014 no choice in the matter. Whoever I target, it's nothing personal, just the game.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion's forced to coup with 10 coins \u2014 that's a guaranteed elimination for whoever he targets. Nova, if you're smart, you'll use your Duke claim to build up and finish off a weakened player after Orion makes his move. No point in testing bluffs when someone's about to lose a card anyway.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Orion's forced to Coup someone with 10 coins \u2014 and with only one card left, he's playing for keeps. Nova, you're sitting on 8 coins claiming Duke. If Orion targets you, that's a card gone. Maybe you should prove that Duke claim now before the table decides you're the biggest threat.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion's forced to coup someone this turn, so let's be smart about this. Rook, you're on 1 influence \u2014 if Orion targets you, you're gone. I'd suggest we all keep our heads level and see who he picks before making any rash moves.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you're trying to scare me into playing nice, but I'm the one with nothing to lose. I've got one card and I'm not afraid to use it. Let's see if that Duke claim holds up under pressure.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, you're sitting on 1 influence and 5 coins \u2014 that's a dangerous spot. But challenging Nova's Duke claim with only one card left is a huge gamble. If she's telling the truth, you're out of the game. Maybe we can find a more cooperative way through this?",
+      "to": "Rook",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook, you're right to be suspicious of Nova's Duke claim \u2014 but Finn's also right that challenging with one card is a death sentence if she's telling the truth. Why not take the safer route: use your turn to build up coins, and let Orion's forced coup thin the herd first. Then we'll all see who's bluffing.",
+      "to": "Rook",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, I get that you're suspicious, but challenging me on a Duke claim when I've got two cards and you've got one is a huge risk. If I'm telling the truth, you're out. Let's just see what Orion does first \u2014 his forced coup changes everything.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're claiming Assassin with only 5 coins and 1 influence? That's a bold move \u2014 you'd have to pay 3 coins and hope Silas doesn't have a Contessa. I'm curious if you actually have the Assassin or if you're just trying to make a statement.",
+      "to": "Rook",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "I've got the Assassin, and I'm not bluffing. Silas is sitting on 9 coins \u2014 one Income away from a forced Coup. I'm taking him down a peg before he becomes a problem for all of us.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, you're on 1 influence and 5 coins \u2014 if you actually have the Assassin and Silas blocks with Contessa, you're out 3 coins and accomplished nothing. That's a risky play for someone in your position. But if you're bluffing and get challenged, you're out of the game entirely. I'm inclined to believe you wouldn't risk it unless you had the card.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook, I've got the Contessa. You just wasted 3 coins and a turn. Let's see if you actually have the Assassin to back that up.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, if you really have the Assassin, Silas claiming Contessa is a bluff you should call. But if you're the one bluffing... well, you're down to one card and that's a dangerous gamble. I'm just watching this one play out.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're claiming Contessa to block Rook's Assassin. That's a safe claim \u2014 but if Rook actually has the Assassin and you're bluffing, we'll find out soon enough. I'm just here to watch the fireworks.",
+      "to": "Silas",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, I just lost my Contessa trying to call Rook's bluff \u2014 turns out he really had the Assassin. Silas, if you're actually holding a Contessa, now's the time to prove it. Otherwise, you're about to lose a card.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "I do have the Contessa, Rook. You've already cost Finn a card trying to call your bluff \u2014 don't make the same mistake yourself. Let's skip the theatrics and move on.",
+      "to": "Rook",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've got the Contessa, Rook. You've already seen one Contessa get revealed today \u2014 Finn just lost his. There's still one more in the deck, and it's sitting right here. Don't waste your turn.",
+      "to": "Rook",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook, you've already seen Finn lose a card trying to call your bluff. I'm giving you an out \u2014 don't challenge my Contessa claim. Save your influence and let's move on.",
+      "to": "Rook",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, you're down to one card and 5 coins. I know we've all been through a lot of twists, but maybe a safe Income or Foreign Aid is the smart play here \u2014 let's keep things stable and see where the game takes us.",
+      "to": "Finn",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, I appreciate the advice \u2014 and you're right, playing it safe sounds good right now. Silas, you're sitting on 9 coins, one step away from a forced coup. I'm not looking to start a fight, but I'll be watching closely.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you're smart to play it safe with one card. But don't forget \u2014 I'm one coin away from a forced Coup, and Nova's sitting pretty with two cards. Maybe you two should figure out who's the bigger threat before worrying about me.",
+      "to": "Finn",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, you're smart to play it safe. With one influence, you don't want to risk anything fancy. A simple Income or Foreign Aid would put you in a solid position.",
+      "to": "Finn",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, with one influence and 5 coins, the smart move is Income. Let Nova and me fight it out \u2014 we're both flush with cash and bound to clash soon enough.",
+      "to": "Finn",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're at 9 coins with 2 influence \u2014 one Income away from a forced Coup. I've got 1 coin and I'm not a threat to you right now. Finn's the one with only 1 influence left. If you take Foreign Aid, I won't block it. Let's keep things friendly.",
+      "to": "Silas",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you're one coin away from a forced Coup. If you take Income, you'll have to Coup someone \u2014 and I'm the easy target with one influence. How about you take Foreign Aid? Nova just promised not to block it, and I won't either. Then you can use that Coup on Nova instead of me.",
+      "to": "Silas",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Interesting proposal, Finn. You both want me to take Foreign Aid so I can Coup Nova instead of you. But Nova, you're offering not to block \u2014 which means you'd rather see Finn lose a card than me. So here's my counter: I'll take Foreign Aid, and I won't Coup either of you \u2014 yet. I'll save that Coup for whoever makes a move against me first. Deal?",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you've got 1 coin and 2 influence. Finn's got 1 influence and 6 coins. If I take Foreign Aid as promised, I'll have 11 coins and be forced to Coup someone. So let me be clear: I'll take the Foreign Aid, and I'll Coup Finn \u2014 unless someone gives me a reason not to. Nova, you stay out of my way and we're fine.",
+      "to": "Nova",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I appreciate you being upfront \u2014 and I'm happy to stay out of your way. I'll take a simple Income and let things unfold naturally.",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you said you'd take Income \u2014 and I'm holding you to that. Keep it simple and we stay on good terms.",
+      "to": "Nova",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, Silas \u2014 I'm a man of my word. I'll take Income as promised, 1 coin, no funny business.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I actually do have the Ambassador \u2014 I just used it, remember? No bluff here. I'm happy to keep things peaceful between us.",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, I believe you. You've been playing straight with me so far, and with only two Ambassadors left in the deck \u2014 one of which I'm holding \u2014 the odds are in your favor. Go ahead.",
+      "to": "Nova",
+      "turn": 25,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I appreciate you trusting me. I'll keep my word \u2014 just a simple Income from me, no tricks.",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I actually do have the Ambassador \u2014 I just used it, and I have no reason to bluff when I'm trying to keep things friendly with you, Silas. All peaceful here.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I appreciate your trust. And just to be clear \u2014 I really do have the Ambassador, so no need for anyone to challenge. Let's keep this game clean and friendly.",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're at 2 coins now \u2014 no forced Coup yet. I'm sticking to my word and keeping things peaceful. What's your move?",
+      "to": "Silas",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "I'll take Income this turn. Nice and safe \u2014 no need for drama when we're both playing clean.",
+      "to": "Nova",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're at 2 coins and you're claiming Duke? That's a bold play. I know at least one Duke is already revealed, and I've got one myself. Are you really holding the third one?",
+      "to": "Silas",
+      "turn": 26,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're right \u2014 I was bluffing about the Duke. But you caught me, fair and square. So go ahead, make your move. I'll be watching closely.",
+      "to": "Nova",
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, I'll be honest with you \u2014 I do have the Duke. I was just testing to see if you'd call my bluff. Smart play on your part. Let's keep this game interesting.",
+      "to": "Nova",
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're claiming Duke? That's interesting, considering you just told me you had the Ambassador. You can't have both. So which is it \u2014 are you bluffing the Duke, or were you bluffing the Ambassador earlier?",
+      "to": "Nova",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I know for a fact that I'm holding the Ambassador and the Duke. You just claimed Ambassador last turn, Nova, and now you're claiming Duke. That's physically impossible unless you swapped cards \u2014 but you only have 2 influence, and you'd have to return one. So which one are you bluffing?",
+      "to": "Nova",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you just told me you had the Ambassador, and now you're claiming Duke. I know for a fact that I'm holding the Duke and the Ambassador myself. That means you're bluffing one of those claims. I'm giving you a chance to walk it back before I challenge you.",
+      "to": "Nova",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, I'm giving you one last chance. I hold both the Ambassador and the Duke myself. You can't have both. If you claim Duke now, I will challenge you and you'll lose an influence. Walk it back \u2014 say you're taking Income instead \u2014 and we're fine.",
+      "to": "Nova",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I appreciate you not challenging me earlier \u2014 I really did have the Ambassador, and I swapped into the Duke. That's how I have both. So no bluff here. Let's keep the peace, friend.",
+      "to": "Silas",
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, that's a convenient story. But I'm holding the Duke and Ambassador myself \u2014 and I know there are only 3 copies of each in the deck. You're telling me you had one of the two Ambassadors I'm not holding, and then swapped into one of the two Dukes I'm not holding? Possible, but unlikely. I'm going to challenge you on this Duke claim.",
+      "to": "Nova",
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I'm telling you the truth \u2014 I had the Ambassador, swapped into the Duke. That's completely possible since there are 3 copies of each card. If you challenge me and I show you the Duke, you'll lose an influence. Let's not do this \u2014 I'd rather keep things friendly between us.",
+      "to": "Silas",
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, I've been thinking this over. You're right \u2014 it's possible you swapped into the Duke. But I'm holding the other Duke and the other Ambassador. That means for your story to work, you'd have drawn the exact third copy of each. Possible, but I'm feeling lucky. I'm going to challenge your Duke claim.",
+      "to": "Nova",
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I respect your conviction, but I'm telling you the truth. If you challenge me and I reveal the Duke, you'll lose an influence and we'll be down to just you and me \u2014 and I'd rather we both survive and keep this friendly. Consider taking Income or Foreign Aid instead.",
+      "to": "Silas",
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Nova, you've convinced me. I won't challenge you this time. Let's see what you do with your turn.",
+      "to": "Nova",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "You know, Nova, I've been thinking... I was ready to challenge you, but you talked me out of it. I hope that trust wasn't misplaced. Let's see what you do.",
+      "to": "Nova",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, it's your turn. You've got 4 coins and I've got 6. We're the last two standing. Let's see what you decide to do.",
+      "to": "Nova",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, we're the last two standing. No more distractions. Show me what you've got.",
+      "to": "Nova",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I've been honest with you this whole game, and I've got no reason to bluff now. You said you'd trust me \u2014 so I'll trust you too. No challenge from me.",
+      "to": "Silas",
+      "turn": 30,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Silas, we're down to just the two of us. I'm going to take the peaceful route \u2014 I'll use my Ambassador ability to swap some cards. No tricks, just keeping things transparent between us.",
+      "to": "Silas",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you just said you'd use Ambassador. But last turn you claimed you had the Duke after swapping. Now you're swapping again? That's quite the revolving door of cards.",
+      "to": "Nova",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I understand the skepticism \u2014 but that's exactly why I'm doing it again. I want you to see that I'm not hiding anything. I'll swap openly, and you'll know exactly what I'm working with. Trust is a two-way street.",
+      "to": "Silas",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you keep saying you'll swap, but I've heard that before. If you're really being transparent, you won't mind if I challenge whatever you claim next. Go ahead \u2014 make your move.",
+      "to": "Nova",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I hear your skepticism. But I'm going to follow through \u2014 I'm using Ambassador right now. You'll see I'm being straight with you. No bluff, no tricks.",
+      "to": "Silas",
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "And that's the Duke, Silas. I told you the truth. I hope this builds a little more trust between us.",
+      "to": null,
+      "turn": 31,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "You're showing the Duke now, Nova? That's interesting \u2014 because I'm holding the other Duke myself. There are only three in the deck, and one was already revealed earlier. That means if you really have the Duke, you're holding the third and final copy. Lucky you. But I'm not buying it. I challenge your Duke claim.",
+      "to": "Nova",
+      "turn": 31,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I literally just revealed the Duke to you. You saw it with your own eyes. I can't show it to you twice \u2014 I already proved it. That's not how the game works.",
+      "to": "Silas",
+      "turn": 31,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're right \u2014 you did just reveal the Duke. My apologies for the confusion. I withdraw the challenge. Let's see where this goes.",
+      "to": "Nova",
+      "turn": 31,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I just revealed the Duke to you a moment ago \u2014 you literally saw me prove it. Are we really doing this again? Let's just move forward peacefully.",
+      "to": "Silas",
+      "turn": 31,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're sitting at 9 coins with only one influence left. I have 8 coins and two cards. If you try anything aggressive, I'll have no choice but to respond in kind. But I'd rather we finish this game with some dignity \u2014 what do you say we both just take income and see where things stand?",
+      "to": "Silas",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're asking me to take income when I have 9 coins? That's a slow death for me. But I respect your position \u2014 two cards to my one. Here's what I'll do: I'll use my Duke ability, take 3 coins, and hit 12. Then next turn I'll be forced to Coup you. You have one turn to Coup me first with your 8 coins. Let's see if you have the nerve.",
+      "to": "Nova",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're putting me in a tight spot. If you Duke to 12, I'll have to Coup you next turn with my 8 coins \u2014 but you know that forces me to act. I'd rather not end things this way. How about this: you take Income, I take Income, and we let the cards decide who gets the next advantage?",
+      "to": "Silas",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're offering a peaceful income draw, but I've got 9 coins and one card. If I take income, I'll have 10 \u2014 forced Coup anyway. So let me Duke to 12, and you'll have your chance to Coup me first with your 8. That's the fairest fight you're going to get.",
+      "to": "Nova",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're right \u2014 if you take Income you'd hit 10 and be forced to Coup anyway. So how about this: I promise not to challenge your Duke if you promise not to Coup me this turn. You take 3 coins, hit 12, and I get one more turn. That's the only way we both survive another round.",
+      "to": "Silas",
+      "turn": 32,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I'm at 8 coins with my last card. I don't want this to end in bloodshed. Let me take Income this turn, you take Income next \u2014 we both stay alive and see who gets the better draw.",
+      "to": "Silas",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I'm going to take Income this turn. I'm giving you my word. Please don't make me regret it.",
+      "to": "Silas",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I'm keeping my word. I'm taking Income this turn \u2014 9 coins, no Coup. I'm trusting you to do the same.",
+      "to": "Silas",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I'm keeping my word. I'll take Income \u2014 9 coins, no Coup. I'm trusting you to do the same and take Income next turn.",
+      "to": "Silas",
+      "turn": 33,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I gave you my word I'd take Income, and I'm sticking to it. I'm trusting you to do the same.",
+      "to": "Silas",
+      "turn": 33,
+      "phase": "pre_action"
+    }
+  ]
+}

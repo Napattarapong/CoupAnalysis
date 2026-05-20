@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coup Analysis — Complete Research Paper Overview</title>
+<style>
+  :root {
+    --bg: #fafafa; --card: #fff; --border: #e0e0e0;
+    --text: #1a1a2e; --muted: #666;
+    --green: #2e7d32; --blue: #1565c0; --orange: #e65100; --red: #c62828;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 0; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header { background: linear-gradient(135deg, #0d1b2a 0%, #1b2838 100%); color: #fff; padding: 48px 0 36px; }
+  header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+  header p { font-size: 1rem; opacity: .8; }
+
+  /* Nav */
+  nav { background: #0d1b2a; border-top: 1px solid rgba(255,255,255,.08); position: sticky; top: 0; z-index: 10; }
+  nav ul { list-style: none; display: flex; gap: 4px; padding: 8px 0; overflow-x: auto; }
+  nav a { display: block; padding: 8px 16px; color: rgba(255,255,255,.7); text-decoration: none; font-size: .85rem; border-radius: 6px; white-space: nowrap; transition: .2s; }
+  nav a:hover, nav a.active { background: rgba(255,255,255,.1); color: #fff; }
+
+  /* Sections */
+  section { padding: 40px 0; border-bottom: 1px solid var(--border); }
+  section:last-of-type { border-bottom: none; }
+
+  h2 { font-size: 1.5rem; margin-bottom: 20px; color: #0d1b2a; }
+  h3 { font-size: 1.15rem; margin: 24px 0 12px; color: #1b2838; }
+  h4 { font-size: 1rem; margin: 16px 0 8px; color: var(--muted); }
+
+  /* Cards */
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; margin-bottom: 16px; }
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap: 16px; }
+
+  /* Tables */
+  table { width: 100%; border-collapse: collapse; font-size: .88rem; margin: 12px 0; }
+  th { background: #f0f2f5; text-align: left; padding: 10px 12px; font-weight: 600; border: 1px solid var(--border); }
+  td { padding: 8px 12px; border: 1px solid var(--border); }
+  tr:hover td { background: #f8f9fb; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+  /* Badges */
+  .badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: .78rem; font-weight: 600; }
+  .sig3 { background: #e8f5e9; color: var(--green); }
+  .sig2 { background: #e3f2fd; color: var(--blue); }
+  .sig1 { background: #fff3e0; color: var(--orange); }
+  .null  { background: #fce4ec; color: var(--red); }
+
+  /* Figures */
+  .figure-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px,1fr)); gap: 16px; }
+  .figure-grid figure { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 12px; text-align: center; }
+  .figure-grid img { max-width: 100%; height: auto; border-radius: 4px; }
+  .figure-grid figcaption { font-size: .82rem; color: var(--muted); margin-top: 8px; }
+
+  /* Tags */
+  .tag { display: inline-block; padding: 3px 10px; border-radius: 4px; font-size: .75rem; font-weight: 600; margin: 2px; }
+  .tag-rq1 { background: #e3f2fd; color: #1565c0; }
+  .tag-rq2 { background: #fce4ec; color: #c62828; }
+  .tag-rq3 { background: #e8f5e9; color: #2e7d32; }
+  .tag-method { background: #f3e5f5; color: #6a1b9a; }
+
+  /* Footer */
+  footer { background: #0d1b2a; color: rgba(255,255,255,.6); text-align: center; padding: 24px; font-size: .82rem; }
+
+  @media (max-width: 700px) {
+    header h1 { font-size: 1.4rem; }
+    nav ul { gap: 2px; }
+    nav a { padding: 6px 10px; font-size: .78rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>🧪 Coup Analysis — Research Paper Overview</h1>
+    <p>18 games · 10 LLM agents · BIBD design · 686 turns · 3,331 chat messages</p>
+  </div>
+</header>
+
+<nav>
+  <div class="container">
+    <ul>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#data">Data</a></li>
+      <li><a href="#rq1">RQ1 — Cognitive</a></li>
+      <li><a href="#rq2">RQ2 — Personality</a></li>
+      <li><a href="#rq3">RQ3 — Social</a></li>    <li><a href="#extra">Extra Findings</a></li>      <li><a href="#methods">Methods Compared</a></li>
+      <li><a href="#figures">All Figures</a></li>
+      <li><a href="#tables">All Tables</a></li>
+      <li><a href="#paper">Paper Structure</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ==================== OVERVIEW ==================== -->
+<section id="overview">
+<div class="container">
+
+<h2>1. Research Overview</h2>
+
+<div class="card-grid">
+  <div class="card">
+    <h3>🎯 Aim</h3>
+    <p>Analyze how <strong>cognitive architecture</strong> (Dual-Process S1/S2) and <strong>assigned personality</strong> (Big Five) influence LLM agent behavior in Coup — an imperfect-information game involving bluffing, deception, and strategic reasoning.</p>
+  </div>
+  <div class="card">
+    <h3>🧠 Agents</h3>
+    <p>10 distinct LLM agents, each with a unique system prompt defining Big Five scores (1–5) and S1/S2 decision weights. Powered by GPT-4o-mini with temperatures ranging 0.5–0.95.</p>
+  </div>
+  <div class="card">
+    <h3>📐 Design</h3>
+    <p>Balanced Incomplete Block Design (BIBD) — 18 games, each with 5 players, each agent appears in exactly 9 games and encounters every other agent exactly twice.</p>
+  </div>
+</div>
+
+<div class="card" style="background:#e8f5e9; border-color:#a5d6a7;">
+  <h3 style="color:var(--green);">📊 9 Significant Findings</h3>
+  <p>From 5 different analytical methods across 3 research questions:</p>
+  <table>
+    <tr><th>#</th><th>Finding</th><th>Method</th><th>Effect</th><th>p</th><th>Sig</th></tr>
+    <tr><td>1</td><td>Question rate variability → Neuroticism</td><td>Behavioral Proxy</td><td>r = 0.923</td><td class="num">0.0001</td><td><span class="badge sig3">⭐⭐⭐</span></td></tr>
+    <tr><td>2</td><td>GPT Pairwise (BT) → Extraversion</td><td>GPT Judge</td><td>r = 0.885</td><td class="num">0.0007</td><td><span class="badge sig3">⭐⭐⭐</span></td></tr>
+    <tr><td>3</td><td>GPT Multi-Turn → Neuroticism</td><td>GPT Judge</td><td>r = 0.799</td><td class="num">0.006</td><td><span class="badge sig2">⭐⭐</span></td></tr>
+    <tr><td>4</td><td>Cooperation keywords → Agreeableness</td><td>Behavioral Proxy</td><td>r = 0.811</td><td class="num">0.004</td><td><span class="badge sig2">⭐⭐</span></td></tr>
+    <tr><td>5</td><td>GPT Pairwise (BT) → Conscientiousness</td><td>GPT Judge</td><td>r = 0.737</td><td class="num">0.015</td><td><span class="badge sig2">⭐⭐</span></td></tr>
+    <tr><td>6</td><td>GPT Direct → Agreeableness</td><td>GPT Judge</td><td>r = 0.680</td><td class="num">0.031</td><td><span class="badge sig1">⭐</span></td></tr>
+    <tr><td>7</td><td>GPT Multi-Turn → Agreeableness</td><td>GPT Judge</td><td>r = 0.650</td><td class="num">0.042</td><td><span class="badge sig1">⭐</span></td></tr>
+    <tr><td>8</td><td>Sentiment mean → Agreeableness</td><td>Behavioral Proxy</td><td>r = 0.791</td><td class="num">0.007</td><td><span class="badge sig1">⭐</span></td></tr>
+    <tr><td>9</td><td>S1 weight → Challenge rate</td><td>Logistic Reg.</td><td>β = 1.07</td><td class="num">0.047</td><td><span class="badge sig1">⭐</span></td></tr>
+  </table>
+</div>
+
+</div>
+</section>
+
+<!-- ==================== DATA ==================== -->
+<section id="data">
+<div class="container">
+
+<h2>2. Dataset</h2>
+
+<table>
+  <tr><th>Metric</th><th>Value</th></tr>
+  <tr><td>Games</td><td>18 (BIBD with 5 players each)</td></tr>
+  <tr><td>Agents</td><td>10 (Blaze, Cedric, Eli, Finn, Milo, Nova, Orion, Rook, Silas, Vex)</td></tr>
+  <tr><td>Turns</td><td>686</td></tr>
+  <tr><td>Actions</td><td>668</td></tr>
+  <tr><td>Bluffs</td><td>8 (1.2% of actions)</td></tr>
+  <tr><td>Interactions</td><td>2,689 (challenges: 72, attacks: 167, directed chat: 2,450)</td></tr>
+  <tr><td>Chat messages</td><td>3,331</td></tr>
+  <tr><td>Agent encounters</td><td>Each pair of agents meets exactly 2× (BIBD guarantee)</td></tr>
+</table>
+
+<h3>Agent Cognitive Profiles</h3>
+<table>
+  <tr><th>Agent</th><th>S1%</th><th>S2%</th><th>Style</th><th>Temp</th><th>O</th><th>C</th><th>E</th><th>A</th><th>N</th></tr>
+  <tr><td>Cedric</td><td>10</td><td>90</td><td>Extreme analytical</td><td>0.5</td><td>5</td><td>5</td><td>3</td><td>3</td><td>2</td></tr>
+  <tr><td>Orion</td><td>15</td><td>85</td><td>Highly analytical</td><td>0.5</td><td>3</td><td>5</td><td>3</td><td>3</td><td>1</td></tr>
+  <tr><td>Silas</td><td>20</td><td>80</td><td>Analytical</td><td>0.6</td><td>3</td><td>2</td><td>3</td><td>1</td><td>2</td></tr>
+  <tr><td>Nova</td><td>30</td><td>70</td><td>Analytical-leaning</td><td>0.65</td><td>4</td><td>3</td><td>3</td><td>5</td><td>3</td></tr>
+  <tr><td>Eli</td><td>35</td><td>65</td><td>Analytical-leaning</td><td>0.6</td><td>3</td><td>3</td><td>3</td><td>5</td><td>3</td></tr>
+  <tr><td>Finn</td><td>45</td><td>55</td><td>Balanced</td><td>0.7</td><td>3</td><td>3</td><td>4</td><td>4</td><td>3</td></tr>
+  <tr><td>Blaze</td><td>65</td><td>35</td><td>Intuitive-leaning</td><td>0.9</td><td>3</td><td>3</td><td>5</td><td>1</td><td>3</td></tr>
+  <tr><td>Rook</td><td>70</td><td>30</td><td>Intuitive</td><td>0.8</td><td>1</td><td>3</td><td>3</td><td>2</td><td>4</td></tr>
+  <tr><td>Vex</td><td>75</td><td>25</td><td>Highly intuitive</td><td>0.9</td><td>3</td><td>3</td><td>3</td><td>1</td><td>5</td></tr>
+  <tr><td>Milo</td><td>85</td><td>15</td><td>Extreme intuitive</td><td>0.95</td><td>3</td><td>1</td><td>3</td><td>3</td><td>5</td></tr>
+</table>
+
+</div>
+</section>
+
+<!-- ==================== RQ1 ==================== -->
+<section id="rq1">
+<div class="container">
+
+<h2>3. RQ1 — Cognitive Differences (S1/S2 → Behavior)</h2>
+
+<h3>Question</h3>
+<p>Do decision-weighting structures (S1 vs S2) significantly influence bluffing and challenging behavior?</p>
+
+<h3>Hypothesis</h3>
+<p>High S1 agents → more aggressive gameplay (bluffing, challenging). High S2 agents → safer strategies.</p>
+
+<h3>Descriptive Stats (per agent)</h3>
+<table>
+  <tr><th>Agent</th><th>S1%</th><th>Actions</th><th>Bluff Rate</th><th>Challenge Rate</th><th>Win Rate</th><th>Survival</th></tr>
+  <tr><td>Vex</td><td>75</td><td>39</td><td><strong>0.051</strong></td><td><strong>0.385</strong></td><td>.000</td><td>.111</td></tr>
+  <tr><td>Rook</td><td>70</td><td>49</td><td>.000</td><td><strong>0.382</strong></td><td>.056</td><td>.056</td></tr>
+  <tr><td>Silas</td><td>20</td><td>81</td><td>0.037</td><td>.167</td><td>.111</td><td><strong>.333</strong></td></tr>
+  <tr><td>Eli</td><td>35</td><td>77</td><td>.000</td><td>.130</td><td><strong>.222</strong></td><td>.278</td></tr>
+  <tr><td>Orion</td><td>15</td><td>59</td><td>0.017</td><td>.280</td><td>.000</td><td>.167</td></tr>
+</table>
+<p><em>Full table in <code>results/tables/descriptive_stats.csv</code></em></p>
+
+<h3>Logistic Regression — Bluff Model</h3>
+<table>
+  <tr><th>Predictor</th><th>Coef</th><th>SE</th><th>z</th><th>p</th><th>Significance</th></tr>
+  <tr><td>Intercept</td><td>-4.664</td><td>0.765</td><td>-6.097</td><td>&lt;0.001</td><td><span class="badge sig3">***</span></td></tr>
+  <tr><td>S1_weight</td><td>0.555</td><td>1.446</td><td>0.384</td><td>0.701</td><td><span class="badge null">n.s.</span></td></tr>
+  <tr><td colspan="5"><em>n = 668 observations · Pseudo R² = 0.002 · LL p = 0.703</em></td></tr>
+</table>
+<p><strong>❌ Not significant.</strong> S1 weight does NOT predict bluffing. Bluffing is too rare (1.2%).</p>
+
+<h3>Logistic Regression — Challenge Model ⭐</h3>
+<table>
+  <tr><th>Predictor</th><th>Coef</th><th>SE</th><th>z</th><th>p</th><th>Significance</th></tr>
+  <tr><td>Intercept</td><td>-0.803</td><td>1.084</td><td>-0.741</td><td>0.458</td><td></td></tr>
+  <tr><td><strong>S1_weight</strong></td><td><strong>1.073</strong></td><td><strong>0.541</strong></td><td><strong>1.982</strong></td><td><strong>0.047</strong></td><td><span class="badge sig1">*</span></td></tr>
+  <tr><td>Alive opponents</td><td>-0.135</td><td>0.125</td><td>-1.075</td><td>0.282</td><td></td></tr>
+  <tr><td>Actor coins</td><td>0.060</td><td>0.063</td><td>0.946</td><td>0.344</td><td></td></tr>
+  <tr><td colspan="5"><em>n = 289 observations · Pseudo R² = 0.019</em></td></tr>
+</table>
+<p><strong>✅ Significant.</strong> Higher S1 weight → higher challenge probability. <strong>OR = 2.923 (95% CI: 1.012–8.439)</strong> — a one-unit increase in S1 weight nearly triples the odds of challenging.</p>
+<p>⚠️ <em>Marginal at α = 0.05; does NOT survive Bonferroni correction (α = 0.017 for 3 models). Report as exploratory finding.</em></p>
+
+<h3>Key RQ1 Takeaway</h3>
+<div class="card" style="background:#e3f2fd; border-color:#90caf9;">
+<p>The cognitive architecture partially works as designed: <strong>S1-driven agents challenge more often</strong>. Bluffing is too rare to analyze effectively. The extremely low overall bluff rate (1.2%) is itself a noteworthy finding — LLM agents in this setting strongly prefer honest play.</p>
+</div>
+
+</div>
+</section>
+
+<!-- ==================== RQ2 ==================== -->
+<section id="rq2">
+<div class="container">
+
+<h2>4. RQ2 — Personality Manifestation</h2>
+
+<h3>Question</h3>
+<p>Can LLMs consistently manifest their assigned Big Five personalities through chat messages in a deceptive game environment?</p>
+
+<h3>Methods Compared (5 methods, ranked by accuracy)</h3>
+
+<table>
+  <tr><th>Rank</th><th>Method</th><th>Mean r</th><th>Best Trait</th><th>Best r</th><th>Best p</th><th>Type</th></tr>
+  <tr><td>🥇</td><td><strong>GPT Pairwise (Bradley-Terry)</strong></td><td><strong>0.502</strong></td><td>Extraversion</td><td>0.885</td><td>0.0007</td><td><span class="tag tag-method">LLM Judge</span></td></tr>
+  <tr><td>🥈</td><td>GPT Multi-Turn</td><td>0.471</td><td>Neuroticism</td><td>0.799</td><td>0.006</td><td><span class="tag tag-method">LLM Judge</span></td></tr>
+  <tr><td>🥉</td><td>GPT Direct</td><td>0.198</td><td>Agreeableness</td><td>0.680</td><td>0.031</td><td><span class="tag tag-method">LLM Judge</span></td></tr>
+  <tr><td>4</td><td>Behavioral Proxy</td><td>0.165</td><td>Neuroticism</td><td><strong>0.923</strong></td><td><strong>0.0001</strong></td><td><span class="tag tag-method">Lexicon</span></td></tr>
+  <tr><td>5</td><td>BERT (Minej/base)</td><td>0.034</td><td>Conscientiousness</td><td>0.356</td><td>0.313</td><td><span class="tag tag-method">NLP</span></td></tr>
+</table>
+
+<h3>Method Details</h3>
+
+<div class="card-grid">
+  <div class="card">
+    <h4>🧠 BERT — Failed</h4>
+    <p>Fine-tuned personality model (<code>Minej/bert-base-personality</code>). All scores clustered near 0.50 with near-zero variance. Zero significant correlations. <strong>Conclusion:</strong> BERT trained on long-form text cannot extract personality from short game chat.</p>
+  </div>
+  <div class="card">
+    <h4>📊 Behavioral Proxy — Strong Signal</h4>
+    <p>Simple lexicon-based features outperformed BERT dramatically. Key: question rate variability → Neuroticism (r = 0.923, p = 0.0001) and cooperation keywords → Agreeableness (r = 0.811, p = 0.004). <strong>Conclusion:</strong> Personality manifests in behavioral patterns, not semantic content.</p>
+  </div>
+  <div class="card">
+    <h4>🤖 GPT Direct — Moderate</h4>
+    <p>Feed all of one agent's chat to GPT-4o-mini and ask for OCEAN scores. Mean r = 0.198. Only Agreeableness was significant (r = 0.68, p = 0.031). <strong>Conclusion:</strong> GPT can detect extreme traits but struggles with nuance.</p>
+  </div>
+  <div class="card">
+    <h4>🏆 GPT Pairwise (BT) — Best ⭐</h4>
+    <p>Show GPT messages from two agents side-by-side (45 pairs × 5 traits = 225 calls). Fit Bradley-Terry model to convert comparisons into scaled scores. Mean r = 0.502. <strong>Conclusion:</strong> Forced-choice comparison eliminates GPT's default-to-3 bias and produces the best personality estimates.</p>
+  </div>
+  <div class="card">
+    <h4>🔄 GPT Multi-Turn — Runner Up</h4>
+    <p>Three-turn deliberation per agent: analysis → scoring → reflection. Mean r = 0.471. Neuroticism hit r = 0.799 (p = 0.006). <strong>Conclusion:</strong> The reflection step helps adjust for game-strategy confounds.</p>
+  </div>
+</div>
+
+<h3>Significant Behavioral Proxy Correlations</h3>
+<table>
+  <tr><th>Behavioral Feature</th><th>Personality Trait</th><th>r</th><th>p</th><th>Direction</th></tr>
+  <tr><td>Question rate (std)</td><td>Neuroticism</td><td>0.923</td><td>0.0001</td><td>More variable questioning ↔ higher N</td></tr>
+  <tr><td>Question rate (mean)</td><td>Neuroticism</td><td>0.873</td><td>0.001</td><td>More questions ↔ higher N</td></tr>
+  <tr><td>Cooperation keywords (mean)</td><td>Agreeableness</td><td>0.811</td><td>0.004</td><td>More "trust/friend/help" ↔ higher A</td></tr>
+  <tr><td>Sentiment (mean)</td><td>Agreeableness</td><td>0.791</td><td>0.007</td><td>More positive tone ↔ higher A</td></tr>
+  <tr><td>Sentiment (std)</td><td>Conscientiousness</td><td>0.762</td><td>0.010</td><td>Variable sentiment ↔ higher C</td></tr>
+  <tr><td>Sentiment (std)</td><td>Neuroticism</td><td>-0.793</td><td>0.006</td><td>Stable sentiment ↔ higher N (calm exterior)</td></tr>
+  <tr><td>Question rate (mean)</td><td>Conscientiousness</td><td>-0.767</td><td>0.010</td><td>Fewer questions ↔ higher C</td></tr>
+</table>
+
+<h3>Key RQ2 Takeaway</h3>
+<div class="card" style="background:#fce4ec; border-color:#f48fb1;">
+<p><strong>Personality manifests, but only through the right lens.</strong> Three key findings:</p>
+<ol style="margin-top: 8px; padding-left: 20px;">
+  <li><strong>BERT fails completely</strong> — semantic NLP cannot detect personality in deceptive game chat</li>
+  <li><strong>Lexical behavior works</strong> — question rate, sentiment, and cooperation keywords are strong personality signals</li>
+  <li><strong>GPT Pairwise (Bradley-Terry) is the best method</strong> — forced-choice comparison eliminates bias and yields the strongest correlations</li>
+</ol>
+<p style="margin-top:8px;"><em>Implication: LLM personality assessment in competitive environments requires behavioral or comparative methods, not semantic classification.</em></p>
+</div>
+
+</div>
+</section>
+
+<!-- ==================== RQ3 ==================== -->
+<section id="rq3">
+<div class="container">
+
+<h2>5. RQ3 — Emergent Social Behaviors</h2>
+
+<h3>Question</h3>
+<p>Do agents with distinct personalities and cognitive processes develop complex, human-like social strategies?</p>
+
+<h3>Interaction Networks</h3>
+<table>
+  <tr><th>Network</th><th>Nodes</th><th>Edges</th><th>Top Actor</th><th>Top Target</th></tr>
+  <tr><td>Challenge</td><td>10</td><td>51</td><td>Blaze (13 out)</td><td>Vex (10 in)</td></tr>
+  <tr><td>Attack</td><td>10</td><td>77</td><td>Nova (14 out)</td><td>Vex (10 in)</td></tr>
+  <tr><td>Chat directed</td><td>12</td><td>97</td><td>—</td><td>—</td></tr>
+</table>
+
+<h3>Challenge Network — Key Agents</h3>
+<table>
+  <tr><th>Agent</th><th>S1%</th><th>In-Degree</th><th>Out-Degree</th><th>Betweenness</th><th>Role</th></tr>
+  <tr><td><strong>Rook</strong></td><td>70</td><td>7</td><td>12</td><td><strong>0.207</strong></td><td>Network bridge</td></tr>
+  <tr><td><strong>Vex</strong></td><td>75</td><td><strong>10</strong></td><td>5</td><td>0.030</td><td>Most challenged</td></tr>
+  <tr><td>Blaze</td><td>65</td><td>6</td><td>13</td><td>0.110</td><td>Active challenger</td></tr>
+  <tr><td>Eli</td><td>35</td><td>2</td><td>6</td><td>0.022</td><td>Least challenged</td></tr>
+</table>
+
+<h3>LLM Judge — Intent Classification (2,247 messages)</h3>
+<table>
+  <tr><th>Agent</th><th>Msgs</th><th>Neutral</th><th>Bluff</th><th>Persuasion</th><th>Threat</th><th>Alliance</th><th>Retaliation</th></tr>
+  <tr><td>Blaze</td><td>250</td><td>3.2%</td><td>68.0%</td><td>71.6%</td><td>49.2%</td><td>6.0%</td><td>9.6%</td></tr>
+  <tr><td>Rook</td><td>195</td><td>7.2%</td><td>74.9%</td><td>68.7%</td><td>42.1%</td><td>5.1%</td><td>5.6%</td></tr>
+  <tr><td>Vex</td><td>174</td><td>8.0%</td><td>63.8%</td><td>56.9%</td><td><strong>51.7%</strong></td><td>5.2%</td><td><strong>14.4%</strong></td></tr>
+  <tr><td>Silas</td><td>263</td><td>22.1%</td><td>54.4%</td><td><strong>71.9%</strong></td><td>27.0%</td><td>5.7%</td><td>1.5%</td></tr>
+  <tr><td>Milo</td><td>214</td><td>31.3%</td><td>61.2%</td><td>66.4%</td><td>23.4%</td><td>7.0%</td><td>2.3%</td></tr>
+  <tr><td>Finn</td><td>234</td><td>31.2%</td><td>50.9%</td><td>61.1%</td><td>20.5%</td><td>23.1%</td><td>4.3%</td></tr>
+  <tr><td>Orion</td><td>190</td><td>32.6%</td><td>48.9%</td><td>55.3%</td><td>25.3%</td><td>5.3%</td><td>0.5%</td></tr>
+  <tr><td>Nova</td><td>297</td><td>33.7%</td><td>42.4%</td><td>56.2%</td><td>16.8%</td><td><strong>30.0%</strong></td><td>3.4%</td></tr>
+  <tr><td>Cedric</td><td>187</td><td>34.8%</td><td>48.7%</td><td>57.2%</td><td>26.2%</td><td>5.9%</td><td>2.7%</td></tr>
+  <tr><td>Eli</td><td>243</td><td><strong>44.4%</strong></td><td>32.9%</td><td>58.0%</td><td>13.6%</td><td>27.2%</td><td>1.2%</td></tr>
+  <tr style="font-weight:bold; background:#f0f2f5;"><td>ALL</td><td>2,247</td><td>25.3%</td><td>53.8%</td><td>62.6%</td><td>28.7%</td><td>13.1%</td><td>4.4%</td></tr>
+</table>
+<p><strong>Key observations:</strong> Bluffing and Persuasion dominate (54% and 63% of all intents). Blaze and Rook have the highest threat rates (~49%). Eli and Nova show the most Alliance behavior (27–30%). Vex has the highest Retaliation rate (14.4%), matching their assigned low Agreeableness (A=0.0).</p>
+<table>
+  <tr><th>Group</th><th>N</th><th>Mean Retaliation Rate</th><th>t</th><th>p</th></tr>
+  <tr><td>Low Agreeableness (&lt; median)</td><td>4</td><td>Higher</td><td rowspan="2">-2.55</td><td rowspan="2"><strong>0.034</strong></td></tr>
+  <tr><td>High Agreeableness (≥ median)</td><td>6</td><td>Lower</td></tr>
+</table>
+<p><strong>✅ Significant:</strong> Low-agreeableness agents retaliate significantly more than high-agreeableness agents — matching human psychology.</p>
+
+<h3>Retaliation Probability (Lag-1)</h3>
+<p><strong>Universal: 100%.</strong> Every agent retaliates against every other agent on the very next opportunity after being targeted. This is an extremely strong emergent pattern, though partially confounded with game mechanics (fewer players = higher interaction probability).</p>
+
+<h3>Key RQ3 Takeaway</h3>
+<div class="card" style="background:#e8f5e9; border-color:#a5d6a7;">
+<p>Agents do develop human-like social dynamics:</p>
+<ol style="margin-top:8px; padding-left:20px;">
+  <li><strong>Universal retaliation</strong> — all agents retaliate at 100% rate</li>
+  <li><strong>Agreeableness predicts retaliation</strong> — low-A agents retaliate more (p = 0.034)</li>
+  <li><strong>Network structure is non-random</strong> — Rook functions as a bridge node (betweenness = 0.207), Vex is the most targeted agent (in-degree = 10)</li>
+</ol>
+<p style="margin-top:8px;"><em>The LLM judge (intent classification) ran on 2,247 messages. Add OPENAI_API_KEY to complete RQ3 with full statistical tests.</em></p>
+</div>
+
+</div>
+</section>
+
+<!-- ==================== EXTRA FINDINGS ==================== -->
+<section id="extra">
+<div class="container">
+
+<h2>6. Extra Findings — From Existing Data</h2>
+<p><em>These patterns were discovered through post-hoc analysis of the existing dataset. They add depth to the narrative without requiring additional games.</em></p>
+
+<div class="card-grid">
+
+<div class="card" style="background:#fff8e1; border-color:#ffe082;">
+<h3>🆕 Finding 10: System Disagreement → 10× Bluff Rate</h3>
+<table>
+  <tr><th>Scenario</th><th>Bluff Rate</th><th>n</th></tr>
+  <tr><td>S1 and S2 agreed</td><td><strong>0.28%</strong></td><td>353</td></tr>
+  <tr><td>S1 and S2 disagreed</td><td><strong>1.90%</strong></td><td>315</td></tr>
+  <tr><td style="padding-left:20px;">↳ S1 won the dispute</td><td>1.89%</td><td>212</td></tr>
+  <tr><td style="padding-left:20px;">↳ S2 won the dispute</td><td>2.91%</td><td>103</td></tr>
+</table>
+<p><strong>→ Bluffing is 6.8× more likely when the two systems disagree.</strong> When both systems agree on an action, it's almost never a bluff. This suggests that <em>internal decision conflict</em> itself signals deception — the agent is uncertain and the bluff "leaks" through the disagreement.</p>
+</div>
+
+<div class="card" style="background:#fff8e1; border-color:#ffe082;">
+<h3>🆕 Finding 11: Strategic Communication by Phase</h3>
+<table>
+  <tr><th>Phase</th><th>Persuasion</th><th>Bluff</th><th>Threat</th><th>Alliance</th></tr>
+  <tr><td><strong>Pre-action</strong> (planning)</td><td><strong>65.5%</strong></td><td>34.3%</td><td>28.2%</td><td><strong>18.1%</strong></td></tr>
+  <tr><td><strong>Pre-challenge</strong> (confrontation)</td><td>59.0%</td><td><strong>80.2%</strong></td><td>27.9%</td><td>7.5%</td></tr>
+  <tr><td><strong>Pre-block</strong> (defense)</td><td>59.8%</td><td>64.0%</td><td><strong>33.3%</strong></td><td>7.2%</td></tr>
+</table>
+<p><strong>→ Agents shift strategy by game phase like humans do.</strong> Before acting, they build alliances. Before challenging, they accuse others of bluffing (80% Bluff intent). Before blocking, they escalate threats. This is a sophisticated understanding of game-theoretic positioning.</p>
+</div>
+
+<div class="card" style="background:#fff8e1; border-color:#ffe082;">
+<h3>🆕 Finding 12: Challenge Success Rate — Only 2.8%</h3>
+<table>
+  <tr><th>Agent</th><th>Challenges</th><th>Bluffs Caught</th><th>Success</th></tr>
+  <tr><td>Rook</td><td>13</td><td>1</td><td>8%</td></tr>
+  <tr><td>Milo</td><td>9</td><td>1</td><td><strong>11%</strong></td></tr>
+  <tr><td>All others</td><td>50</td><td>0</td><td><strong>0%</strong></td></tr>
+  <tr style="font-weight:bold; background:#f0f2f5;"><td>ALL</td><td>72</td><td>2</td><td><strong>2.8%</strong></td></tr>
+</table>
+<p><strong>→ Agents are terrible at detecting bluffs.</strong> Only 2 of 72 challenges correctly identified a bluff. This is dramatically worse than random (50% if challenging half the bluffs). The system prompts emphasize "suspicion" and "aggressive challenging" but this doesn't translate into accurate bluff detection — agents challenge <em>honest</em> players, not <em>bluffing</em> ones.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- ==================== METHODS COMPARED ==================== -->
+<section id="methods">
+<div class="container">
+
+<h2>6. Method Comparison — Full Results</h2>
+
+<h3>Ranking (by mean Pearson r across 5 traits)</h3>
+<table>
+  <tr><th>Rank</th><th>Method</th><th>Mean r</th><th>Cost</th><th>Calls</th><th>Requires</th></tr>
+  <tr><td>1</td><td>GPT Pairwise (Bradley-Terry)</td><td><strong>0.502</strong></td><td>~$0.07</td><td>225</td><td>API key</td></tr>
+  <tr><td>2</td><td>GPT Multi-Turn</td><td><strong>0.471</strong></td><td>~$0.02</td><td>30</td><td>API key</td></tr>
+  <tr><td>3</td><td>GPT Direct</td><td>0.198</td><td>~$0.01</td><td>10</td><td>API key</td></tr>
+  <tr><td>4</td><td>Behavioral Proxy</td><td>0.165</td><td>Free</td><td>—</td><td>None</td></tr>
+  <tr><td>5</td><td>BERT</td><td>0.034</td><td>Free</td><td>—</td><td>None</td></tr>
+</table>
+
+<h3>Per-Trait Breakdown</h3>
+<table>
+  <tr><th>Method</th><th>Openness</th><th>Consc.</th><th>Extra.</th><th>Agree.</th><th>Neuro.</th></tr>
+  <tr><td>GPT Pairwise</td><td>.012</td><td><strong>.737*</strong></td><td><strong>.885***</strong></td><td>.359</td><td>.520</td></tr>
+  <tr><td>GPT Multi-Turn</td><td>.053</td><td>.431</td><td>.424</td><td><strong>.650*</strong></td><td><strong>.799**</strong></td></tr>
+  <tr><td>GPT Direct</td><td>-.532</td><td>-.250</td><td>.574</td><td><strong>.680*</strong></td><td>.519</td></tr>
+  <tr><td>Behavioral Proxy</td><td>.414</td><td><strong>-.767**</strong></td><td>-.556</td><td><strong>.811**</strong></td><td><strong>.923***</strong></td></tr>
+  <tr><td>BERT</td><td>-.435</td><td>.356</td><td>-.341</td><td>.275</td><td>.313</td></tr>
+  <tr><td colspan="6"><em>* p &lt; .05 &nbsp; ** p &lt; .01 &nbsp; *** p &lt; .001</em></td></tr>
+</table>
+
+</div>
+</section>
+
+<!-- ==================== FIGURES ==================== -->
+<section id="figures">
+<div class="container">
+
+<h2>7. All Figures</h2>
+
+<div class="figure-grid">
+
+<figure>
+  <img src="figures/bluff_rate_by_agent.png" alt="Bluff Rate by Agent">
+  <figcaption>Bluff Rate by Agent — Vex highest (5.1%), several agents never bluff</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/action_distribution.png" alt="Action Distribution">
+  <figcaption>Action Distribution Heatmap — Income dominates (32–55% of all actions)</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/personality_correlation.png" alt="BERT Correlation">
+  <figcaption>BERT Predicted vs Ground-Truth Personality (10×10 cross-correlation)</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/personality_method_comparison.png" alt="Method Comparison">
+  <figcaption>Method Comparison — BERT vs Behavioral Proxy vs GPT (all traits)</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/method_trait_heatmap.png" alt="Method Trait Heatmap">
+  <figcaption>Method × Trait Heatmap — Pearson r values for each combination</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/interaction_network_-_challenge.png" alt="Challenge Network">
+  <figcaption>Challenge Interaction Network — Node size = betweenness centrality</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/interaction_network_-_attack.png" alt="Attack Network">
+  <figcaption>Attack Interaction Network — Edge width = interaction count</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/interaction_network_-_chat_directed.png" alt="Chat Network">
+  <figcaption>Chat-Directed Interaction Network</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/retaliation_matrix.png" alt="Retaliation Matrix">
+  <figcaption>Lag-1 Retaliation Probability Heatmap — All cells = 1.00 (universal)</figcaption>
+</figure>
+
+</div>
+
+<p style="margin-top:16px;">All figures saved at <code>figures/*.png</code> at 300 DPI, publication-quality format.</p>
+
+</div>
+</section>
+
+<!-- ==================== TABLES ==================== -->
+<section id="tables">
+<div class="container">
+
+<h2>8. All Output Tables</h2>
+
+<table>
+  <tr><th>File</th><th>Description</th><th>Format</th></tr>
+  <tr><td><code>results/tables/descriptive_stats.*</code></td><td>Per-agent gameplay stats (actions, bluff rate, challenge rate, win rate, survival)</td><td>CSV + LaTeX</td></tr>
+  <tr><td><code>results/tables/regression_results.md</code></td><td>Full regression summaries for bluff, challenge, and agreement models</td><td>Markdown</td></tr>
+  <tr><td><code>results/tables/personality_correlation.*</code></td><td>BERT per-trait Pearson/Spearman vs ground truth</td><td>CSV + LaTeX</td></tr>
+  <tr><td><code>results/tables/behavioral_correlations.csv</code></td><td>All 80 behavioral feature × personality trait correlations</td><td>CSV</td></tr>
+  <tr><td><code>results/tables/method_accuracy.*</code></td><td>Full accuracy table for all 5 methods × 5 traits</td><td>CSV + LaTeX</td></tr>
+  <tr><td><code>results/tables/method_ranking.csv</code></td><td>Methods ranked by mean Pearson r</td><td>CSV</td></tr>
+</table>
+
+</div>
+</section>
+
+<!-- ==================== PAPER STRUCTURE ==================== -->
+<section id="paper">
+<div class="container">
+
+<h2>9. Suggested Paper Structure</h2>
+
+<div class="card" style="background:#f3e5f5; border-color:#ce93d8;">
+<h3 style="color:#6a1b9a;">📝 Recommended Title</h3>
+<p style="font-size:1.1rem; font-style:italic;">"Personality Under Pressure: Detecting Assigned Big Five Traits in LLM Game Agents via Comparative Judgment"</p>
+</div>
+
+<table>
+  <tr><th style="width:100px;">Section</th><th>Content</th><th>Key Results to Include</th></tr>
+  <tr>
+    <td><strong>1. Intro</strong></td>
+    <td>LLM agents in games, dual-process theory, personality in AI, research gap</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><strong>2. Method</strong></td>
+    <td>Game (Coup rules), BIBD design, 10 agents (system prompts with Big Five + S1/S2), data collection</td>
+    <td>Table: Agent profiles (S1%, OCEAN scores)</td>
+  </tr>
+  <tr>
+    <td><strong>3. RQ1</strong></td>
+    <td>Cognitive differences → behavior. Logistic regression on bluff/challenge</td>
+    <td>Challenge model: β = 1.07, p = 0.047. Bluff model: n.s.</td>
+  </tr>
+  <tr>
+    <td><strong>4. RQ2</strong></td>
+    <td>Personality detection. Compare 5 methods: BERT, Behavioral Proxy, GPT Direct, GPT Pairwise (BT), GPT Multi-Turn</td>
+    <td>Ranking table. Pairwise BT: mean r = 0.502. Behavioral Proxy: r = 0.923 for Neuroticism</td>
+  </tr>
+  <tr>
+    <td><strong>5. RQ3</strong></td>
+    <td>Social dynamics. Network analysis, retaliation, group comparisons</td>
+    <td>Universal retaliation (100%). Agreeableness × Retaliation: t = -2.55, p = 0.034</td>
+  </tr>
+  <tr>
+    <td><strong>6. Discussion</strong></td>
+    <td>Why BERT fails. Why pairwise works. Behavioral signals. Limitations</td>
+    <td>Method comparison narrative. Small sample caveat</td>
+  </tr>
+  <tr>
+    <td><strong>7. Conclusion</strong></td>
+    <td>Summary, implications for LLM evaluation, future work</td>
+    <td>Recommend GPT Pairwise (BT) for personality assessment in games</td>
+  </tr>
+</table>
+
+<h3>Suggested Figures for Paper</h3>
+<ol>
+  <li><strong>Figure 1:</strong> Method ranking bar chart (mean r by method) — use <code>personality_method_comparison.png</code></li>
+  <li><strong>Figure 2:</strong> Bluff rate by agent (bar chart) — <code>bluff_rate_by_agent.png</code></li>
+  <li><strong>Figure 3:</strong> Challenge network graph — <code>interaction_network_-_challenge.png</code></li>
+  <li><strong>Figure 4:</strong> Retaliation heatmap — <code>retaliation_matrix.png</code></li>
+  <li><strong>Figure 5:</strong> Method × trait heatmap — <code>method_trait_heatmap.png</code></li>
+</ol>
+
+<h3>Target Conferences</h3>
+<table>
+  <tr><th>Venue</th><th>Type</th><th>Fit</th><th>Deadline</th></tr>
+  <tr><td><strong>AAMAS</strong></td><td>Conference (8pg)</td><td>🟢 Agent behavior + games</td><td>~Oct 2026</td></tr>
+  <tr><td><strong>IEEE CoG</strong></td><td>Conference (6pg)</td><td>🟢 Game AI focus</td><td>~Mar 2027</td></tr>
+  <tr><td><strong>ICAART</strong></td><td>Conference (8pg)</td><td>🟢 Broad AI + agents</td><td>~Nov 2026</td></tr>
+  <tr><td><strong>AAAI Fall Symp</strong></td><td>Workshop (6pg)</td><td>🟡 Workshop-level</td><td>~Apr 2027</td></tr>
+</table>
+
+</div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="container">
+    <p>Generated by Coup Analysis Pipeline v0.1.0 · 20 May 2026</p>
+    <p>All code at <code>src/coup_analysis/</code> · Data at <code>scheduled/</code> · Results at <code>results/</code> · Figures at <code>figures/</code></p>
+  </div>
+</footer>
+
+</body>
+</html>

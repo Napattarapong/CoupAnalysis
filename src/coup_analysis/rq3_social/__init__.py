@@ -1,0 +1,1 @@
+"""RQ3 — Social dynamics analysis: LLM judge, network graph, metagame patterns."""

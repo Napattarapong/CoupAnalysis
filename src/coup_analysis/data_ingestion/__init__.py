@@ -1,0 +1,1 @@
+"""Data ingestion — load and parse JSON game logs into structured DataFrames."""

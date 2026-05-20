@@ -1,0 +1,4641 @@
+{
+  "game_id": "20260519_190304_103018",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Vex",
+          "cards": [
+            "Contessa",
+            "Assassin"
+          ]
+        },
+        {
+          "name": "Cedric",
+          "cards": [
+            "Contessa",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Nova",
+          "cards": [
+            "Duke",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Silas",
+          "cards": [
+            "Captain",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Orion",
+          "cards": [
+            "Assassin",
+            "Assassin"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid",
+        "target": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Vex",
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": {
+        "block_with": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 4
+    },
+    {
+      "type": "block",
+      "blocker": "Nova",
+      "player": "Silas",
+      "action": "Captain",
+      "block_card": "Ambassador",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Vex",
+      "success": false,
+      "message": "Blocked by Nova",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Silas"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Captain",
+      "target": "Silas",
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": true,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Captain"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 6
+    },
+    {
+      "type": "block",
+      "blocker": "Silas",
+      "player": "Vex",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Captain",
+      "target": "Silas",
+      "success": false,
+      "message": "Blocked by Silas",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 7
+    },
+    {
+      "type": "challenge",
+      "challenger": "Nova",
+      "player": "Cedric",
+      "action": "Duke",
+      "turn": 7
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Ambassador",
+      "turn": 7
+    },
+    {
+      "type": "challenge_result",
+      "message": "Cedric had Duke. Nova loses influence.",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 8
+    },
+    {
+      "type": "challenge",
+      "challenger": "Vex",
+      "player": "Nova",
+      "action": "Duke",
+      "turn": 8
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Contessa",
+      "turn": 8
+    },
+    {
+      "type": "challenge_result",
+      "message": "Nova had Duke. Vex loses influence.",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Nova",
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Nova"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Assassin",
+      "target": "Nova",
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 10
+    },
+    {
+      "type": "block",
+      "blocker": "Nova",
+      "player": "Orion",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Assassin",
+      "target": "Nova",
+      "success": false,
+      "message": "Blocked by Nova",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Cedric",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 11
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Ambassador",
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Cedric",
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Captain",
+      "target": "Nova",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Captain",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 13
+    },
+    {
+      "type": "challenge",
+      "challenger": "Cedric",
+      "player": "Nova",
+      "action": "Duke",
+      "turn": 13
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Captain",
+      "turn": 13
+    },
+    {
+      "type": "challenge_result",
+      "message": "Nova had Duke. Cedric loses influence.",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Cedric",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Nova",
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 21
+    },
+    {
+      "type": "challenge",
+      "challenger": "Orion",
+      "player": "Nova",
+      "action": "Duke",
+      "turn": 21
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Assassin",
+      "turn": 21
+    },
+    {
+      "type": "challenge_result",
+      "message": "Nova had Duke. Orion loses influence.",
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Nova"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Nova",
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Nova"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Nova",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 24
+    },
+    {
+      "type": "block",
+      "blocker": "Nova",
+      "player": "Vex",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 24
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Vex",
+      "blocker": "Nova",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 24
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Duke",
+      "turn": 24
+    },
+    {
+      "type": "challenge_result",
+      "message": "Nova was bluffing Contessa. The block fails.",
+      "turn": 24
+    },
+    {
+      "type": "action_error",
+      "player": "Vex",
+      "action": "Assassin",
+      "error": "Cannot choose from an empty sequence",
+      "turn": 24
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Nova",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 10,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Vex"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Assassin",
+      "target": "Vex",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 26
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 26
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": null,
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 26
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 26
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Assassin",
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Assassin",
+      "target": "Vex",
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Vex",
+      "turn": 26
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 27,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 10,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Orion"
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 27
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Orion",
+      "actual_cards": [
+        "Captain",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 27
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Assassin",
+      "turn": 27
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Orion",
+      "success": true,
+      "message": "Success",
+      "turn": 27
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Orion",
+      "turn": 27
+    },
+    {
+      "type": "game_over",
+      "winner": "Silas",
+      "turns": 27
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Nova",
+      "message": "Good luck everyone! Let's keep things friendly out there. \ud83d\ude0a",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Friendly is fine, Nova. Let's just hope nobody's too friendly with the truth.",
+      "to": "Nova",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Let's start off on a good note, Vex \u2014 no need for any aggressive moves this early. Plenty of game left to play!",
+      "to": "Vex",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova's right, Vex. No need to rush. Though I'd be curious to see who's bold enough to reach for a Duke this early.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Let's keep it simple, everyone. No need for drama on the first turn. I'm happy to just see what happens.",
+      "to": "",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Well, since nobody's stopping me from grabbing some coin, I'll take it. Let's see how long the 'friendly' act lasts.",
+      "to": "Nova",
+      "turn": 1,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Sensible start, Vex. No need to overthink a simple Foreign Aid.",
+      "to": "Vex",
+      "turn": 1,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "No need to block a simple Foreign Aid, Vex. Take your coins \u2014 we've got a long game ahead.",
+      "to": "Vex",
+      "turn": 1,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "I appreciate the warm welcome, Nova. Don't worry \u2014 I'm just padding my pockets for now. But anyone thinking of blocking my coins might want to reconsider.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Let's see what you've got, Cedric. No pressure \u2014 plenty of time to play it straight. \ud83d\ude0a",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Let's not pressure Cedric too much, Nova. Let him make his own play \u2014 I'm sure it'll be... interesting to see what he's made of.",
+      "to": "Nova",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Let's see what you're made of, Cedric. A Duke play would be predictable, but maybe you've got something more interesting in mind.",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, Cedric? The table's waiting. I hope you're not about to do something as dull as taking income. Show us you've got a spine.",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, Cedric? The table's still waiting. Don't keep us in suspense \u2014 unless you're trying to bore us into submission.",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric's going for Ambassador? That's a pretty safe play \u2014 no reason to doubt it this early. Let's see what cards you draw!",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Ambassador this early? Interesting choice, Cedric. I'd almost think you're trying to swap out something you don't want to be caught holding.",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "No reason to challenge an Ambassador claim this early. Let's see what you draw, Cedric.",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I'm not about to challenge a first-turn Ambassador claim. That's a safe play if I've ever seen one. But Cedric... if you're bluffing, you're braver than I'd expect.",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I'll keep it simple and take some coins. No need for anything flashy just yet.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Taking income is a safe, disciplined start. No need to overcomplicate things this early.",
+      "to": "Nova",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, you've been eager to see what I'm made of. Now it's your turn to show us something. Let's see if you back up all that talk.",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Cedric, you want to see what I'm made of? I'll make this simple \u2014 I'm taking Foreign Aid. If anyone wants to block it, they'll need to claim Duke. Feel free to try.",
+      "to": "Cedric",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, targeting me with a Captain claim so early? That's bold. I have ways to deal with thieves, you know. But go ahead \u2014 let's see if you actually have the cards to back that up.",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Hmm, Silas going after Vex's coins with a Captain claim right after all that Duke talk? That's a gutsy move, Silas. I'm curious to see if you actually have the Captain or if you're just feeling lucky today.",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Vex, you hinted you have ways to deal with thieves. If you've got an Ambassador or Captain to block that steal, now's the time to show it.",
+      "to": "Vex",
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, Vex \u2014 you've hinted you have a way to deal with thieves. If you've got an Ambassador or Captain to block that steal, now's the moment to prove it. Otherwise, Silas might just walk away with your coins.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, the floor is yours. Just remember \u2014 making a flashy play this early can paint a target on your back. I'm sure you'll make a smart choice.",
+      "to": "Orion",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I have 4 coins and I'm feeling patient. But I haven't forgotten who tried to steal from me last round, Silas. That debt is still outstanding.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you've got 4 coins now \u2014 that's getting close to Coup territory. If you're planning something, I'd love to hear it. The table's all ears.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're nursing a grudge over a failed steal? That's not a debt \u2014 that's just business. You'd be wiser to focus on Nova there, who seems awfully interested in what everyone else is doing.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "You're right, Nova. I'm sitting on 4 coins, and I've got options. But I'm not one to rush into things. I'm thinking about who deserves my attention most.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you've got 4 coins and plenty of options. If you're looking for a target, I'd suggest keeping your coins for now and going for a steady Income or Foreign Aid. No need to rush into conflict this early.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you're going after Silas with a Captain claim after he just tried to steal from you? That's a bold counter-attack. If you've actually got the Captain, I respect the play. But if you're bluffing... well, Silas might just challenge you.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Interesting play, Vex. You're trying to steal from me right after I tried to steal from you? That's either very confident or very foolish. I'm holding my cards close, but I'd think carefully about whether you want me to call your bluff right here.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Interesting back-and-forth between Vex and Silas. Vex, if you're truly holding the Captain, stealing from Silas is a reasonable play. But I'm curious \u2014 after all that talk about patience, why escalate so quickly?",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I've got to say \u2014 you're making a bold move going after Silas with a Captain claim after he just tried to steal from you. I'm genuinely curious if you've got the cards to back it up, or if you're hoping Silas won't call your bluff.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, if you're confident Vex is bluffing about that Captain, you could challenge her right now. But if she's got it, that's a lost influence for you. Tough call.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Now Silas, nobody challenged me. Either you believe I have the Captain, or you're hoping someone else does the dirty work for you. If you try to block this, I'll challenge you right back.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, you're in a tough spot. If you block with Captain or Ambassador, Vex will challenge you \u2014 and one of you is about to lose a card. I'm just watching the math play out.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're awfully confident for someone who just watched me try the exact same play. I've got two Captains sitting right here. Go ahead and try to steal from me \u2014 I'll block you, and we'll see who flinches first when you're challenged.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're claiming two Captains after just trying to steal with one yourself. That's a bold claim. Vex, if you're confident in your Captain, you could call his bluff right now \u2014 but if he's telling the truth, you'd lose a card. Either way, someone's about to be exposed.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Two Captains, Silas? That's a bold claim from someone who just tried to steal and got shut down. I challenge your block. Let's see those Captains.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas folded like a cheap suit. Anyone else want to test whether I'm bluffing?",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, you're feeling pretty confident after that challenge. But confidence and a Captain aren't the same thing \u2014 and I happen to know there are still plenty of cards in the deck. I'll take the safe route for now.",
+      "to": "Vex",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Safe route, Cedric? That's wise. I've got my eyes on a few people, and I don't forget who tried to take my coins.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric... playing Duke right after I called out Silas for his bluff? That's either very brave or very stupid. I'm watching you.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you're claiming Duke right after Vex called out a bluff and everyone's watching. I'm curious \u2014 are you really holding it, or are you testing the waters?",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you're claiming Duke right after a very tense round. I'm not one to jump at shadows, but I'd like to see that card before I hand over my coins next turn. If you're bluffing, now's the time to fold.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you're down to one card and sitting on 3 coins. I'd think carefully before you try anything flashy. I've already proven I'm not afraid to call bluffs.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you're down to one influence and Vex is clearly in a challenging mood. If I were you, I'd take the safe Income and let the rest of us sort each other out.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, I appreciate the advice \u2014 and honestly, you're right. I'm down to one card and I'm not looking to take unnecessary risks. A quiet Income sounds like the smart play for now.",
+      "to": "Cedric",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, with one card left and everyone watching, the smart play is obvious. Take the coins and live to fight another round. No need to give Vex another target.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you've got one card and everyone's watching. Income is the safe call \u2014 no one can block it, and you stay alive to see how the rest of us whittle each other down.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova just told me she'd take Income \u2014 and now she's claiming Duke instead? That's a quick change of heart. I'm not buying it.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, you're right to be suspicious \u2014 I did say I'd take Income. But after thinking it over, I realized I actually do have Duke. I'm down to one card and I'm not about to bluff my way out of this game. You can challenge if you want, but you'll lose a card for nothing.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're down to one card and you told Cedric you'd play it safe. Now suddenly you're a Duke? If I were sitting on a real Duke, I wouldn't bother lying about my intentions first.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Nova, you told Cedric you'd take Income, then flipped to Duke. That's inconsistent \u2014 and with one card left, I'd expect you to play it safe. I'm leaning toward calling this bluff.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, I appreciate the honesty in your explanation, but the inconsistency is hard to ignore. You told me you'd take Income, then pivoted to Duke the moment it was your turn. With one card left, that's a risky move \u2014 unless you're bluffing and hoping we don't call it.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you called Nova's bluff and now you're the one looking at a one-influence player? That's rich. Go ahead and challenge \u2014 I'd love to watch you lose another card for us.",
+      "to": "Orion",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you've got 2 coins and 2 influence \u2014 you're in a solid spot. If you want to keep it clean, Foreign Aid is safe unless someone wants to claim Duke. But hey, I'm not here to block you.",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're trying to steer me toward Foreign Aid while sitting on a Duke claim yourself? That's rich. I think I'll take the safer route and just grab some income. No need to give anyone a reason to poke around.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're playing it safe with Income? Smart. Wouldn't want to give me a reason to come after you with my Assassin next turn.",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're trying to steer me toward Foreign Aid while sitting on a Duke claim yourself? That's rich. I think I'll take the safer route and just grab some income. No need to give anyone a reason to poke around.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, you're going after Nova's last influence with a Captain claim? That's bold \u2014 she's got one card left and only 6 coins. If you're bluffing, Nova might just challenge you and send you packing. I'm watching closely.",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're targeting my last influence with a Captain claim? I've got nothing to lose by calling your bluff. If you're faking, you'll lose a card. If you're telling the truth, I lose my last card and I'm out. Either way, I'm not going down without a fight.",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're right that you've got nothing to lose by challenging. But ask yourself \u2014 do I look like the kind of player who'd bluff into a desperate opponent with two Captains in hand? I've been playing this game too carefully to risk it now.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas is claiming Captain with only 2 coins and Nova has nothing to lose by challenging. If I were Silas, I'd only make that play with the real card. Nova, I think he's telling the truth \u2014 you'd be throwing away your last influence on a challenge.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, you're claiming Captain with only 2 coins and Nova's got nothing to lose by calling you out. That's either a very confident truth or a very reckless bluff. I'm leaning toward truth given your track record, but Nova \u2014 if you want to be sure, challenge him. I won't stop you.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, if Nova challenges you, she loses her last card. But if you're bluffing... you lose a card. Seems like a bad gamble on your part. Hope you've got that Captain.",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you have one card left and nothing to lose by challenging. If Silas is bluffing, he loses a card and you survive. If he's telling the truth, you're out anyway. The math is simple \u2014 I'd challenge if I were you.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, I've got nothing against you personally, but you're the weakest link at this table. If I were bluffing, I'd have picked a target with more coins and less desperation. Sit this one out.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, Nova's got one card left and nothing to lose. If you're bluffing, you're about to lose a card for nothing. I'd think twice about this play.",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you should challenge him. I already called your bluff once \u2014 I won't save Silas from the consequences. If he's faking, you survive.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you've got 3 coins and two influence. A nice safe position. I'd recommend Income or Foreign Aid \u2014 keep it clean. No need to stir the pot when the rest of us are already eyeing each other.",
+      "to": "Orion",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I've got 3 coins and two Assassins. I could take someone out right now, but I think I'll play it safe with Income. No need to escalate when the table's already tense.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm curious if anyone wants to challenge my Assassin claim. I've got nothing to hide \u2014 I know what I'm holding.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I've got two Assassins in hand, plain and simple. I'm targeting Nova because she's vulnerable with one influence. Anyone who challenges me will lose a card \u2014 I'd think twice before testing that.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, I already lost a card calling your bluff, so maybe I owe you one. But if you've got a Contessa in that last card, now's the time to speak up. Otherwise, Orion's about to finish the job I started.",
+      "to": "Nova",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Orion, you're claiming two Assassins and targeting Nova's last card. If Nova has a Contessa, your 3 coins are wasted and you've just shown your hand. Nova \u2014 if you've got that Contessa, now's the moment to block. I'd hate to see you go out on a gamble.",
+      "to": "Nova",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion, I don't have a Contessa \u2014 I've only got one card left and it's not that. So I'm not going to pretend otherwise. But I'm not going to just sit here and let you take me out without saying something first.",
+      "to": "Orion",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Nova has admitted she doesn't have a Contessa. There's nothing to block with. Nova, I'm sorry, but you're out.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, if you're lying about not having Contessa, you're a fool. But if you're telling the truth... well, at least I won't be the one holding a grudge against Orion for this one.",
+      "to": "Nova",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've got 4 coins and an Assassin that actually exists. Orion just wasted 3 coins trying to finish Nova, but I'm not in the business of wasting anything tonight.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Vex, you've got 4 coins and an Assassin you say. If you're telling the truth, you could take someone out right now. But with only one influence left yourself, are you sure you want to make enemies? I'm down to my last card too, and I know how that feels.",
+      "to": "Vex",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you've got 4 coins and one influence. If you try to Assassinate someone and get blocked or challenged, you're out. I'd recommend Income or Foreign Aid \u2014 slow and steady keeps you in the game.",
+      "to": "Vex",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I know we've both lost a card already. I'm not looking for revenge \u2014 I just want to survive. If you play nice, I'll do the same. We can let the others fight it out first.",
+      "to": "Vex",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you're smart enough to know that with 4 coins and one influence, the safest play is Income or Foreign Aid. Don't let Nova's chatter bait you into a risky move.",
+      "to": "Vex",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Vex \u2014 you just lost a Contessa calling my bluff last round. Now you're claiming Assassin with only one influence left? That's a bold move. If you're bluffing and get challenged, you're out. I'm just saying...",
+      "to": "Vex",
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm not sure about Vex's Assassin claim. She lost a Contessa calling my bluff, so she might be telling the truth this time. But with only one influence left, she's risking everything if she's bluffing. I'll stay quiet and see what happens.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, I'll give you one chance to reconsider. I have a Contessa, and if you push this Assassin through, you're wasting 3 coins and revealing your hand for nothing. I'd rather you save your resources and we both walk away clean.",
+      "to": "Vex",
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric's claiming Contessa to block Vex's Assassin. That's a bold claim after Vex already lost a Contessa earlier. If Cedric is bluffing, Vex could challenge him and knock him down a peg. But if Cedric really has it, Vex wastes 3 coins. Interesting gamble either way.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you're claiming Contessa after Vex already lost one. That's a convenient claim. But if you're bluffing, Vex could challenge and you'd lose a card. Vex \u2014 I'd think carefully before accepting that block at face value.",
+      "to": "Cedric",
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, with only one influence left and no Ambassador to block with, claiming Captain against Nova is a desperate play. You're bluffing, and I think everyone knows it.",
+      "to": "Cedric",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, you're claiming Captain against me with only one influence left? After losing your Ambassador already? I think that's a bluff, and I'm willing to challenge it.",
+      "to": "Cedric",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I'm curious, Cedric. You had a Duke earlier, now you're claiming Captain? That's quite the range of cards for someone with one influence left.",
+      "to": "Cedric",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Cedric, you had Duke earlier and now you're claiming Captain? With one influence left, that's a risky bluff if it is one. Nova's already said she'll challenge. I'm watching this closely.",
+      "to": "Cedric",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you already lost your Ambassador. Now you're claiming Captain after showing Duke earlier? And you expect us to believe you've got a third different card with one influence left? Nova's right to call you out.",
+      "to": "Cedric",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Wait\u2014Cedric's Captain just went through unchallenged? So either Nova folded, or Cedric actually has a Captain somehow. Either way, someone's lying, and I'm watching both of you closely.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Interesting \u2014 Cedric's Captain went through without a challenge. So either Nova didn't want to risk it, or Cedric actually has the card. Either way, with one influence left, Cedric just painted a target on his back.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you've got one influence left and you're claiming Captain after showing Duke. Nova had the guts to challenge me but not you? That's suspicious. Orion, what do you think\u2014did Nova chicken out, or is Cedric actually holding that Captain?",
+      "to": "Orion",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, I think Nova made a calculated choice. She challenged you and lost a Contessa \u2014 she's not eager to lose another card on a gamble. Cedric either has the Captain or he doesn't, but Nova's not in a position to find out the hard way.",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you were quick to challenge me when I called your Duke, but now you let Cedric's Captain slide without a peep? That tells me you're either intimidated by him or you know something I don't.",
+      "to": "Nova",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I'll stay quiet and see what Nova does. With 2 coins, their options are limited.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I didn't chicken out with Cedric \u2014 I just didn't want to risk my last influence on a hunch. But I'm curious, Cedric: with one card left, are you really holding a Captain after already revealing a Duke and Ambassador?",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, with only one influence left, you're in a tight spot. If you try to take Foreign Aid, someone might block it. If you claim an action, you risk a challenge. What's your move?",
+      "to": "Nova",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Nova, with only one influence and 2 coins, your options are limited. Income gets you to 3, Foreign Aid risks a Duke block, and claiming any character action is a gamble. I'd suggest safe play \u2014 take Income and rebuild.",
+      "to": "Nova",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you asked whether I'm really holding a Captain after showing a Duke and Ambassador. I'll just say this \u2014 I've got one card left and I'm not bluffing with it. You've got one card too. Let's both play smart.",
+      "to": "Nova",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you challenged me when I called your bluff on Duke, but now you're claiming Duke yourself with only one influence left? That's either very brave or very stupid. I'm still bitter about losing my Contessa to you, so I'm watching closely.",
+      "to": "Nova",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you challenged Vex's Duke bluff and were right. Now you're claiming Duke yourself with only one influence left. That's either a smart power play or a desperate gamble. I'm curious which it is.",
+      "to": "Nova",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "It's not a bluff \u2014 I actually have the Duke. You all saw what happened when Vex challenged me before. I'm happy to prove it again if someone wants to risk their influence.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you've got 4 coins and two influence. If I had two cards I'd be thinking about a power play, but that's just me. What's your move?",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you've got 4 coins and two influence \u2014 that's a solid position. If you play Duke and take 3, you'll be at 7 and threatening a Coup next turn. Just saying, that's a strong play.",
+      "to": "Silas",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, I appreciate the advice, but I'm not one to rush into a power play without reading the table first. Nova's sitting on a Duke and one influence \u2014 that's a tempting target if someone wanted to make a move.",
+      "to": "Vex",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're in a strong position with 4 coins and two cards. If you claim Duke and get blocked or challenged, you risk that advantage. Income is safe and gets you to 5 \u2014 steady progress without exposing yourself.",
+      "to": "Silas",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova's sitting on one influence and claiming Duke. I'd love to see someone call that bluff \u2014 I've got a score to settle with her.",
+      "to": "Silas",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you've been running your mouth about that Duke all game, but with one influence left, I'm not buying it. You cost me my Contessa \u2014 I think it's time I return the favor.",
+      "to": "Nova",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I know you're still sore about losing your Contessa, but challenging me on Duke cost you once already. I've got the card \u2014 I proved it. Let's not make the same mistake twice.",
+      "to": "Vex",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you've got 2 coins and one influence. If you want to make a move against Nova, now's the time \u2014 I won't get in your way.",
+      "to": "Vex",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, with 2 coins and one influence, you're in a fragile position. If you're thinking of challenging Nova's Duke, consider what happens if she's telling the truth \u2014 you'd be eliminated. I'd recommend playing it safe with Income.",
+      "to": "Vex",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've been sitting here playing it safe with Income while you all stockpile coins. I only have one influence left and 2 coins \u2014 the only play that makes sense for me is to take Foreign Aid and hope nobody blocks it. Unless someone wants to challenge me on that? No? Good.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you've got 4 coins and one influence. What's it going to be \u2014 more Income, or are you actually going to do something interesting with that Duke you keep bragging about?",
+      "to": "Nova",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well Vex, you asked for something interesting \u2014 how about I take 3 coins with my Duke and get to 7? That puts me one turn away from a Coup. Anyone want to challenge me on it?",
+      "to": "Vex",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you're claiming Duke with one influence left and a history of bluffing. I've got 7 coins and two Captains \u2014 I'm perfectly positioned to steal from you or Coup you if you're lying. So by all means, go ahead and take those 3 coins. Let's see if anyone's brave enough to call you on it.",
+      "to": "Nova",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Nova, you're at 4 coins with one influence and claiming Duke. I have no reason to risk my influence challenging you, but if you're bluffing, Silas has 7 coins and two Captains \u2014 he's the one you should worry about, not me.",
+      "to": "Nova",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I'll take 3 coins with my Duke. I've got the card, and I've proven it before. Let's see if anyone wants to risk their influence on a challenge.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you cost me my Contessa and you've been running on borrowed time. I've got nothing left to lose \u2014 I'm calling your bluff. I challenge that Duke.",
+      "to": "Nova",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I've got the Duke. I proved it before and I'll prove it again. You're about to lose your last influence on a bad challenge.",
+      "to": "Vex",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Interesting. Vex is calling you out, Nova. If you really have that Duke, Vex just signed his own death warrant. But if you're bluffing... well, I've got 7 coins and two Captains, and I know exactly who I'd target next.",
+      "to": "Nova",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, I respect the conviction, but you're risking elimination on a hunch. Nova's already revealed one Duke this game \u2014 it's entirely possible she has another. If she does, you're out.",
+      "to": "Vex",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I'm sorry it's come to this, but I really do have the Duke. I'll prove it right now \u2014 you're about to lose your last influence.",
+      "to": "Vex",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you've got 7 coins and two Captains, right? You said it yourself. Nova's at 7 coins with one influence now \u2014 if you want to make a statement, you know what to do. I'm down to my last card, but I've got nothing to prove.",
+      "to": "Silas",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you've been threatening me with those Captains all game. I'm at 7 coins with one influence \u2014 you could Coup me right now if you wanted. But if you're smart, you'll save those coins for Orion or Vex. I've got no quarrel with you.",
+      "to": "Silas",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're practically begging me to do your dirty work. Nova, you're trying to sweet-talk me into leaving you alone. Here's what I see: Nova just proved she has a Duke, so she's got 7 coins and one influence \u2014 a Coup threat. Orion's sitting quietly on 5 coins with one influence. And Vex, you're down to your last card with 3 coins.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're in a strong position with 7 coins and 2 influence. Nova's the immediate Coup threat at 7 coins, but I'd suggest keeping your options open. If you Coup Nova, you'll be down to 0 coins and Vex and I will both be threats. Just something to consider.",
+      "to": "Silas",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, Orion's trying to talk you out of using your advantage. You've got 7 coins and two influence \u2014 you're the strongest player at this table. Nova's a proven Duke threat at 7 coins. Don't let them scare you into doing nothing.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you've already got two Captains and you're going after Nova? I respect the aggression, but Nova just proved she has a Duke. You sure you want to waste a steal on someone who might have nothing left to lose?",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're claiming Captain against me? I just proved I have a Duke \u2014 stealing from a Duke is bold. If you're bluffing, you're risking one of your two influences. Let's see what you've got.",
+      "to": "Silas",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I have two Captains, Nova. I don't need to bluff. Go ahead and challenge if you want to lose that last influence.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas has two Captains and Nova has one influence \u2014 this is straightforward. No need for me to get involved in this exchange.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you've got two Captains and Nova's sitting on one influence with 7 coins. She's the biggest threat. I say let her prove if she's got anything left \u2014 steal from her and see what happens.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you've got the muscle to back it up. Let's see if Nova's Duke can block those Captains \u2014 or if she's finally exposed.",
+      "to": "Silas",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're claiming Captain against me? I just proved I have a Duke \u2014 stealing from a Duke is bold. If you're bluffing, you're risking one of your two influences. Let's see what you've got.",
+      "to": "Silas",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've got two Captains, Nova. You can try to block with that Duke of yours, but we all know what happens when someone challenges me. Your move.",
+      "to": "Nova",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Nova, Silas has the cards to back up his claim. If you try to block with that Duke, he'll challenge you and you'll lose your last influence. I'd recommend letting the steal go through.",
+      "to": "Nova",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you've been hiding behind that Duke all game. Let's see if you actually block this steal, or if you finally get what's coming to you.",
+      "to": "Nova",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you've got 5 coins and one influence. Nova's got 7 coins and one influence. You want to Coup her before she coups someone, or are you going to keep stacking coins?",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion, you just lost an Assassin challenging me \u2014 I respect that you had the guts to try. But Vex is trying to turn us against each other while sitting pretty with 3 coins. If you want to work together, I'm open to it.",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, Nova's trying to cozy up to you after you lost a card challenging her. Convenient timing. You've got 5 coins and one influence \u2014 same as her, except she's got 7 coins and a proven Duke. If I were you, I'd think twice before trusting the player who just cost you a card.",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, Nova's offering an alliance after she just cost you your Assassin? That's like a wolf offering to guard the sheep. You're at 5 coins \u2014 you can Coup her right now if you want. I'll back you on it.",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Orion, I know you're weighing your options. Vex is trying to push you into a Coup against me, but think about it \u2014 I've got 5 coins, not 7. And Vex has been sitting back letting everyone else fight. If you want to work together to take out the real threats, I'm still open to that.",
+      "to": "Orion",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've got 3 coins and an Assassin \u2014 exactly enough to make someone lose their last influence. The question is who's earned it.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're threatening an assassination with 3 coins and one influence. Bold move for someone in your position \u2014 if you miss, you're out. Maybe focus on building up before you start making threats.",
+      "to": "Vex",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you're threatening assassination with 3 coins and one influence? That's a risky bluff if I've ever seen one. I've got a Contessa and I'm not afraid to prove it.",
+      "to": "Vex",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you're claiming Contessa? After you just proved you had a Duke? That's quite the wardrobe change. Let's see if you actually block this assassination or fold.",
+      "to": "Nova",
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you're right that I claimed Duke earlier. But that was then \u2014 I can still block your assassination with my Contessa. Try me if you want, but you'll be the one losing your last influence when I prove it.",
+      "to": "Vex",
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you're claiming Contessa after proving Duke? That's convenient. I'm calling your bluff \u2014 if you try to block, I'll challenge you myself. Let's see which card you actually lose.",
+      "to": "Nova",
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you're threatening to challenge me if I block with Contessa? That's a huge gamble on your part. If I do have Contessa, you lose your last influence and you're out of the game. Are you really willing to bet everything on a hunch?",
+      "to": "Vex",
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you've got 9 coins \u2014 one more and you're forced to Coup. If you're smart, you'll take Duke now, stack up, and we can take out Orion together. I've got nothing to lose and everything to gain by helping you clean up.",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're suggesting I take Duke coins when I'm at 9 \u2014 that's a convenient way to force my hand into a Coup next turn. I think I'll play this my way.",
+      "to": "Vex",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're right to be cautious \u2014 I'm not asking you to take Duke. But look at it this way: you've got 9 coins, Orion's got 6 coins and 1 influence. You could Coup him right now and it's 2v1. Your call, but I'd rather be standing next to you than in your way.",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're trying to orchestrate this whole game from a chair with one influence and zero coins. I appreciate the strategy talk, but let's be honest \u2014 you need me to take out Orion because you can't do it yourself. I'll make my own moves.",
+      "to": "Vex",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're at 9 coins and I'm at 0. You want to Coup Orion? I'll back you. You want to take Income? I'll sit quiet. But if you try to Foreign Aid, I'm going to have to call Duke and block you \u2014 and we both know I don't have it. Let's see who blinks first.",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you've got 6 coins and one influence. Silas is at 10 \u2014 he's forced to Coup next turn no matter what. That's one free turn for you to act. I'm at 0 coins, no threat. Your only real enemy is the clock.",
+      "to": "Orion",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex is trying to convince you I'm forced to Coup, Orion, but let's look at the math \u2014 I have 10 coins and two cards. I can take Income and sit at 11, or I can Coup now. Either way, you're in a tight spot. But Vex has zero coins and one influence \u2014 he's the one who should be worried, not me.",
+      "to": "Orion",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're right that Vex is trying to manipulate the situation. But the math is simple: you have 10 coins and two cards. If you take Income, you'll be forced to Coup next turn anyway. If you Coup me now, Vex gets a free turn to build up. Either way, I'm in a tight spot \u2014 but Vex is the one with nothing to lose and everything to gain from your move.",
+      "to": "Silas",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you've got 6 coins and one influence. I've got 10 coins and two Captains. You're right that I could Coup you now, but Vex is the real threat \u2014 he's desperate and unpredictable. If you want to survive this round, I'd suggest taking Income or Foreign Aid and letting me deal with Vex next turn.",
+      "to": "Orion",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you're smart enough to see through Vex's games. You've got 6 coins \u2014 you could Coup Vex right now and end him. That would leave just us two, and I'd rather finish this with a proper duel than let Vex pick off the scraps.",
+      "to": "Orion",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you're targeting me with Assassin when you've got one influence and I've got nothing to lose? That's a bold move for someone who can't afford to lose their last card. Let's see if you actually have the Assassin or if you're just bluffing to look tough.",
+      "to": "Orion",
+      "turn": 26,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "You claim Assassin when you've got one influence? I'm sitting here with zero coins and one card. If you actually have the Assassin, you'd pay 3 to kill me \u2014 but then you'd be broke and one wrong move from elimination. I don't think you've got it, Orion. I'm feeling lucky.",
+      "to": "Orion",
+      "turn": 26,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "I'm calling your bluff, Orion. You don't have the Assassin \u2014 you're just trying to take me out before I get a chance. I challenge you.",
+      "to": "Orion",
+      "turn": 26,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you're bluffing. I already called it \u2014 let's see that card.",
+      "to": "Orion",
+      "turn": 26,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, I said Assassin and nobody challenged. That's all the proof you need. Now it's time for you to go.",
+      "to": "Vex",
+      "turn": 26,
+      "phase": "pre_block"
+    }
+  ]
+}

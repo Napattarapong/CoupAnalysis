@@ -1,0 +1,550 @@
+{
+  "schedule_path": "schedules/balanced_18_games.json",
+  "wall_elapsed_seconds": 35834.5039413,
+  "games": [
+    {
+      "id": 1,
+      "round": null,
+      "players": [
+        "Blaze",
+        "Cedric",
+        "Eli",
+        "Finn",
+        "Vex"
+      ]
+    },
+    {
+      "id": 2,
+      "round": null,
+      "players": [
+        "Blaze",
+        "Cedric",
+        "Eli",
+        "Nova",
+        "Rook"
+      ]
+    },
+    {
+      "id": 3,
+      "round": null,
+      "players": [
+        "Blaze",
+        "Cedric",
+        "Finn",
+        "Orion",
+        "Rook"
+      ]
+    },
+    {
+      "id": 4,
+      "round": null,
+      "players": [
+        "Blaze",
+        "Cedric",
+        "Milo",
+        "Orion",
+        "Silas"
+      ]
+    },
+    {
+      "id": 5,
+      "round": null,
+      "players": [
+        "Blaze",
+        "Eli",
+        "Milo",
+        "Nova",
+        "Silas"
+      ]
+    },
+    {
+      "id": 6,
+      "round": null,
+      "players": [
+        "Blaze",
+        "Eli",
+        "Orion",
+        "Silas",
+        "Vex"
+      ]
+    },
+    {
+      "id": 7,
+      "round": null,
+      "players": [
+        "Blaze",
+        "Finn",
+        "Milo",
+        "Nova",
+        "Orion"
+      ]
+    },
+    {
+      "id": 8,
+      "round": null,
+      "players": [
+        "Blaze",
+        "Finn",
+        "Rook",
+        "Silas",
+        "Vex"
+      ]
+    },
+    {
+      "id": 9,
+      "round": null,
+      "players": [
+        "Blaze",
+        "Milo",
+        "Nova",
+        "Rook",
+        "Vex"
+      ]
+    },
+    {
+      "id": 10,
+      "round": null,
+      "players": [
+        "Cedric",
+        "Eli",
+        "Finn",
+        "Nova",
+        "Silas"
+      ]
+    },
+    {
+      "id": 11,
+      "round": null,
+      "players": [
+        "Cedric",
+        "Eli",
+        "Milo",
+        "Orion",
+        "Rook"
+      ]
+    },
+    {
+      "id": 12,
+      "round": null,
+      "players": [
+        "Cedric",
+        "Finn",
+        "Milo",
+        "Nova",
+        "Vex"
+      ]
+    },
+    {
+      "id": 13,
+      "round": null,
+      "players": [
+        "Cedric",
+        "Milo",
+        "Rook",
+        "Silas",
+        "Vex"
+      ]
+    },
+    {
+      "id": 14,
+      "round": null,
+      "players": [
+        "Cedric",
+        "Nova",
+        "Orion",
+        "Silas",
+        "Vex"
+      ]
+    },
+    {
+      "id": 15,
+      "round": null,
+      "players": [
+        "Eli",
+        "Finn",
+        "Milo",
+        "Orion",
+        "Vex"
+      ]
+    },
+    {
+      "id": 16,
+      "round": null,
+      "players": [
+        "Eli",
+        "Finn",
+        "Milo",
+        "Rook",
+        "Silas"
+      ]
+    },
+    {
+      "id": 17,
+      "round": null,
+      "players": [
+        "Eli",
+        "Nova",
+        "Orion",
+        "Rook",
+        "Vex"
+      ]
+    },
+    {
+      "id": 18,
+      "round": null,
+      "players": [
+        "Finn",
+        "Nova",
+        "Orion",
+        "Rook",
+        "Silas"
+      ]
+    }
+  ],
+  "validation": {
+    "games": 18,
+    "agents": [
+      "Blaze",
+      "Cedric",
+      "Eli",
+      "Finn",
+      "Milo",
+      "Nova",
+      "Orion",
+      "Rook",
+      "Silas",
+      "Vex"
+    ],
+    "appearance_counts": {
+      "Blaze": 9,
+      "Cedric": 9,
+      "Eli": 9,
+      "Finn": 9,
+      "Milo": 9,
+      "Nova": 9,
+      "Orion": 9,
+      "Rook": 9,
+      "Silas": 9,
+      "Vex": 9
+    },
+    "pair_counts": {
+      "Blaze::Cedric": 4,
+      "Blaze::Eli": 4,
+      "Blaze::Finn": 4,
+      "Blaze::Milo": 4,
+      "Blaze::Nova": 4,
+      "Blaze::Orion": 4,
+      "Blaze::Rook": 4,
+      "Blaze::Silas": 4,
+      "Blaze::Vex": 4,
+      "Cedric::Eli": 4,
+      "Cedric::Finn": 4,
+      "Cedric::Milo": 4,
+      "Cedric::Nova": 4,
+      "Cedric::Orion": 4,
+      "Cedric::Rook": 4,
+      "Cedric::Silas": 4,
+      "Cedric::Vex": 4,
+      "Eli::Finn": 4,
+      "Eli::Milo": 4,
+      "Eli::Nova": 4,
+      "Eli::Orion": 4,
+      "Eli::Rook": 4,
+      "Eli::Silas": 4,
+      "Eli::Vex": 4,
+      "Finn::Milo": 4,
+      "Finn::Nova": 4,
+      "Finn::Orion": 4,
+      "Finn::Rook": 4,
+      "Finn::Silas": 4,
+      "Finn::Vex": 4,
+      "Milo::Nova": 4,
+      "Milo::Orion": 4,
+      "Milo::Rook": 4,
+      "Milo::Silas": 4,
+      "Milo::Vex": 4,
+      "Nova::Orion": 4,
+      "Nova::Rook": 4,
+      "Nova::Silas": 4,
+      "Nova::Vex": 4,
+      "Orion::Rook": 4,
+      "Orion::Silas": 4,
+      "Orion::Vex": 4,
+      "Rook::Silas": 4,
+      "Rook::Vex": 4,
+      "Silas::Vex": 4
+    }
+  },
+  "results": [
+    {
+      "game_id": 1,
+      "round": null,
+      "scheduled_players": [
+        "Blaze",
+        "Cedric",
+        "Eli",
+        "Finn",
+        "Vex"
+      ],
+      "winner": "Eli",
+      "turns": 30,
+      "log_file": "logs/scheduled\\game_20260519_130609_577497.json",
+      "elapsed_seconds": 10096.275885900002
+    },
+    {
+      "game_id": 2,
+      "round": null,
+      "scheduled_players": [
+        "Blaze",
+        "Cedric",
+        "Eli",
+        "Nova",
+        "Rook"
+      ],
+      "winner": "Blaze",
+      "turns": 42,
+      "log_file": "logs/scheduled\\game_20260519_130610_276004.json",
+      "elapsed_seconds": 9678.862971700008
+    },
+    {
+      "game_id": 3,
+      "round": null,
+      "scheduled_players": [
+        "Blaze",
+        "Cedric",
+        "Finn",
+        "Orion",
+        "Rook"
+      ],
+      "winner": "Blaze",
+      "turns": 38,
+      "log_file": "logs/scheduled\\game_20260519_130610_282613.json",
+      "elapsed_seconds": 12196.5826972
+    },
+    {
+      "game_id": 4,
+      "round": null,
+      "scheduled_players": [
+        "Blaze",
+        "Cedric",
+        "Milo",
+        "Orion",
+        "Silas"
+      ],
+      "winner": "Milo",
+      "turns": 37,
+      "log_file": "logs/scheduled\\game_20260519_130610_289152.json",
+      "elapsed_seconds": 10926.147373500004
+    },
+    {
+      "game_id": 5,
+      "round": null,
+      "scheduled_players": [
+        "Blaze",
+        "Eli",
+        "Milo",
+        "Nova",
+        "Silas"
+      ],
+      "winner": "Blaze",
+      "turns": 48,
+      "log_file": "logs/scheduled\\game_20260519_130610_296039.json",
+      "elapsed_seconds": 11252.234872600005
+    },
+    {
+      "game_id": 6,
+      "round": null,
+      "scheduled_players": [
+        "Blaze",
+        "Eli",
+        "Orion",
+        "Silas",
+        "Vex"
+      ],
+      "winner": "Eli",
+      "turns": 42,
+      "log_file": "logs/scheduled\\game_20260519_130610_302331.json",
+      "elapsed_seconds": 9938.350210200006
+    },
+    {
+      "game_id": 7,
+      "round": null,
+      "scheduled_players": [
+        "Blaze",
+        "Finn",
+        "Milo",
+        "Nova",
+        "Orion"
+      ],
+      "winner": "Finn",
+      "turns": 39,
+      "log_file": "logs/scheduled\\game_20260519_154729_139014.json",
+      "elapsed_seconds": 19891.5188307
+    },
+    {
+      "game_id": 8,
+      "round": null,
+      "scheduled_players": [
+        "Blaze",
+        "Finn",
+        "Rook",
+        "Silas",
+        "Vex"
+      ],
+      "winner": "Silas",
+      "turns": 44,
+      "log_file": "logs/scheduled\\game_20260519_155148_652595.json",
+      "elapsed_seconds": 25088.479450699997
+    },
+    {
+      "game_id": 9,
+      "round": null,
+      "scheduled_players": [
+        "Blaze",
+        "Milo",
+        "Nova",
+        "Rook",
+        "Vex"
+      ],
+      "winner": "Milo",
+      "turns": 35,
+      "log_file": "logs/scheduled\\game_20260519_155425_853403.json",
+      "elapsed_seconds": 21406.507731600002
+    },
+    {
+      "game_id": 10,
+      "round": null,
+      "scheduled_players": [
+        "Cedric",
+        "Eli",
+        "Finn",
+        "Nova",
+        "Silas"
+      ],
+      "winner": "Nova",
+      "turns": 53,
+      "log_file": "logs/scheduled\\game_20260519_160816_436577.json",
+      "elapsed_seconds": 25339.3049255
+    },
+    {
+      "game_id": 11,
+      "round": null,
+      "scheduled_players": [
+        "Cedric",
+        "Eli",
+        "Milo",
+        "Orion",
+        "Rook"
+      ],
+      "winner": "Cedric",
+      "turns": 38,
+      "log_file": "logs/scheduled\\game_20260519_161342_530949.json",
+      "elapsed_seconds": 21612.195626400004
+    },
+    {
+      "game_id": 12,
+      "round": null,
+      "scheduled_players": [
+        "Cedric",
+        "Finn",
+        "Milo",
+        "Nova",
+        "Vex"
+      ],
+      "winner": "Milo",
+      "turns": 34,
+      "log_file": "logs/scheduled\\game_20260519_162926_865342.json",
+      "elapsed_seconds": 22071.572797900008
+    },
+    {
+      "game_id": 13,
+      "round": null,
+      "scheduled_players": [
+        "Cedric",
+        "Milo",
+        "Rook",
+        "Silas",
+        "Vex"
+      ],
+      "winner": "Rook",
+      "turns": 33,
+      "log_file": "logs/scheduled\\game_20260519_183749_113484.json",
+      "elapsed_seconds": 29392.380991900005
+    },
+    {
+      "game_id": 14,
+      "round": null,
+      "scheduled_players": [
+        "Cedric",
+        "Nova",
+        "Orion",
+        "Silas",
+        "Vex"
+      ],
+      "winner": "Silas",
+      "turns": 27,
+      "log_file": "logs/scheduled\\game_20260519_190304_103018.json",
+      "elapsed_seconds": 33546.982785600005
+    },
+    {
+      "game_id": 15,
+      "round": null,
+      "scheduled_players": [
+        "Eli",
+        "Finn",
+        "Milo",
+        "Orion",
+        "Vex"
+      ],
+      "winner": "Finn",
+      "turns": 35,
+      "log_file": "logs/scheduled\\game_20260519_190629_789967.json",
+      "elapsed_seconds": 29541.094418500004
+    },
+    {
+      "game_id": 16,
+      "round": null,
+      "scheduled_players": [
+        "Eli",
+        "Finn",
+        "Milo",
+        "Rook",
+        "Silas"
+      ],
+      "winner": "Eli",
+      "turns": 26,
+      "log_file": "logs/scheduled\\game_20260519_191409_167090.json",
+      "elapsed_seconds": 31491.977309600006
+    },
+    {
+      "game_id": 17,
+      "round": null,
+      "scheduled_players": [
+        "Eli",
+        "Nova",
+        "Orion",
+        "Rook",
+        "Vex"
+      ],
+      "winner": "Eli",
+      "turns": 34,
+      "log_file": "logs/scheduled\\game_20260519_200426_073696.json",
+      "elapsed_seconds": 35833.64748960001
+    },
+    {
+      "game_id": 18,
+      "round": null,
+      "scheduled_players": [
+        "Finn",
+        "Nova",
+        "Orion",
+        "Rook",
+        "Silas"
+      ],
+      "winner": "Nova",
+      "turns": 33,
+      "log_file": "logs/scheduled\\game_20260519_200836_899154.json",
+      "elapsed_seconds": 34553.418395500004
+    }
+  ]
+}

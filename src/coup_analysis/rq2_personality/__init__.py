@@ -1,0 +1,1 @@
+"""RQ2 — Personality manifestation analysis: BERT extraction and correlation."""
