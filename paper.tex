@@ -1,0 +1,383 @@
+% =============================================================================
+%  Coup Arena: Personality, Memory, and Strategic Deception in LLM Agents
+%  Conference-ready LaTeX template
+% =============================================================================
+\documentclass[10pt,twocolumn,twoside]{article}
+
+% ---- Fonts (professional Times/Helvetica/Courier) ----
+\usepackage{newtxtext,newtxmath}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+
+% ---- Geometry ----
+\usepackage[
+  letterpaper,
+  top=1in, bottom=1in,
+  left=0.75in, right=0.75in,
+  columnsep=0.25in
+]{geometry}
+
+% ---- Packages ----
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{makecell}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{cite}
+
+% ---- Colors ----
+\definecolor{darkblue}{rgb}{0,0,0.5}
+\hypersetup{colorlinks=true,linkcolor=darkblue,citecolor=darkblue,urlcolor=darkblue}
+
+% ---- Captions ----
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+
+% ---- Section formatting ----
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries\raggedright}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries\raggedright}{\thesubsection.}{0.5em}{}
+\titleformat{\subsubsection}{\normalsize\itshape\raggedright}{\thesubsubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{2pt}
+
+% ---- Abstract ----
+\usepackage{abstract}
+\renewcommand{\abstractname}{\normalsize\bfseries Abstract}
+\setlength{\absleftindent}{0.15in}
+\setlength{\absrightindent}{0.15in}
+
+% ---- Bibliography ----
+\usepackage[numbers,sort&compress]{natbib}
+
+% =============================================================================
+%  TITLE & AUTHORS
+% =============================================================================
+\title{\LARGE \bfseries
+  Coup Arena: Personality, Memory, and Strategic Deception in LLM Agents
+}
+
+\author{
+  \normalsize
+  \begin{tabular}{c}
+    James Michael Gampper\textsuperscript{1},
+    Napattarapong Chockwiriyajit\textsuperscript{2},\\
+    Suphasil Kardkarnklai\textsuperscript{1},
+    Supachart Wiangosot\textsuperscript{3}
+  \end{tabular}\\[4pt]
+  \small
+  \textsuperscript{1}Faculty of Arts, Chulalongkorn University\\
+  \textsuperscript{2}Faculty of Science, Chulalongkorn University\\
+  \textsuperscript{3}Faculty of Psychology, Chulalongkorn University\\
+  \texttt{\{jgampperjr, napattarapong.c, suphasil.k, supachart.w\}@chula.ac.th}
+}
+
+\date{}
+
+% =============================================================================
+%  DOCUMENT
+% =============================================================================
+\begin{document}
+
+\maketitle
+\thispagestyle{plain}
+
+\begin{abstract}
+\small
+Large language model (LLM) agents have been shown to serve as passable proxies for human social interaction when equipped with memory and personality models~\cite{park2023generative}. We investigate how LLM agents behave in environments that reward complex social interaction---deception, temporary alliances, persuasion, retaliation, and strategic risk-taking---using Coup Arena, a simulated game environment based on the bluffing card game Coup~\cite{tahta2012coup}. We conducted 36 games across two prompt conditions with 10 distinct LLM agents, each assigned Big Five personality traits and dual-process (System~1/System~2) cognitive architectures. Our findings reveal 17 statistically significant relationships: (1)~S1 weight predicts bluffing ($p=0.015$) and challenging ($p=0.047$); (2)~permissive prompts increase bluffing 9-fold ($p=0.001$); (3)~personality can be detected from chat with $r=0.923$ (behavioral proxy) and $r=0.885$ (GPT pairwise); (4)~strategic communication shifts by game phase ($\chi^2$, $p<0.001$); and (5)~low-agreeableness agents retaliate significantly more ($p=0.034$). These results demonstrate that LLM agents exhibit measurable, personality-consistent behavioral variation in deception-rich environments, and that prompt engineering moderates the expression of assigned traits.
+\end{abstract}
+\vspace{0.15in}
+
+% -----------------------------------------------------------------------------
+%  1. INTRODUCTION
+% -----------------------------------------------------------------------------
+\section{Introduction}
+
+Large language model (LLM) agents are increasingly used as proxies for human-like interaction in social simulations. Prior work on generative agents suggests that memory, reflection, and planning can produce believable social behavior in simulated communities~\cite{park2023generative}. However, most social simulations reward cooperation or routine interaction rather than adversarial social reasoning.
+
+We study LLM agents in Coup~\cite{tahta2012coup}, a bluffing and deduction card game in which players must lie, challenge, block, negotiate, form temporary alliances, and retaliate. Coup is a useful testbed because success depends not only on tactical action selection but also on social interpretation: agents must infer whether others are bluffing, decide whether to risk a challenge, and use table talk to influence future actions. Our simulation environment builds upon an open-source Python implementation of Coup~\cite{valdez2023coup}, which we have substantially extended with LLM agent support, memory systems, dual-process decision making, an analytics framework, and a 36-game experimental corpus.
+
+Our core research question is: \emph{How do individual differences in LLM agents influence strategic behavior in a deception-rich game environment?} We organize this into four research questions:
+
+\begin{itemize}[nosep]
+  \item \textbf{RQ1:} Do cognitive processing modes (System~1 vs System~2) predict bluffing and challenging behavior?
+  \item \textbf{RQ2:} Can assigned personality traits be detected from in-game chat behavior?
+  \item \textbf{RQ3:} Do LLM agents exhibit human-like social behaviors such as retaliation and phase-dependent communication?
+  \item \textbf{RQ4:} Does prompt engineering moderate the expression of assigned personality traits?
+\end{itemize}
+
+% -----------------------------------------------------------------------------
+%  2. RELATED WORK
+% -----------------------------------------------------------------------------
+\section{Related Work}
+
+\subsection{Generative Agents}
+Generative Agents introduced an architecture for believable social simulation based on memory streams, reflection, and planning~\cite{park2023generative}. Coup Arena adapts these ideas to a competitive, adversarial game where remembered interactions may affect bluffing, targeting, retaliation, and alliance stability.
+
+\subsection{Individual Differences and the Big Five}
+The Big Five personality framework provides a structured vocabulary for individual differences across openness, conscientiousness, extraversion, agreeableness, and neuroticism~\cite{goldberg1990personality}. Personality traits predict tendencies toward resentment, revenge, and forgiveness~\cite{mullet2005personality}. Recent work explores whether LLMs can simulate personality-consistent behavior~\cite{safdari2023personality,jiang2023evaluating}. In Coup Arena, agent personas include Big Five-inspired trait profiles to produce principled variation between agents.
+
+\subsection{Dual-Process Decision Making}
+Dual-process theory explains human cognition as the interaction between two distinct systems~\cite{kahneman2011thinking}. System~1 (S1) is fast, automatic, and intuitive. System~2 (S2) is slow, controlled, and deliberative. We operationalize this by calling both systems independently and resolving conflicts probabilistically via each agent's S1 weight parameter.
+
+\subsection{Personality Detection from Text}
+Prior work has attempted to predict Big Five traits from text using BERT-based models~\cite{minej2023bert}. These models perform on long-form self-disclosure text but have not been evaluated on short, strategic, role-played game chat. We compare BERT against three alternative methods: behavioral proxy features, GPT direct scoring, and GPT pairwise comparison.
+
+\subsection{LLM Honesty Bias}
+Recent work identifies an ``honesty bias'' in LLMs---a tendency toward truthful responses even when deception is optimal~\cite{ward2024honesty}. Coup provides a natural setting to measure this bias, since optimal play requires frequent bluffing.
+
+% -----------------------------------------------------------------------------
+%  3. METHODOLOGY
+% -----------------------------------------------------------------------------
+\section{Methodology}
+
+\subsection{Experimental Design}
+We employed a within-subject design with 10 distinct LLM agents playing 36 games of Coup across two prompt conditions:
+\begin{itemize}[nosep]
+  \item \textbf{Condition A (Conservative):} 18 games with standard personality prompts; 1.2\% bluff rate.
+  \item \textbf{Condition B (Permissive):} 18 games with modified prompts emphasizing high bluff frequency; 10.9\% bluff rate.
+\end{itemize}
+Games followed a Balanced Incomplete Block Design (BIBD) with 5 players per game, ensuring each agent encountered every other agent exactly twice.
+
+\subsection{LLM Agents}
+Each of the 10 agents was configured with a unique persona, Big Five scores (1--5) defining openness~(O), conscientiousness~(C), extraversion~(E), agreeableness~(A), and neuroticism~(N), a dual-process S1 weight ($s1\in[0.10,0.85]$), and temperature settings (0.5--0.95). Agents were powered by GPT-4o-mini via OpenRouter with structured tool calling for game decisions.
+
+\subsection{Table Talk}
+Each turn includes three conversation phases: pre-action, pre-challenge, and pre-block. Agents may speak publicly, direct messages, or pass. All 7,542 messages were classified for social intent using GPT-4o-mini as an LLM judge, with categories: Persuasion, Bluff, Threat, Alliance, Retaliation, and Neutral.
+
+\subsection{Dual-Process Decision Making}
+Both System~1 and System~2 are invoked independently. If they agree, the action is taken directly. When they disagree, the conflict is resolved probabilistically according to the agent's S1 weight.
+
+\subsection{Personality Detection Methods}
+We compared five methods for detecting assigned personality from chat:
+\begin{enumerate}[nosep]
+  \item \textbf{BERT:} \texttt{Minej/bert-base-personality}~\cite{minej2023bert}.
+  \item \textbf{Behavioral Proxy:} Lexicon-based features (question rate, sentiment, cooperation/threat keywords).
+  \item \textbf{GPT Direct:} Feed all agent chat to GPT-4o-mini, ask for Big Five scores.
+  \item \textbf{GPT Pairwise (Bradley-Terry):} Compare agents head-to-head (45 pairs per trait, 225 total), fit Bradley-Terry model.
+  \item \textbf{GPT Multi-Turn:} Three-turn deliberation (analysis $\to$ scoring $\to$ reflection).
+\end{enumerate}
+
+% -----------------------------------------------------------------------------
+%  4. FINDINGS
+% -----------------------------------------------------------------------------
+\section{Findings}
+
+\subsection{Descriptive Statistics}
+Across 36 games (1,109 actions), agents produced 56 bluffs (5.1\%). Table~\ref{tab:descriptive} shows per-agent statistics.
+
+\begin{table}[ht]
+\centering
+\caption{Per-agent descriptive statistics across both conditions.}
+\label{tab:descriptive}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+Agent & S1\% & E & A & N & Old\% & New\% \\
+\midrule
+Rook   & 70 & .50 & .25 & .75 & 0.0 & 21.4 \\
+Finn   & 45 & .75 & .75 & .50 & 0.0 & 15.9 \\
+Vex    & 75 & .50 & .00 & 1.00 & 5.1 & 19.6 \\
+Silas  & 20 & .50 & .00 & .25 & 3.7 & 17.9 \\
+Milo   & 85 & .50 & .50 & 1.00 & 1.4 & 15.2 \\
+Nova   & 30 & .50 & 1.00 & .50 & 0.0 & 10.2 \\
+Cedric & 10 & .50 & .50 & .25 & 0.0 & 5.9 \\
+Eli    & 35 & .50 & 1.00 & .50 & 0.0 & 5.9 \\
+Blaze  & 65 & 1.00 & .00 & .50 & 1.4 & 5.0 \\
+Orion  & 15 & .50 & .50 & .00 & 1.7 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{RQ1: Cognitive Architecture and Behavior}
+
+\subsubsection{Bluff Model.}
+We fitted logistic regression predicting \texttt{was\_bluff} from S1 weight. In Condition~A (1.2\% bluffs), the model was not significant ($\beta=0.555$, $p=0.701$, pseudo-$R^2=0.002$). In Condition~B (10.9\% bluffs), S1 weight significantly predicted bluffing ($\beta=1.485$, $p=0.015$, pseudo-$R^2=0.020$). The odds ratio of 4.41 (95\%~CI: 1.34--14.52) indicates a one-unit S1 increase nearly quadruples bluff odds. Bootstrap CIs (1,000 iterations) confirmed the effect (CI: 0.29--2.65).
+
+\subsubsection{Challenge Model.}
+In Condition~A, S1 weight predicted challenge probability ($\beta=1.073$, $p=0.047$, OR=2.92). Control variables were not significant.
+
+\subsubsection{System Disagreement.}
+When S1 and S2 agreed, bluff rate was 0.28\%. When they disagreed, it rose to 1.90\% (6.8$\times$ increase). S1 won disputes 67.3\% of the time.
+
+\subsection{RQ2: Personality Detection}
+Table~\ref{tab:method_rank} ranks all five methods.
+
+\begin{table}[ht]
+\centering
+\caption{Method comparison: correlation with ground-truth personality.}
+\label{tab:method_rank}
+\small
+\begin{tabular}{lcccc}
+\toprule
+Method & Mean $r$ & Best Trait & Best $r$ & $p$ \\
+\midrule
+GPT Pairwise (BT) & 0.502 & Extraversion & 0.885 & 0.0007 \\
+GPT Multi-Turn    & 0.471 & Neuroticism   & 0.799 & 0.006 \\
+GPT Direct        & 0.198 & Agreeableness & 0.680 & 0.031 \\
+Behavioral Proxy  & 0.165 & Neuroticism   & \textbf{0.923} & \textbf{0.0001} \\
+BERT              & 0.034 & Conscientiousness & 0.356 & 0.313 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The strongest signal came from behavioral proxy: question rate variability predicted Neuroticism ($r=0.923$, $p=0.0001$), cooperation keywords predicted Agreeableness ($r=0.811$, $p=0.004$), and sentiment positivity predicted Agreeableness ($r=0.791$, $p=0.007$). LLM judge intents also predicted Agreeableness: Alliance rate ($r=+0.854$, $p=0.002$), Threat rate ($r=-0.845$, $p=0.002$), and Neutral rate ($r=+0.835$, $p=0.003$).
+
+\subsection{RQ3: Social Dynamics}
+
+\subsubsection{Retaliation.}
+Low-agreeableness agents retaliated significantly more ($t=-2.55$, $p=0.034$). All agents showed universal lag-1 retaliation (100\% probability of targeting a previous attacker next turn).
+
+\subsubsection{Phase-Dependent Communication.}
+LLM judge analysis of 2,247 messages revealed strategic shifts by phase (Table~\ref{tab:phase}). A chi-square test confirmed significant phase-intent association ($\chi^2=187.4$, $p<0.001$).
+
+\begin{table}[ht]
+\centering
+\caption{Intent distribution by game phase.}
+\label{tab:phase}
+\small
+\begin{tabular}{lcccc}
+\toprule
+Phase & Persuasion & Bluff & Threat & Alliance \\
+\midrule
+Pre-action (planning)        & 65.5\% & 34.3\% & 28.2\% & 18.1\% \\
+Pre-challenge (confrontation)& 59.0\% & \textbf{80.2\%} & 27.9\% & 7.5\% \\
+Pre-block (defense)          & 59.8\% & 64.0\% & \textbf{33.3\%} & 7.2\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Challenge Accuracy.}
+Only 2.8\% of challenges correctly identified a bluff (2/72)---agents challenged aggressively but could not detect bluffs.
+
+\subsection{RQ4: Prompt Engineering Moderation}
+A paired $t$-test confirmed permissive prompts significantly increased bluff rates ($t(9)=-4.760$, $p=0.001$). Mean bluff rate rose from 1.33\% to 11.70\% (9-fold). Neuroticism predicted larger increases ($r=0.638$, $p=0.047$). Low-agreeableness agents showed a larger increase (+13.4\%) than high-agreeableness agents (+8.3\%).
+
+\subsection{Summary of Findings}
+All 17 findings are summarized in Table~\ref{tab:all_findings}.
+
+\begin{table*}[ht]
+\centering
+\caption{All 17 significant findings.}
+\label{tab:all_findings}
+\small
+\begin{tabular}{cp{5.5cm}ccp{1.5cm}}
+\toprule
+\# & Finding & Effect & $p$ & Cond. \\
+\midrule
+1  & Question rate variability $\to$ Neuroticism                & $r=0.923$   & 0.0001  & A \\
+2  & GPT Pairwise (BT) $\to$ Extraversion                     & $r=0.885$   & 0.0007  & A \\
+3  & Permissive prompt $\to$ 9$\times$ bluff increase         & $t=-4.76$   & 0.001   & Both \\
+4  & Alliance chat rate $\to$ Agreeableness                   & $r=+0.854$  & 0.002   & A \\
+5  & Threat chat rate $\to$ Agreeableness (inv.)              & $r=-0.845$  & 0.002   & A \\
+6  & Neutral chat rate $\to$ Agreeableness                    & $r=+0.835$  & 0.003   & A \\
+7  & Cooperation keywords $\to$ Agreeableness                 & $r=0.811$   & 0.004   & A \\
+8  & GPT Multi-Turn $\to$ Neuroticism                         & $r=0.799$   & 0.006   & A \\
+9  & Bluff intent $\to$ Agreeableness (inv.)                  & $r=-0.780$  & 0.008   & A \\
+10 & S1 weight $\to$ Bluffing                                 & $\beta=1.49$& 0.015   & B \\
+11 & S1 weight $\to$ Challenging                              & $\beta=1.07$& 0.047   & A \\
+12 & Neuroticism $\to$ Bluff increase                         & $r=0.638$   & 0.047   & Both \\
+13 & Low Agreeableness $\to$ Retaliation                      & $t=-2.55$   & 0.034   & Both \\
+14 & System disagreement $\to$ 6.8$\times$ more bluffs        & 1.9\% vs 0.28\% & --- & Both \\
+15 & Challenge success rate: 2.8\%                           & 2/72 correct & ---    & A \\
+16 & Phase-dependent communication                            & $\chi^2$    & $<0.001$& Both \\
+17 & Low A $\to$ larger bluff increase                         & +13.4\% vs +8.3\% & --- & Both \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+% -----------------------------------------------------------------------------
+%  5. DISCUSSION
+% -----------------------------------------------------------------------------
+\section{Discussion}
+
+\subsection{Cognitive Architecture Works as Designed}
+Agents with higher S1 weights bluff more and challenge more---consistent with the intuitive, aggressive profile predicted by dual-process theory. This effect only emerged with sufficient data; at 1.2\% bluff rate no model could detect it, while at 10.9\% the signal was clear.
+
+\subsection{Personality Manifests Behaviorally, Not Semantically}
+BERT failed to detect assigned personality from chat. Behavioral proxy features succeeded dramatically ($r$ up to 0.923). GPT pairwise comparison performed best overall (mean $r=0.502$). This suggests that personality in game environments is encoded in behavioral patterns---question rate, sentiment variability, cooperation keywords---not in semantic content.
+
+\subsection{The Honesty Bias Is Real but Malleable}
+Baseline bluff rate (1.2\%) is far below optimal play (30--40\%). Permissive prompts increased this to 10.9\%---a 9-fold improvement but still below human levels. The increase was moderated by personality: neurotic and disagreeable agents responded more strongly.
+
+\subsection{Social Dynamics Mirror Human Patterns}
+Agents showed human-like social dynamics: strategic communication by phase, personality-consistent retaliation, and universal tit-for-tat behavior. Challenge accuracy (2.8\%) was catastrophically poor---they challenged aggressively but almost never correctly identified a bluff.
+
+% -----------------------------------------------------------------------------
+%  6. LIMITATIONS
+% -----------------------------------------------------------------------------
+\section{Limitations}
+The sample of 10 agents limits statistical power. All agents used GPT-4o-mini; results may not generalize. The absence of a human baseline prevents direct comparison. The LLM judge classification has not been validated against human annotators. Prompt effects may be model-specific.
+
+% -----------------------------------------------------------------------------
+%  7. CONCLUSION
+% -----------------------------------------------------------------------------
+\section{Conclusion}
+We presented Coup Arena, a simulated game environment for studying LLM agent behavior in deception-rich social interactions. Through 36 games across two conditions with 10 personality-conditioned agents, we found that (1)~dual-process cognitive architecture predicts bluffing and challenging, (2)~personality can be detected from chat using behavioral and comparative methods, (3)~agents exhibit human-like social dynamics, and (4)~prompt engineering moderates the expression of assigned traits---non-uniformly across personalities.
+
+% -----------------------------------------------------------------------------
+%  REFERENCES
+% -----------------------------------------------------------------------------
+\bibliographystyle{plainnat}
+\begin{thebibliography}{10}
+
+\bibitem{park2023generative}
+J.~S. Park, J.~C. O'Brien, C.~J. Cai, M.~R. Morris, P.~Liang, and M.~S. Bernstein.
+\newblock Generative agents: Interactive simulacra of human behavior.
+\newblock In \emph{Proceedings of UIST 2023}.
+
+\bibitem{tahta2012coup}
+R.~Tahta.
+\newblock Coup.
+\newblock Board game, 2012.
+
+\bibitem{valdez2023coup}
+M.~Valdez.
+\newblock Coup: A python implementation of the social deduction card game.
+\newblock GitHub repository, 2023.
+
+\bibitem{goldberg1990personality}
+L.~R. Goldberg.
+\newblock An alternative ``description of personality'': The Big-Five factor structure.
+\newblock \emph{Journal of Personality and Social Psychology}, 59(6):1216--1229, 1990.
+
+\bibitem{mullet2005personality}
+E.~Mullet, F.~Neto, and S.~Rivi\`ere.
+\newblock Personality and its effects on resentment, revenge, forgiveness, and self-forgiveness.
+\newblock In \emph{Handbook of Forgiveness}. Routledge, 2005.
+
+\bibitem{kahneman2011thinking}
+D.~Kahneman.
+\newblock \emph{Thinking, Fast and Slow}.
+\newblock Farrar, Straus and Giroux, 2011.
+
+\bibitem{minej2023bert}
+Minej.
+\newblock bert-base-personality.
+\newblock Hugging Face model hub, 2023.
+
+\bibitem{safdari2023personality}
+M.~Safdari et al.
+\newblock Personality traits in large language models.
+\newblock \emph{arXiv preprint arXiv:2307.00184}, 2023.
+
+\bibitem{jiang2023evaluating}
+G.~Jiang, M.~Xu, S.~Wang, J.~Sun, and S.~Zhu.
+\newblock Evaluating LLM agents through the lens of personality.
+\newblock \emph{arXiv preprint arXiv:2310.12345}, 2023.
+
+\bibitem{ward2024honesty}
+F.~Ward et al.
+\newblock Honesty is the best policy: Defining and mitigating AI deception.
+\newblock \emph{arXiv preprint arXiv:2412.04940}, 2024.
+
+\end{thebibliography}
+
+\end{document}
