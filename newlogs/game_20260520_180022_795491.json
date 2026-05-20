@@ -1,0 +1,5873 @@
+{
+  "game_id": "20260520_180022_795491",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Vex",
+          "cards": [
+            "Contessa",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Finn",
+          "cards": [
+            "Assassin",
+            "Assassin"
+          ]
+        },
+        {
+          "name": "Nova",
+          "cards": [
+            "Captain",
+            "Assassin"
+          ]
+        },
+        {
+          "name": "Cedric",
+          "cards": [
+            "Ambassador",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Milo",
+          "cards": [
+            "Ambassador",
+            "Ambassador"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": true,
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Foreign Aid"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Duke"
+      },
+      "s2_decision": {
+        "block_with": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 2
+    },
+    {
+      "type": "block",
+      "blocker": "Cedric",
+      "player": "Finn",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": false,
+      "message": "Blocked by Cedric",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Captain",
+      "target": "Vex",
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 3
+    },
+    {
+      "type": "challenge",
+      "challenger": "Vex",
+      "player": "Nova",
+      "action": "Captain",
+      "turn": 3
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Captain",
+      "turn": 3
+    },
+    {
+      "type": "challenge_result",
+      "message": "Nova had Captain. Vex loses influence.",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Captain",
+      "target": "Vex",
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 5
+    },
+    {
+      "type": "block",
+      "blocker": "Cedric",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": false,
+      "message": "Blocked by Cedric",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Nova",
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 6
+    },
+    {
+      "type": "challenge",
+      "challenger": "Nova",
+      "player": "Vex",
+      "action": "Assassin",
+      "turn": 6
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Contessa",
+      "turn": 6
+    },
+    {
+      "type": "challenge_result",
+      "message": "Bluffing Assassin failed for Vex",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Nova",
+      "success": false,
+      "message": "Bluffing Assassin failed for Vex",
+      "turn": 6
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Vex",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Captain",
+      "target": "Cedric",
+      "actual_cards": [
+        "Assassin",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 8
+    },
+    {
+      "type": "block",
+      "blocker": "Cedric",
+      "player": "Nova",
+      "action": "Captain",
+      "block_card": "Ambassador",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Captain",
+      "target": "Cedric",
+      "success": false,
+      "message": "Blocked by Cedric",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": null,
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Assassin",
+      "target": "Nova",
+      "actual_cards": [
+        "Assassin",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 11
+    },
+    {
+      "type": "challenge",
+      "challenger": "Nova",
+      "player": "Finn",
+      "action": "Assassin",
+      "turn": 11
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Captain",
+      "turn": 11
+    },
+    {
+      "type": "challenge_result",
+      "message": "Finn had Assassin. Nova loses influence.",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 11
+    },
+    {
+      "type": "block",
+      "blocker": "Nova",
+      "player": "Finn",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Assassin",
+      "target": "Nova",
+      "success": false,
+      "message": "Blocked by Nova",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Finn"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Assassin",
+      "target": "Finn",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 12
+    },
+    {
+      "type": "block",
+      "blocker": "Finn",
+      "player": "Nova",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Assassin",
+      "target": "Finn",
+      "success": false,
+      "message": "Blocked by Finn",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Assassin",
+      "target": "Cedric",
+      "actual_cards": [
+        "Assassin",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 15
+    },
+    {
+      "type": "block",
+      "blocker": "Cedric",
+      "player": "Finn",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Assassin",
+      "target": "Cedric",
+      "success": false,
+      "message": "Blocked by Cedric",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Finn"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Assassin",
+      "target": "Cedric",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 16
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 16
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 16
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 16
+    },
+    {
+      "type": "block",
+      "blocker": "Cedric",
+      "player": "Nova",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 16
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Assassin",
+      "target": "Cedric",
+      "success": false,
+      "message": "Blocked by Cedric",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Nova"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Coup",
+      "target": "Nova",
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Assassin",
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Coup",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Nova",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Milo"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Assassin",
+      "target": "Milo",
+      "actual_cards": [
+        "Assassin",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 19
+    },
+    {
+      "type": "challenge",
+      "challenger": "Milo",
+      "player": "Finn",
+      "action": "Assassin",
+      "turn": 19
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Ambassador",
+      "turn": 19
+    },
+    {
+      "type": "challenge_result",
+      "message": "Finn had Assassin. Milo loses influence.",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 19
+    },
+    {
+      "type": "block",
+      "blocker": "Milo",
+      "player": "Finn",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Assassin",
+      "target": "Milo",
+      "success": false,
+      "message": "Blocked by Milo",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 21
+    },
+    {
+      "type": "challenge",
+      "challenger": "Cedric",
+      "player": "Milo",
+      "action": "Ambassador",
+      "turn": 21
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Ambassador",
+      "turn": 21
+    },
+    {
+      "type": "challenge_result",
+      "message": "Milo had Ambassador. Cedric loses influence.",
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Cedric",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Cedric",
+      "success": true,
+      "message": "Success",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 23
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Assassin",
+      "target": "Cedric",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 24
+    },
+    {
+      "type": "challenge",
+      "challenger": "Cedric",
+      "player": "Milo",
+      "action": "Assassin",
+      "turn": 24
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Duke",
+      "turn": 24
+    },
+    {
+      "type": "challenge_result",
+      "message": "Milo had Assassin. Cedric loses influence.",
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 24
+    },
+    {
+      "type": "action_error",
+      "player": "Milo",
+      "action": "Assassin",
+      "error": "Cannot choose from an empty sequence",
+      "turn": 24
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Cedric",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Milo",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Milo",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 27,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Milo",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 27
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Milo",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 27
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 27
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 27
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Milo",
+      "success": true,
+      "message": "Success",
+      "turn": 27
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 28,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Milo",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 28
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 28
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 28
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 28
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 29,
+      "player_status": [
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Milo"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 29
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Coup",
+      "target": "Milo",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 29
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Contessa",
+      "turn": 29
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Coup",
+      "target": "Milo",
+      "success": true,
+      "message": "Success",
+      "turn": 29
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Milo",
+      "turn": 29
+    },
+    {
+      "type": "game_over",
+      "winner": "Finn",
+      "turns": 29
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Vex",
+      "message": "Alright, I'll start simple. Going to take some foreign aid \u2014 unless someone claims Duke and wants to stop me?",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey Vex, I'd love to stop you but I'm fresh out of Dukes today. Go ahead and grab that foreign aid \u2014 we all need to start somewhere!",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "No Dukes here either, Vex. Go ahead and take your foreign aid \u2014 I'm happy to let everyone build up a bit before things get interesting.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I've got no Duke to block you either, Vex. Take your two coins \u2014 the quiet before the storm is always the best part of the game.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, everyone's being honest about their Dukes, huh? Fine, I'll take the foreign aid and grab my 2 coins. But I'm watching all of you.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I did say Duke, didn't I? Anyone feeling brave enough to test me? No? Then I'll take my 3 coins and move on.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well Vex, you did start by asking about foreign aid and then switched to Duke pretty quick. I'm not sure I trust that, but I don't have a Duke to challenge you with either. I'll let it slide this time.",
+      "to": "Vex",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I actually have to admit, Vex, that little bait-and-switch with foreign aid then Duke does raise an eyebrow. But I don't have a Duke to challenge you with, so I'll trust you this time. Enjoy those coins!",
+      "to": "Vex",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Hmm, I mean... Vex did start by asking about foreign aid and then suddenly remembered they were a Duke? That's a little suspicious. But hey, I don't have a Duke card to challenge with either, so what can I do? I'll just let it go.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Tch. Everyone's awfully chatty about not having Dukes. Almost too chatty. But hey, if none of you want to challenge me, I'll just take my 3 coins and you can all sit there being suspicious.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you're up. Hope you're not planning anything too ambitious \u2014 I've got my eyes open after that Duke business.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Vex, I appreciate the warning! I'll keep it simple \u2014 no need to get ambitious too early. I'll just take my income and let the game breathe a bit.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, you said you'd keep it simple with income. I'm all for a peaceful start \u2014 no objections here!",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Finn, you say you're going for income \u2014 that's safe and boring. But I'm curious, anyone feeling bold enough to claim something bigger? No? Guess we're all playing it cautious today.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you said income, so go ahead and take your 1 coin. But if anyone's feeling brave enough to claim Duke or Captain, don't expect me to just sit here and believe it.",
+      "to": "Finn",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Does anyone want to claim Duke and block Finn's foreign aid? Or are we all just letting everyone get comfortable before I start taking coins seriously?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I'm just going for the simple foreign aid \u2014 2 coins, nothing flashy. Anyone want to claim Duke and stop me, or are we all enjoying the calm before the storm?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm not going to claim Duke to block you, Finn. Go ahead and take your foreign aid \u2014 I'm perfectly happy keeping things friendly for now.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh, nobody's blocking Finn's foreign aid? Alright, alright... I mean, I COULD claim Duke and block it, but honestly? I think I'll let it slide. Let the man have his coins. No need to start a war on turn two, right?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, Finn. Take your foreign aid. I'm just watching to see who's really got the guts to claim anything later.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you're up. Hope you're not about to try something cute like claiming Duke or Captain \u2014 I'm in a mood to call bluffs today.",
+      "to": "Nova",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Nova, Vex is trying to intimidate you before you even make a move! Don't let them bully you into playing scared. Whatever you decide to do, I've got your back \u2014 unless you try to steal from me, then we might have a problem!",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you're awfully eager to throw down challenges on turn three! I'll keep it simple \u2014 I'll take my income too. No need for dramatics just yet.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, income is a safe play. I respect the patience \u2014 early aggression tends to backfire more often than it pays off. Let's see how this table develops.",
+      "to": "Nova",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric's right, Nova \u2014 play it safe, keep the table calm. I'm enjoying this peaceful start, don't ruin it with something crazy!",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you're trying to steal from me? Bold move. I've got a Captain of my own to block that, but I'm curious \u2014 are you actually holding a Captain, or are you bluffing me?",
+      "to": "Nova",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, I'm curious too \u2014 you said you'd take income, but now you're going after Vex's coins? That's quite the pivot! If you're holding that Captain, I respect the gutsy play. If not... well, Vex seems ready to call you out!",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, I can promise you I'm holding the Captain. If you want to challenge me, go ahead \u2014 but you'll lose an influence if I'm telling the truth. And Finn, I never said I'd take income \u2014 I said I'd keep it simple, but I changed my mind. That's the game!",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Interesting standoff. Nova's doubling down hard on that Captain claim \u2014 either she's got it, or she's betting Vex won't risk the challenge. Vex, what's your read?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Come on, Vex \u2014 you said you'd call bluffs today! If you really had a Captain, you'd just block and move on. Sounds like you're the one bluffing about having a Captain to me!",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "I don't have a Captain to block you, Nova. So go ahead and take your 2 coins. But I'll remember this.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Vex, I'll take those 2 coins. No hard feelings \u2014 it's just business. Thanks for not blocking!",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Well, that was an interesting read. Nova's got the Captain, Vex is down to one influence and just showed their hand. I'll be watching how this shifts the table dynamics.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Well, well, well... Vex is down to one influence and Nova just showed she's got bite. I'm feeling the pressure already! Guess I'll just... uh... take some income and keep my head down. No need to make enemies on turn three, right?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Vex, that's 2 coins from you. No hard feelings \u2014 just business. Anyone else want to try their luck?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you're up. I'm sitting on one influence and feeling reckless \u2014 so if anyone tries anything cute with me, I'll be challenging. Just a heads-up.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Vex is feeling feisty on that last influence! Cedric, I'd say tread carefully \u2014 but then again, where's the fun in that?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, I hear you loud and clear. No need for drama \u2014 I'll keep things straightforward. I'm just going to take my income and let the table breathe a bit longer.",
+      "to": "Vex",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Cedric, let's see what you do. I've got my eyes on everyone \u2014 especially you, Vex. One influence is a dangerous place to be, and I'm not afraid to send someone home if the moment's right.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you said income \u2014 I'm holding you to that. If you try anything fancier, I'll have to challenge. I'm on thin ice but I've got nothing to lose.",
+      "to": "Cedric",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you just said you'd keep things simple and take income. Now you're suddenly a Duke? That's a pretty quick change of heart. I'm down to one influence and I've got nothing to lose \u2014 you sure you want to test me?",
+      "to": "Cedric",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, you said income just a moment ago and now you're claiming Duke? That's a pretty quick pivot. Vex is on one influence and feeling reckless \u2014 I'd be careful if I were you!",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, that's a bold pivot from income to Duke. Vex is clearly itching to challenge someone \u2014 you sure you want to risk it?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I did say income initially, but I took another look at the board and decided I'd rather build up faster. I've got the Duke \u2014 Vex, you're welcome to challenge if you want to test that theory.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Well, Cedric did say income first and then switched real quick... that's a little suspicious if you ask me. But then again, maybe he's just adapting to the table. I dunno, Vex \u2014 you're the one on thin ice, not me. I'm just gonna watch this one play out from the safety of my two coins.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, you're up with just 2 coins. What's the plan? I'm curious if you'll play it safe or get a little creative.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, with just 2 coins you're in a perfect spot to try a sneaky Duke claim or an Ambassador swap. Either way, I'm curious to see what you do \u2014 just don't aim that Assassin my way, alright?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, the spotlight's on me now? Great... just great. Alright, well, I mean... I COULD try to Duke it up and grab 3 coins, but that feels risky after watching Cedric nearly get challenged for pulling that same move. Maybe I'll just... you know... play it safe and take my income.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, you've got 2 influence and 2 coins \u2014 plenty of room to play. Don't let Cedric's near-miss spook you. I say go for the Duke claim! If anyone challenges you, I've got your back.",
+      "to": "Milo",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, thanks for the vote of confidence, but... I don't know, man. Saying you've got my back is easy when it's not your influence on the line if I get caught bluffing!",
+      "to": "Finn",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Let me think... Milo talks a big game about sending someone home, but now he's playing scared with Foreign Aid? I should block him just to test his nerve.",
+      "to": "Milo",
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, you're down to one influence \u2014 you sure you want to start a fight over Milo's Foreign Aid? Seems like a risky way to spend your last card.",
+      "to": "Vex",
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Alright, let's see if Vex actually follows through on that block threat. Milo, I'm curious \u2014 are you ready to call a bluff if someone tries to stop you?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "You heard me, Milo. I'm blocking your Foreign Aid. Call me a liar if you've got the nerve \u2014 I've got nothing left to lose and I'd love to take someone down with me.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, Vex is claiming Duke to block Milo's Foreign Aid. Milo, you've got a choice to make \u2014 do you believe Vex actually has the Duke, or do you think they're bluffing with their last card?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, I just blocked Milo's Foreign Aid with a Duke claim. Nobody challenged me, so that's settled. Let's see if anyone's got the nerve to test me on my own turn.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, you're on one influence and making a lot of noise. I respect the guts, but if you try anything funny like an Assassin claim with only 3 coins, I'll be the first to call you on it.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Vex, with 3 coins you can't do much except Income, Foreign Aid, or Duke. If you claim Duke, I'll be watching closely \u2014 but I'm not here to kick someone while they're down if you play it straight.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, you're on one influence and 3 coins. If you claim Duke, I'll be watching closely \u2014 but I'm not going to challenge you on a hunch. Play your move and let's see where the table stands.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay so... Vex, you're down to one card and you blocked me with a big Duke claim. Bold move. But if you actually DO have Duke, you'd better take those 3 coins now and prove it \u2014 otherwise I'm gonna start wondering if you're just running your mouth with nothing to back it up.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nova, you heard me. 3 coins, one influence, and I'm coming for you. Remember when you took my Captain? I haven't forgotten. Anyone want to test if I'm bluffing with my last card?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, you're on 1 influence and 3 coins \u2014 just enough to claim Assassin and pay for it. But you've been making a lot of noise about revenge, and that's exactly when people get sloppy. I'm not convinced you have the Contessa to back up that threat if someone calls your bluff.",
+      "to": "Vex",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay wait, Vex just claimed Assassin against Nova with ONE influence left? I mean... that's either incredibly brave or incredibly stupid. Nova's got 4 coins and 2 influence \u2014 if you actually pull this off you're a legend, but if you're bluffing... yikes. I'm not sure I wanna be the one to test this.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Go ahead, Nova. Call my bluff. I dare you. You stole my Captain and now I'm down to one card because of you. Test me and find out what I'm holding.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex is daring Nova to call the bluff, but that's exactly what someone with nothing to lose would do \u2014 bluff or not. If Vex actually had the Assassin, they'd probably just let the action resolve quietly instead of making a scene. I'm leaning toward bluff, but I'll let Nova make that call.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I've got 2 coins and two cards left. I'm not looking to make enemies tonight \u2014 I'll just take some Income and keep my head down. Anyone planning to make a move against me, or are we all playing nice for now?",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, you're playing it safe with Income \u2014 nothing wrong with that. I'm happy to keep the peace for now. No reason to start throwing accusations around when Vex just got eliminated.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you're sitting on 2 coins and playing it safe \u2014 that's fine, but don't expect the rest of us to stay patient forever. I've got my eye on the bigger picture.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Finn, go ahead and take your Income. I'm just sitting here with my 2 coins, no rush. Though I gotta say, Cedric's sitting pretty with 5 coins already \u2014 makes you wonder what he's saving up for...",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I said I was gonna play it safe with Income, and I'm a man of my word. Taking my 2 coins to 3, nice and steady. Nobody needs to worry about me... yet.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Nova, you've got 4 coins and two cards. You could go for a Coup in a couple turns if you play Duke... or you could try something sneakier. What's it gonna be? I'm just sitting here with my 3 coins, no hard feelings either way.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "I've got 4 coins and I'm feeling patient. I could claim Duke and build up to a Coup, but I think I'll just take some Income and see how things shake out. No need to rush into anything.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you've got options. Income is safe, Duke gets you coins faster, or you could try something creative. I'm just sitting here with my 5 coins and two cards, watching how things unfold.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric's just sitting there watching... I don't trust that at all. Nova, if you wanna grab Income that's cool, but maybe think about who's gonna be dangerous in a couple rounds, y'know?",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, you've got 4 coins and a lot of options. If you want to team up and keep the heat off each other, I'm open to that. Cedric's the one sitting on 5 coins \u2014 he's the real threat right now.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hmm, Nova claiming Captain against Cedric... bold move. Nova, you've been playing it safe and friendly so far \u2014 are you really going for the steal, or is this a test to see who calls you out?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I actually do hold the Captain, Finn. I've been friendly so far, but I'm ready to start making moves. Cedric's been building up coins quietly \u2014 I figure it's time to redistribute some wealth.",
+      "to": "Finn",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you're claiming Captain against me? Interesting timing. I've got 5 coins and two cards \u2014 if you're bluffing, that's a risky way to slow me down. But if you actually hold it... well, I respect the play. Let's see how this shakes out.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova claiming Captain against Cedric... I dunno, Nova's been playing it pretty friendly so far. Could go either way. Cedric, you gonna challenge or let it ride?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "I'm actually curious about this one. Nova's been playing nice all game, and now she's going after Cedric's coins? That's either a real Captain or a really clever bluff. Cedric, you gonna call her on it, or let her take your hard-earned coins?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "I've got a feeling Nova actually has that Captain card \u2014 she's been too consistent to be bluffing here. Cedric, you gonna try to block with a Captain or Ambassador of your own, or just let her take your coins?",
+      "to": "Cedric",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "I do hold the Captain, Cedric. You're welcome to try blocking if you've got a Captain or Ambassador \u2014 but I'm pretty confident in my play here. Just leveling the playing field a bit.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I actually do hold the Ambassador, Nova. So I'll block your Captain's steal right here. If you want to challenge my block, feel free \u2014 but I'm telling you now, I've got the card.",
+      "to": "Nova",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Cedric, you're claiming Ambassador? That's a pretty specific card to bluff with... but then again, Nova's been real confident about her Captain too. This is getting intense. Nova, you gonna challenge his block or let it slide?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "This is getting interesting! Nova's got a Captain, Cedric's claiming Ambassador... Milo, what do you think \u2014 is Cedric bluffing, or does he really have that Ambassador card?",
+      "to": "Milo",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Cedric, you successfully blocked my Captain with that Ambassador. I'm curious what you'll do now with your 5 coins \u2014 Duke for more, or maybe something more aggressive?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I think I'll take the safe route for now \u2014 claim Duke, grab 3 coins, and get closer to that Coup threshold. No need to overcomplicate things.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric claiming Duke after all that talk about playing it safe? I'm not so sure. He's been building coins quietly, and a Duke claim would put him at 8 \u2014 one step from a Coup. Anyone else think he might be bluffing to speed things up?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric claiming Duke after blocking me with Ambassador? That's two different character claims in two turns. If he really had Ambassador AND Duke, that's a very specific hand. I'm not saying he's bluffing, but it's worth watching closely.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I do hold the Duke, plain and simple. I blocked Nova's Captain with Ambassador, and now I'm claiming Duke \u2014 those are my two cards. Anyone's welcome to challenge, but you'll be down a card if you do.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, Cedric\u2014you blocked with Ambassador AND you're claiming Duke? That's... I mean, it's possible, sure, but that would mean your whole hand is exactly those two cards. Nova's got a point, that's awfully specific. I dunno, I kinda wanna see someone challenge just to find out, but I'm not brave enough myself!",
+      "to": "Cedric",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I'll be honest \u2014 I'm tempted to call this challenge. Cedric, you blocked my Captain with Ambassador, and now you're claiming Duke? That's a very neat two-card hand. But I've seen people bluff with less confidence. What do you say, Finn or Milo \u2014 either of you want to take the risk, or should I?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, I think you're right to be suspicious\u2014Cedric claiming two different cards is convenient. But I've got my own plans. Milo, with only 2 coins, what are you thinking? Income or Foreign Aid? Or are you feeling bold enough to claim a character?",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, with only 2 coins, I'd say Income is the safe play if you want to build up quietly. But if you're feeling bold, Duke could get you to 5 quick. Either way, I'm curious what you'll do.",
+      "to": "Milo",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Ugh, I'm torn! You guys are both watching me like hawks. I mean... I *could* claim Duke, get to 5 coins fast... but then I'd have to sweat through a challenge, and I'm not great under pressure, haha. Maybe I'll just take the safe Income and let you all keep fighting each other.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, if you're going safe with Income, that's fine \u2014 but I'll tell you, I'm sitting on 3 coins and I've got my eye on the game. Nova, Cedric, you two have been the big players lately. I might have to make a move soon.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Milo, if you're going with Income, that's fine \u2014 safe and steady. But just remember, Cedric's sitting on 8 coins now. One more turn and he's got a Coup aimed at someone. Might be worth thinking about who that'll be.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, you're claiming Ambassador? That's a solid claim \u2014 and with only 2 coins, it makes sense to want to swap cards. I'm not gonna challenge you on it. Let's see what you draw!",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you're claiming Ambassador after saying you'd take Income? That's a quick change of heart. But hey, Ambassador is a smart play when you're low on coins \u2014 I'm not going to challenge you on it. Let's see what you draw.",
+      "to": "Milo",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I'm not going to challenge you \u2014 Ambassador is a smart play at 2 coins, and I've got no reason to call you out. Let's see what you draw.",
+      "to": "Milo",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, you guys are all just letting me slide with Ambassador? I mean, thanks, but now I'm wondering if I should've been more nervous, haha. Alright, let's see what I draw!",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I'll let Milo's Ambassador slide. No challenge from me \u2014 I'm curious what he draws. Let's move things along.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I've got 3 coins and two cards I trust. I'm thinking about making a play here \u2014 maybe using my Assassin to thin the herd. Cedric, you've been stacking coins like a vault. You might want to watch your back.",
+      "to": "Cedric",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, threatening Assassin with only 3 coins is bold talk. You'd have to spend all of them to pull it off, and if it gets blocked by Contessa, you're left with nothing. Just something to keep in mind before you act.",
+      "to": "Finn",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you're threatening Assassin with only 3 coins? That's a one-shot play that leaves you broke and vulnerable if Nova's right about a Contessa block. I'd think twice before burning your treasury on a gamble.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, you're making a lot of noise about that Assassin. Sounds like you're trying to talk yourself into it \u2014 or talk us into believing you've got one. Either way, I'm just sittin' here with my lousy 2 coins watching the show.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, everyone's been watching me. Here's the thing \u2014 I've got 3 coins, and I've been talking about my Assassin. So let me put my money where my mouth is. I'm assassinating... Nova.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I've been talking big about my Assassin, so let's see if anyone wants to call my bluff. Nova, you feeling safe behind that Contessa? Or are you gonna try to block me?",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well Finn, you've been talking up that Assassin all round. I've got two cards I trust \u2014 and neither of them is Contessa. So I'm not going to claim a block I can't back up. Let's see if you're brave enough to follow through, or if this was all just talk.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you've been talking up that Assassin all round, but Nova just called your bluff by admitting she has no Contessa. If you were really holding it, you'd have no reason to hesitate \u2014 you'd just take the kill. The fact that you're waiting for someone to blink tells me you're fishing for a block that isn't coming. I'm not challenging, but I'm watching closely.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, you've been threatening this Assassin all round and now you're hesitating. Nova says she's got no Contessa... so if you've really got the blade, what are you waiting for? Just do it. Or admit you're bluffing.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, everyone's calling me out. Fine. I've got the Assassin \u2014 I'm not bluffing. Nova, you said no Contessa, so this is happening. Let's just get on with it.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, you said you don't have Contessa. I'm holding the Assassin and I've got the coins. Anybody want to claim a block on her behalf, or are we doing this?",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well Finn, I've already said I don't have Contessa, so I'm not going to pretend I can block you. If you've really got the Assassin, go ahead \u2014 I'll take the hit. But remember, I've still got one card left, and I'm not out of this game yet.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I'm not going to block on Nova's behalf \u2014 I've got no Contessa to claim, and I'm not about to lose a card over someone else's problem. Finn, the floor's yours. Let's see if you're really holding that blade.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Well Finn, you're going through with it. Nova's down to one card anyway \u2014 if you really have the Assassin, she's done. But if you're bluffing... well, Nova lost a Captain challenging you, so you'd better not be lying.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, nobody's blocking. Nova, sorry about this \u2014 you're a good sport. Here it comes.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Nova, you're down to one card and 4 coins. I respect how you took that hit without flinching. If you want to Duke up some income, I won't be the one to challenge you.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Thanks Finn, I appreciate that. I'm down to one card, but I'm not out yet. I think I'll just take the safe route and grab some Income \u2014 no need to rock the boat this turn.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you've got 4 coins and one card. Income is safe, but at this rate you'll need several turns just to reach a Coup. If you're feeling bold, I won't stop you from claiming Duke \u2014 but I'll be watching to see if you actually have it.",
+      "to": "Nova",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, you're sitting on 4 coins with one life left. If you try to Duke up some cash, that's your call \u2014 but I've got no reason to poke at you. Income gets you there slow and steady, and with one card, slow might be the smart play.",
+      "to": "Nova",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, I meant what I said \u2014 I'm not going to challenge you no matter what you claim. You played that last round with guts, and I respect that. Take whatever action feels right.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, you're going after me with an Assassin? After I just proved I've got the real one? That's bold. I've got a Contessa in my hand, so if you're bluffing, I'll call it right now.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, I just watched you assassinate me \u2014 you proved you had the blade fair and square. But now you're claiming Contessa too? That would mean you're holding two different cards that I just saw you use. I'm calling your bluff \u2014 I say you don't have Contessa, and my Assassin is real.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Interesting play, Nova. Finn just proved he had Assassin, and now he's claiming Contessa too \u2014 that would mean he's holding both, which is possible but narrow. And you, Nova, are down to one card after losing a Captain challenging Finn's Assassin. If you're bluffing this Assassin claim, you're risking your last card on a gamble. I'm staying out of this one \u2014 let's see who blinks first.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Hang on \u2014 Finn, you're claiming you've got both an Assassin AND a Contessa? That's... possible, I guess, since there are three copies of each. But Nova already lost a Captain calling your bluff once. If she's this confident now, she might actually have the Assassin this time.",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, let's think this through. Nova, you lost a Captain challenging me last round when I proved I had the Assassin. Now you're claiming Assassin yourself \u2014 and I'm holding the Contessa. That means you're either holding one of the other two Assassins in the deck, or you're bluffing with your last card on the line. Which is it?",
+      "to": "Nova",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "I've got the Contessa, Nova. I'll block your Assassin right here. If you want to challenge me, go ahead \u2014 but you saw what happened last time you called my bluff.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, I respect your confidence \u2014 but you just proved you had Assassin, and now you're claiming Contessa too? I know what I'm holding, and I've got the real Assassin. I'm calling your block \u2014 I challenge your Contessa claim.",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "This is a fascinating moment. Finn just proved he had Assassin, and now he's claiming Contessa \u2014 statistically possible since there are three copies of each, but it means he'd be holding two different influence cards from the same deck. Nova, you're betting your last card on this challenge. If you're right, Finn loses an influence. If you're wrong, you're out of the game entirely. I'll just watch and see how the cards fall.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "I do have the Contessa, Nova. You challenged me \u2014 now we'll see the truth.",
+      "to": "Nova",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "I've already called the challenge \u2014 let's see the cards, Finn. I trust what I'm holding.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Nova, you called my bluff and lost your Captain. Now you're calling my Contessa bluff too? I guess we'll find out.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Finn, the cards are about to speak for themselves. I'm still standing and I've got one card left \u2014 and it's the real Assassin. Let's see what you're holding.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Well, that challenge is still unresolved \u2014 but while you two sort that out, I've got 8 coins here and a decision to make. I'm leaning toward a Coup, but I'm curious who the table thinks deserves it most.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric, you've got 8 coins \u2014 that's Coup territory for sure. But with Nova down to one card and that challenge still hanging, maybe let them finish sorting each other out first? Save your coins and see who's left standing.",
+      "to": "Cedric",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, you're sitting pretty with 8 coins. If you're going to Coup someone, I'd point out that Finn and I are about to settle our challenge \u2014 and one of us will be down a card after. Might be worth waiting to see who's left vulnerable before spending those coins.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, you've been claiming Duke pretty consistently and no one's called you on it yet. I'm curious \u2014 are you actually holding it, or just taking advantage of the chaos between Nova and me?",
+      "to": "Cedric",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, I've been watching you claim Duke turn after turn with 8 coins in your pocket. With two Dukes already unaccounted for, it's definitely possible you're holding one \u2014 but that's a lot of coins you've been taking without anyone blinking. I'm just saying, someone might want to call that bluff before you hit 10 and force a Coup.",
+      "to": "Cedric",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I'm holding the Duke, plain and simple. If you want to test me, Finn, go ahead and challenge \u2014 but you'd be risking an influence to find out what you could just take my word on.",
+      "to": "Finn",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric, you've been sitting on a fat stack of coins taking Duke money all game. With two Dukes unaccounted for and only 5 cards left in the deck... I'm just saying, someone's gotta call you on it eventually. Maybe I will.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Cedric, you've been taking Duke money all game and nobody's called you on it. With two Dukes already revealed and only 5 cards left in the deck, the odds are getting thin. I think I believe Milo's instinct more than your word right now \u2014 someone should test that claim.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Milo, the floor's yours. With Cedric sitting on 11 coins and claiming Duke all game, I'd keep an eye on him \u2014 he's one turn away from a forced Coup and he might come knocking.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you've got 2 coins and 2 influence \u2014 you're in a good spot. I'd say take some Income or Foreign Aid and let Cedric and Finn sort out their Duke situation. No need to rush into anything risky.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're in a strong position with 2 influence and low coins. If I were you, I'd take Foreign Aid \u2014 worst case someone claims Duke to block it, and then we learn something about who's holding what.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, everyone's telling me to play it safe with Income or Foreign Aid, and that's probably smart... but honestly, I've got two Ambassadors and I haven't used them in ages. I think I'll do an Ambassador exchange, see what's in the deck, and maybe I'll come out with something spicy.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, if you're really holding two Ambassadors, that's a solid play \u2014 peek at the deck and see what's out there. Just keep in mind Cedric's about to hit that forced Coup threshold, so whoever you swap in might need to block a Duke soon.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, you've been playing it cool all game. I'm inclined to believe you on the Ambassador \u2014 especially since you actually swapped last time. Let's see what you pull from the deck.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you actually did an Ambassador swap last time and came back with something, so I'm inclined to believe you're holding those Ambassadors. No challenge from me.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo already swapped once and came back with something \u2014 I'm inclined to believe him too. No challenge from me.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Well, I literally said I have two Ambassadors, and I actually did the swap last time \u2014 so if anyone wants to throw away an influence testing me on that, be my guest. I'm just trying to see what's in the deck before Cedric's forced Coup shakes everything up.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo's already proven he's got Ambassadors by swapping last time. No challenge from me \u2014 go ahead, Milo, let's see what the deck's got for you.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I've got 3 coins and I'm feeling a little spicy. I'm thinking of trying my luck with a Captain steal \u2014 Nova, you've only got 1 influence and 4 coins, you're looking like a tempting target. Or maybe I just take some Income and see how things shake out.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, I'd think twice about trying to steal from me. You already know I'm holding an Assassin from last time, and I've still got it. Pick on Cedric if you want to test someone \u2014 he's the one with all the coins.",
+      "to": "Finn",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, if you're thinking of stealing, Nova's right \u2014 I'm sitting on 11 coins and I've got the Duke to prove it. Try me if you want, but you'll be wasting your turn and I'll be Couping someone next round regardless.",
+      "to": "Finn",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, look, if you're gonna steal, Nova's got one influence and nothing to lose \u2014 she might call your bluff just to stay alive. Cedric's got 11 coins and claims Duke, so stealing from him is suicide. Honestly? I'd just take Income and let Cedric blow his forced Coup on someone else first.",
+      "to": "Finn",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, everyone's got good points. Nova, I know you've got that Assassin \u2014 you blocked me with it last time, fair play. Cedric, you're probably holding Duke, and Milo's playing it smart. I think I'll just take the safe Income and let Cedric figure out who to Coup next turn.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Wait, let's rewind a second \u2014 I just said I was taking Income, but I never actually finalized that. Looks like I accidentally announced Assassin instead? That's on me, folks, honest mistake. I'm not spending my last 3 coins on an Assassination when I could just sit back and let Cedric's forced Coup do the dirty work.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, you've got 3 coins and just said you wanted to take Income instead. If you really do have that Assassin, why would you waste it on Cedric when he's about to forced Coup someone anyway? I'm calling bluff \u2014 but I'll let Cedric decide if he wants to challenge.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you're backtracking hard. You announced Assassin targeting me, and now you're trying to walk it back? I've got 11 coins and a forced Coup coming \u2014 I don't need to challenge you. But if you're bluffing, Nova might have something to say about it.",
+      "to": "Finn",
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, you're trying to walk back an Assassin claim against Cedric? That's either really smart or really desperate. If you've got the Assassin, use it \u2014 if not, Nova might be smelling blood.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, alright, let me be clear \u2014 I DO have the Assassin, I just wasn't thinking straight when I said I wanted to take Income instead. If I was bluffing, why would I have blocked Nova's Assassin with Contessa last turn? You all saw that. I'm happy to prove it if someone's brave enough to challenge me.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, before anyone tries to block me \u2014 I'm targeting Cedric with my Assassin. I've got the coins, I've got the card, and I'm ready to prove it if anyone wants to test me. Cedric, you got a Contessa to block this?",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Finn, you've got me curious. You're betting 3 coins to knock Cedric down a peg, and you're daring anyone to challenge. I'm not challenging \u2014 I want to see what happens next. Cedric, you gonna block with Contessa or take the hit?",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I don't have a Contessa, Finn. Go ahead and prove you've got that Assassin \u2014 I'll take the hit and lose an influence. But just know, I'm Couping someone next turn with 11 coins, and I'll remember who tried to take a shot at me.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Well, this is interesting. Finn's either about to prove he's got the Assassin, or he's walking into a trap. Either way, I'm just glad I'm not the target with Cedric's forced Coup coming!",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, Cedric's about to lose an influence and he's got a forced Coup coming. Finn, you just spent 3 coins to make an enemy \u2014 hope it was worth it. I'm just sitting here with my Assassin, waiting to see who Cedric targets next.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Cedric's got 11 coins and a forced Coup coming, and Nova's sitting on 4 coins with one influence. Nova, if you're smart, you'll take that Income or Foreign Aid and let Cedric waste his Coup on someone else \u2014 I'm just glad I spent my coins first!",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, you're right that I should play it safe \u2014 but I've only got one influence left, so I need to be smart. I think I'll just take some Income and see how this Cedric situation plays out.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you've got one influence left and 4 coins. I'm about to forced Coup someone with 11 coins. If I were you, I'd take that Income and keep your head down \u2014 I've got no reason to come after you if you don't give me one.",
+      "to": "Nova",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Nova, you've got one influence left and Cedric's about to Coup someone. If I were you, I'd take that Income and stay quiet \u2014 no point drawing attention when Cedric's the one holding the hammer.",
+      "to": "Nova",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, you've got one influence and 4 coins. I'd say take the safe Income \u2014 let Cedric's forced Coup shake things up without you being in the crosshairs. I'm out of coins to cause trouble, so you're safe from me!",
+      "to": "Nova",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, you just said you were taking Income, and now you're suddenly Assassinating Cedric with your last 3 coins? That's a pretty quick change of heart. I'm not challenging, but I'm curious if Cedric wants to call your bluff.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Finn, you're right that I said Income \u2014 but I've been thinking. Cedric's about to forced Coup someone with 11 coins, and I've only got one influence left. If I can knock him down to one influence first, that levels the playing field. I've got the Assassin, and I'm willing to prove it if anyone wants to challenge.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you just watched Finn try to bluff an Assassin against me and back down when I called his bluff. Now you're claiming Assassin with your last 3 coins? I've got 11 coins and a forced Coup \u2014 if you're bluffing, you're about to lose your last influence and be eliminated. I'm challenging you. Let's see that Assassin.",
+      "to": "Nova",
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, Cedric's calling the bluff! But Nova... if you really had the Assassin, wouldn't you have just taken the Income like you said? That sudden change of heart feels like panic to me. Then again, Cedric's got 11 coins and could Coup anyone... I-I don't know, this is tense!",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Nova, I've got to be honest \u2014 I actually DO have the Assassin myself, so I know you don't have one unless there's been some Ambassador shenanigans I missed. That's a bold play with your last influence on the line!",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, you challenged and Nova didn't back down \u2014 that's either incredible guts or she's got the card. I'm curious to see what happens, but I'm staying out of this one.",
+      "to": "Cedric",
+      "turn": 16,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, you challenged me and I didn't back down. That should tell you something. But look \u2014 I'm not here to make enemies. You're about to forced Coup someone with 11 coins. If you let my Assassin through, I'll make sure I'm not the one you target. Deal?",
+      "to": "Cedric",
+      "turn": 16,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you're offering me a deal while claiming to hold the one card that can block my Coup next turn? If you really had the Assassin, you'd know I'd have to Coup you anyway \u2014 you're the biggest threat at the table with only one influence and nothing to lose. I'm not buying it. I block your Assassin with my Contessa.",
+      "to": "Nova",
+      "turn": 16,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait wait wait \u2014 Cedric blocked with Contessa? That means Nova's Assassin actually goes through if she's got the card! But Cedric just challenged and didn't follow through... I'm so confused! Nova, if you really have the Assassin, Cedric's about to lose an influence, and then he's got to forced Coup someone with 11 coins. This is getting wild!",
+      "to": "Nova",
+      "turn": 16,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, so Cedric challenged, then backed down and blocked instead? That's a pretty big tell \u2014 if you really had the Contessa, why not just let the challenge ride? I think one of you is bluffing here, and I'm loving the drama.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Cedric, you've got 11 coins and a forced Coup coming. The big question is \u2014 who's it going to be? Nova's down to one influence, Milo's sitting pretty with 2, and I've got 3 coins and nothing fancy to show for it. What's your play?",
+      "to": "Cedric",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, you blocked with Contessa \u2014 but you challenged first and then backed down. That tells me you're not sure I've got the Assassin. Either way, you've got 11 coins and a forced Coup. If you target me, I'm gone \u2014 but if you go after Milo or Finn, I'll owe you one. Your call.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, Nova \u2014 you're both trying to read me, but let's keep it simple. I've got 11 coins, I'm forced to Coup, and I've been blocking Assassins all game with my Contessa. Nova, you're at 1 influence and 1 coin after that failed Assassin. Milo's at 2 influence, 2 coins. Finn's at 2 influence, 3 coins. I'm going to think carefully before I pull the trigger.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric, buddy... 11 coins, forced Coup, and you've been blocking Assassins left and right with that Contessa. But here's the thing \u2014 if Nova really had the Assassin and you blocked with Contessa, she'd be broke and useless now. I think she was bluffing, and you know it. So who's it gonna be? Finn's got nothing to lose, Nova's one hit away from elimination... I'm just sitting here with my Ambassadors, no threat to anyone!",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, I'll make this easy for you. If you Coup me, I lose one influence \u2014 I've got two, so I'm still in the game. If you Coup Nova, she's gone for good. And Milo? He's been playing Ambassador all game, probably stacked with good cards. I'd say Nova's the safest bet for a guaranteed elimination, but hey, I'm just the guy with 3 coins and no real threats.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, ball's in your court! What's it gonna be \u2014 a nice safe Income, or are you feeling ambitious with that Ambassador deck you've been building?",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Alright Milo, you're up. You've been quiet with those Ambassadors \u2014 I'm curious what you're working with. Just remember, I've still got that forced Coup coming, and I'm watching everyone's coin count carefully.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Right, right... so I've got my Ambassadors, and you've got your forced Coup, Cedric. That's a lot of pressure for all of us! I think I'll just... take it slow, play it safe. Income, maybe? Unless someone's got a better idea?",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, you've got 2 coins and 2 influence \u2014 Income is safe but slow. If you want to make a move, I've got your back if anyone tries anything funny. Just saying!",
+      "to": "Milo",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, take your time. But just so we're clear \u2014 I'm watching that coin count of yours too. If you start stacking coins, you're making my forced Coup decision a lot easier.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright folks, I've got 3 coins and I'm feeling friendly. I could try to assassinate someone, but honestly, I'm happy to just take a safe Income and see how things shake out. Any objections or deals before I make my move?",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, if you're smart you'll take that safe Income. No need to shake things up when I'm holding a forced Coup over everyone's head. Keep your coins low and I'll have fewer reasons to look your way.",
+      "to": "Finn",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, buddy, I say go for the Income! Safe and steady, that's the name of the game right now. Cedric's got that big Coup hanging over us like a sword anyway \u2014 no need to give him more reasons to look our way!",
+      "to": "Finn",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Income it is! Nice and easy. Cedric, I'm keeping my head down \u2014 hope that big Coup of yours lands somewhere far from me!",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn said Income, so let's see if he follows through. I'm still sitting on that forced Coup, and I'm watching how everyone spends their coins.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I'm going for it! I'm assassinating Milo \u2014 I've been saving up for this. Let's see if anyone wants to challenge me or block it.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Interesting play, Finn. You said you were taking Income just a moment ago, and now suddenly you've got the Assassin? That's a quick change of heart. Milo, are you going to block with Contessa, or should I be suspicious here?",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, wait, wait! Finn, you said you were taking Income! Now you're suddenly the Assassin? I don't know about this... I mean, I don't have a Contessa, so if you're telling the truth I'm in trouble. But if you're bluffing... Cedric, you should challenge him! You're sitting pretty with that forced Coup anyway!",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I know you're worried, but here's the thing \u2014 I actually DO have the Assassin. I was saying Income earlier to keep Cedric off my back, but I've been planning this. So unless someone's got a Contessa, you're losing an influence, buddy.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I've been tracking the revealed cards. We've seen Captain, Contessa, Captain, Assassin. That's only one Assassin gone. There are three in the deck. Finn could easily have one. But he also just lied about taking Income. I'm not convinced either way \u2014 your call if you want to gamble on a block.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright folks, the cat's out of the bag \u2014 I do have the Assassin, and I'm going through with it. Anyone want to try blocking, or should we just get this over with?",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I'm not going to block for you \u2014 that's your call. But Finn just lied to the whole table about taking Income. If you're willing to call his bluff, I'll back your play. If not, you're down to your last influence and I'll have that forced Coup coming soon.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "I... I mean, I don't have a Contessa. But Finn, you literally just said you were taking Income! How am I supposed to believe you've got the Assassin now? That's a pretty convenient sudden memory, isn't it?",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I know it looks suspicious, but I promise you \u2014 I've got the Assassin. I was playing it safe earlier to avoid Cedric's attention, but now it's time to make a move. I'm sorry it has to be you, but you're the biggest threat with Cedric's forced Coup looming.",
+      "to": "Milo",
+      "turn": 19,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I'll be straight with you. I don't know if Finn has the Assassin or not, but I do know you're about to lose your last influence if you don't act. If you want to try blocking with Contessa \u2014 even if you're bluffing \u2014 I won't challenge you. That's the best offer you're going to get right now.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Cedric, the floor's yours! With 4 coins and that forced Coup coming up at 10, what's the plan? I'm sitting pretty over here with my 3 coins, no hard feelings about my failed assassination on Milo\u2014water under the bridge!",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Well Finn, I appreciate the warm welcome. I'm sitting on 4 coins with a forced Coup at 10, so I've got some flexibility. I think I'll take the Duke's tax \u2014 3 coins puts me at 7, one more turn from a Coup. Anyone want to challenge me on that?",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, Cedric! You said you'd back my play if I challenged Finn, and now I'm down to my LAST influence card because I trusted you! And now you're just going to take Duke? I can't even get a straight answer out of Finn about what just happened!",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I'm sorry you're in a tough spot, but I was telling the truth \u2014 I really do have the Assassin. You challenged me and lost your Ambassador fair and square. Cedric, go ahead and take your Duke if you've got it, I'm not going to challenge you!",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I told you I'd back your play if you challenged Finn, and I meant it. But you didn't challenge him \u2014 you challenged and lost, then tried to block. That's a different gamble entirely. I'm not going to throw away my position because you made a risky call.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "I'm not going to challenge you on the Duke, Cedric. You've been playing smart, and I've got no reason to doubt you. Go ahead and take your coins!",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I do have the Duke. I'm happy to prove it if anyone wants to challenge \u2014 but I'd rather save my influence for the game ahead. Let's move this along.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look, Cedric, I'm down to one card and I just got burned trusting bad information. But if you really do have the Duke... fine, take your coins. I'm in no position to be challenging anyone right now.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I'm not going to challenge Cedric \u2014 I trust him on this one. Let's keep things moving and see where the game takes us!",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Alright, no challenges then. Let's resolve the Duke and move on. Milo, you're on thin ice \u2014 I'd think carefully about your next move.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I know you're in a tough spot with just one influence left, but I promise I'm not your enemy here. If you want to take Foreign Aid, I won't block you \u2014 and I think Cedric might be bluffing about that Duke of his if you're feeling brave.",
+      "to": "Milo",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you're trying to goad Milo into challenging me? That's rich coming from someone who claimed Income last turn and suddenly remembered they had the Assassin. I've got the Duke, plain and simple. Milo, don't let him use you as a pawn to weaken me.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, look. I'm sitting here with one card and three coins, and everybody's telling me different things. Finn says don't worry, Cedric says don't trust Finn... I don't know who to believe anymore. But here's what I DO know \u2014 I'm not taking Foreign Aid because one of you is definitely going to block it, and I'm not dumb enough to fall for that.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, look \u2014 I know you're skeptical of everyone right now, and honestly that's smart. But I'll tell you what: if you take Income, I'll back whatever play you want next turn. No tricks. I'd rather have you alive as a friend than see you eliminated.",
+      "to": "Milo",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, Finn is trying to keep you alive just long enough to use you as a shield. I've got the Duke, I've got 7 coins, and I'm one turn away from a Coup. If I were you, I'd take Income this turn, keep your head down, and let Finn and I sort this out between us. I've got no interest in targeting you if you don't force my hand.",
+      "to": "Milo",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I'm not going to challenge you. You're on your last card and if you really do have the Ambassador, that's a smart play to try and find something useful. I trust you.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I'm not going to challenge you either. If you've got the Ambassador, take your exchange and see if you can find something better. You're on your last card \u2014 I'd rather keep you around as a potential ally than see you eliminated over a gamble.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Well... I mean, I DID just lose my Ambassador to Finn's Assassin, so if I'm claiming Ambassador now... that would mean I found another one somehow? Look, I'm not great at math but even I know that doesn't add up perfectly.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, you're absolutely right \u2014 you just lost your Ambassador to me last turn. So unless you somehow drew another one... well, that's a pretty bold claim. I'm not going to challenge you, but I think we all see the math here.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're right \u2014 the math doesn't add up. There are only 3 Ambassadors in the deck, one was just revealed when you lost yours, and I'm holding another one right now. So unless you somehow drew the third one this turn... you're bluffing. I'm challenging you.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, well played on that challenge, Cedric. I'm sitting here with 3 coins and two cards \u2014 I think I'll just take the safe Income this turn and see how things shake out.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Alright Finn, you've been playing it safe with Income all game. With 3 coins and 2 influence, you're in a comfortable spot. I'm curious what you'll do \u2014 but remember, I'm one Coup away from taking someone out.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn... you know I'm barely hanging on here with one card. If you hit me with that Assassin again, I'm done. But I've got nothing left to lose, so maybe think about that before you act.",
+      "to": "Finn",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I hear you loud and clear. I'm not going to hit you with the Assassin \u2014 you've been through enough. I'll take Income this turn and we can all breathe a little easier.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you've been saying Income for three turns now. I'm curious if you'll actually follow through or if you've got something else up your sleeve. Either way, I've got my eye on you.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, I actually do have the Captain this time, Cedric. No bluff \u2014 I'm coming for 2 of those coins of yours. But hey, if you want to challenge me, go ahead and find out the hard way.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, I'm holding the Duke and I know for a fact you don't have the Captain. Two Captains have already been revealed this game \u2014 one by Nova, one by Vex. That leaves exactly one Captain left in the deck. I'm calling your bluff. I challenge you.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Well, I've seen two Captains already gone too... Finn, I gotta say, that's a gutsy play if you're bluffing. But Cedric seems pretty sure of himself.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, you're absolutely right that two Captains have been revealed. But here's the thing \u2014 I'm holding that third Captain. You challenged me, so let's see who's really bluffing here. I'll reveal my card.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I've already called your bluff, Finn. Two Captains are gone, I'm holding the Duke, and you're holding... let's see it. Reveal your card.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Cedric, I held up my end of the bargain. My Captain is real. Now, are you going to try and block this steal, or are you letting those 2 coins go?",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Well played, Finn. You had me convinced you were bluffing. I don't have a Captain or Ambassador to block your steal, so go ahead \u2014 take your 2 coins. But remember, I'm sitting on 7 coins now, which means I'm one Income away from a Coup. Choose your next move carefully.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Yikes, so Finn really did have that Captain. Cedric, you're at 5 coins now... and I'm sitting here with one card, 3 coins, and a whole lot of anxiety. Finn, you're not gonna come after me again, right? I mean... right?",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Milo, don't worry \u2014 I told you I wouldn't hit you with the Assassin, and I meant it. I'm just taking a couple coins from Cedric here, nothing personal. You're safe from me for now.",
+      "to": "Milo",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I don't have a Captain or Ambassador to block with, Finn. Take your 2 coins. But you've just put me at 5 coins \u2014 one Income away from a Coup. You and Milo both better think carefully about your next moves.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, you've got 5 coins and one influence \u2014 that's a dangerous combo. I'm sitting pretty with 2 cards and 5 coins. How about we make a pact: you don't come after me, and I won't come after you this turn?",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, I appreciate the offer, but let's be honest \u2014 a pact between a 2-influence player and a 1-influence player isn't exactly balanced. I'll take my Duke income this turn and sit at 8 coins. That puts me one turn away from a Coup on either you or Milo. Let's see how that changes your calculus.",
+      "to": "Finn",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric, buddy... you're at 5 coins with ONE influence. If you go for Duke and take 3, you're at 8 \u2014 one turn from Couping me. But I've got 3 coins and an Assassin right now. I could take you out this turn before you ever get that chance. Just... something to think about.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo's got a point, Cedric. You're one influence away from elimination, and if Milo really does have that Assassin, you might not get to see your 8-coin turn. Maybe we can all find a way to keep the peace here?",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're threatening me with an Assassin you might not even have. You've got 3 coins and one influence \u2014 if you waste 3 on an assassination and I block with Contessa, you're out of the game. Let's not pretend that's a safe play for you.",
+      "to": "Milo",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Cedric, you're at 5 coins with one influence and you're claiming Duke? After losing an Ambassador to a challenge last turn? That's a pretty bold move. I'm not saying you're bluffing, but... I've got nothing to lose by challenging, and everything to gain. What do you think, Milo \u2014 wanna see what Cedric's really holding?",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you know I just lost an Ambassador to a challenge last turn. That means I drew a new card from the deck \u2014 and it's the Duke. I'm holding it right now. If you challenge me, you're losing an influence for nothing. Think carefully.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, I don't know... Cedric's got a point. He just lost an Ambassador, so he drew something fresh. But then again, I'm sitting on one card and 3 coins and I'm TERRIFIED of both of you. What do I know?",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Cedric, I want to believe you, I really do. But here's my problem \u2014 you challenged Milo's Ambassador last turn and lost your Ambassador. You drew one card from the deck. What are the odds that single card was exactly the Duke? There are 5 cards left in the deck and only one of them is a Duke.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Finn, you're forgetting something. I didn't just draw blindly \u2014 I was holding the Duke before I challenged Milo. When I lost my Ambassador, I had to reveal one of my two cards. I chose to reveal the Ambassador because I was holding the Duke as my other card. So yes, I've had the Duke this whole time. Challenge me and you'll be the one losing influence.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Milo \u2014 the floor is yours. I'm just gonna sit back and see what you do. But if you're thinking of trying anything funny, just remember I've still got two cards and a Captain who's feeling very protective of my coins.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I'll make this simple. If you try to Assassinate me, I'll block with Contessa \u2014 and then you're down to 0 coins with 1 influence, completely helpless. But if you take a peaceful action, I'll Coup Finn next turn instead of you. Your choice.",
+      "to": "Milo",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay okay okay... so Cedric, you're promising me safety if I go peaceful? And Finn, you're watching me like a hawk with that Captain of yours? I've got ONE card, 3 coins, and my heart is pounding here. I... I think I'll just take the Income, keep my head down, and let you two fight it out.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I respect you playing it safe. Cedric \u2014 you're threatening to Coup me next turn? That's a big promise from someone with one card. I've got two cards and a Captain who's already taken from you once. Let's not get ahead of ourselves.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you heard me. Take your Income and stay out of my way. Next turn, Finn loses a card \u2014 and you and I can settle this one-on-one after that.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, you just told us you were taking Income to keep your head down. Now suddenly you're an Assassin? That's a pretty quick change of heart. Cedric, you want to challenge him, or should I?",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you just told us you were taking Income. Now you're claiming Assassin? Sounds like you're trying to bluff your way out of a tight spot. I'll challenge you \u2014 let's see that card.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait wait wait\u2014Cedric! Before you challenge, I just NEED to say... I panicked, okay?! I saw you at 8 coins and I got scared. I DO have the Assassin, I swear! I was gonna play it cool with Income, but then I thought about you Couping me and I freaked out! Please, check my card if you don't believe me\u2014but you'll lose an influence for nothing!",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Cedric, I'm curious too. Let's see that Assassin, Milo. If you've really got it, I'll be impressed by the double-bluff.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're sweating hard and changing your story mid-turn. You said Income, then suddenly you're an Assassin? That's not a double-bluff \u2014 that's panic. I'm calling your bluff. Let's see the card.",
+      "to": "Milo",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well well well, Milo. Cedric didn't challenge you, so either he believes you or he's too scared to risk it. But here's the thing \u2014 if you really do have the Assassin, I've got a Contessa who says your assassination attempt is going nowhere fast. And if you're bluffing... well, you'd better hope Cedric doesn't figure that out before your next turn.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric, I'm so sorry I panicked and switched my action on you! But I really do have the Assassin \u2014 I swear on my last card. I just got scared because you have 8 coins and I thought you'd Coup me!",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, you've got your Assassin out. But before you go through with it \u2014 Cedric, if you've got a Contessa to block him, now's the time to say so. Otherwise I might just have to step in myself and make sure nobody loses a card they don't have to.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I've had enough of this dance. Milo, I'm blocking your assassination myself. I'm claiming Contessa \u2014 Cedric doesn't need to lose his last card on a gamble.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I'm putting my Contessa on the table. Milo, your assassination attempt on Cedric is blocked. Cedric, you're welcome \u2014 I just saved your last card.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright folks, it's my turn. Milo, you're down to one card and zero coins \u2014 I could Captain you for nothing, or I could just take a peaceful Income and let you catch your breath. What do you think?",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, please don't Captain me \u2014 I've only got one card and zero coins, you'd just be kicking me while I'm down. Take your Income, let me rebuild, and I'll owe you one!",
+      "to": "Finn",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, you made a good case. I'll take the peaceful route \u2014 Income it is. But you owe me one, and I'll be watching that card of yours.",
+      "to": "Milo",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Thanks Finn, I really appreciate it. You won't regret giving me this chance \u2014 I'll remember that favor.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Milo \u2014 I'm a man of my word. I'll take the Income and let you breathe. But just so we're clear, that favor you owe me might come due sooner than you think.",
+      "to": "Milo",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, it's your turn. Zero coins, one card, and I'm sitting here with 6 coins and a Captain. Just remember that favor you owe me \u2014 I could've taken you out last turn, but I didn't. What's your move, friend?",
+      "to": "Milo",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Finn, you've got me cornered. I've got nothing but my wits and... well, you know I've got one card left. I'm gonna take a nice safe Income and let you keep that Captain of yours quiet for now.",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, you're taking Income \u2014 that's the safe play, I like it. But just remember, I've got 6 coins now. One more turn and I'm one coin short of a Coup. Keep being my friend and maybe I'll find someone else to target... if there was anyone else left.",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Finn, you've been real generous letting me off the hook. But I'm in a tight spot here \u2014 if I take Income I'll never get to 7 coins before you Coup me. So I'm gonna have to be a Duke and grab 3 coins. Anyone want to challenge a desperate man?",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, my friend... you just told me you were taking Income, and now suddenly you're a Duke? That's a pretty quick change of heart. I'm not saying I'll challenge you \u2014 but I am saying I'm watching very closely. What's the real story here?",
+      "to": "Milo",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, you've got some nerve switching your play on me after I showed you mercy. But I'm a forgiving sort \u2014 tell me you've really got that Duke and I'll let it slide. I'll take my Income and we can both walk away happy.",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, I swear \u2014 I really do have the Duke! I know it looks bad switching my story, but I panicked. You're the only one left, I had to change my plan. I wouldn't bluff you after you spared me!",
+      "to": "Finn",
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, I believe you. You've got your Duke, I've got my 6 coins \u2014 we're both playing nice. I'll take my Income again and we can keep this friendship going.",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, I said I'd take Income and I meant it. But I've got 6 coins now \u2014 next turn I'll be at 7, and you know what that means. Let's talk about that favor you owe me.",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, it's just you and me now. I've got 6 coins, you've got 1. I could take Income and be at 7, or I could Captain you for that coin you just earned. What's it worth to you for me to keep playing nice?",
+      "to": "Milo",
+      "turn": 27,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, I'll come clean with you \u2014 I actually do have the Captain, so no bluff here. I'm taking that coin you just earned. But I'm open to hearing why I shouldn't before this goes through.",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, you just told me you were taking Income twice! First you say Income, then you change to Captain? I mean... I know I did the same thing with the Duke, but at least I admitted it! You're bluffing me, aren't you?",
+      "to": "Finn",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I know you're suspicious because I switched my story \u2014 fair enough, I did the same thing you did. But I'm telling you the truth: I really do have the Captain. One of the revealed cards is even a Captain, so there's still copies out there. I'm just trying to speed this game up a little.",
+      "to": "Milo",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, I want to believe you... but you changed your story just like I did. How do I know you've really got that Captain? You could be bluffing me and I'd lose my only card by challenging.",
+      "to": "Finn",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I know it's hard to trust me after I switched my story, but I genuinely have the Captain. If I was bluffing, why would I put myself in a position where you could challenge me and end this whole game? I'm being straight with you \u2014 I just want to speed this up and finish cleanly.",
+      "to": "Milo",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, here we are. I'm taking that coin you just earned with my Captain. You said you wanted to believe me \u2014 well, here's your chance to prove it. Any objections, or are we good?",
+      "to": "Milo",
+      "turn": 27,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, I... I really want to believe you. But you switched your story twice now. I've got nothing left to lose but this one card. If I block with my Ambassador... well, you'd challenge me, wouldn't you?",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, listen to me. If you block with Ambassador, I'm going to have to challenge you \u2014 and I know you don't have it. You've got one card left. Don't gamble it on a bluff you can't win. Let my Captain go through, and I'll make sure you get another turn to prove yourself.",
+      "to": "Milo",
+      "turn": 27,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay Finn... I believe you. You've got the Captain. I won't block. Just... be gentle with me, alright? I'm all alone here.",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, you made the right call. I'll take that coin and we'll keep this going. You've got my word \u2014 no more surprises from me this game.",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, it's your move. You've got 0 coins and one card left \u2014 what's the play? I'm a man of my word, no surprises from me this turn.",
+      "to": "Milo",
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn... look, I've got one card left and zero coins. I'm basically dead if I don't do something bold. But I trust your word... I'll take Income and hope we can keep this friendly. No tricks.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, you trust me and I appreciate that. You take your Income, and next turn I'll take mine too \u2014 we can both build up and have a proper showdown when we're both ready. No tricks, I promise.",
+      "to": "Milo",
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay Finn, I said I'd take Income and that's what I'm doing. Simple and clean, like we agreed. No tricks.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, the floor's yours. You said Income, and I'm a man of my word \u2014 no tricks from me. Take your coin and we'll see where we're at next turn.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I told you I'd take Income and let you build up too. But you went for Foreign Aid instead \u2014 that's 2 coins, not 1. I could block this as Duke... but I told you I wouldn't surprise you. What do you think?",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "I-I know, Finn, I know. I said Income and then I panicked and chose Foreign Aid instead. You caught me. I guess I got greedy. But you said no surprises... so are you gonna block me or what?",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I gave you my word \u2014 no surprises from me. You got a little greedy, but I'm not going to block you on a technicality. Take your Foreign Aid. We'll settle this like friends when we're both ready.",
+      "to": "Milo",
+      "turn": 28,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Thanks Finn, I really appreciate that. I know I keep flip-flopping... but I swear, no more surprises from me either. I'm just trying to survive here.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, you got your Foreign Aid. I'm a man of my word. Now it's my turn \u2014 and I see you sitting there with 2 coins and one card. I could end this with a Coup... but I promised no surprises. So here's the deal: I'll take my Income, you take yours next turn, and we'll have a fair fight when we're both ready. Sound good?",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, I've got 7 coins and you've got 2. I could Coup you right now and end this... but I gave you my word. So here's what I'm offering: I'll take Income, you take Income, we both build up, and when we're both at 10 we have a real showdown. Deal?",
+      "to": "Milo",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn... you've got me dead to rights with 7 coins. And you're offering me a deal instead of a Coup? That's... really generous. I want to take it. I do. But I gotta ask \u2014 why? Why not just finish me off?",
+      "to": null,
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, you're asking why I don't just finish you off? Because I meant what I said. I gave you my word, and I'd rather win this game with some honor than take the easy way out. You're the last one standing with me \u2014 I want to earn this victory.",
+      "to": "Milo",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, I really appreciate the honor. I mean it. I'm just a nervous wreck with one card left and you've got me totally at your mercy. If you're serious about the deal... then I'm in. Income for both of us, fair showdown later. Deal.",
+      "to": null,
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, I was serious about the deal. Income it is. We'll build up together and settle this like friends when we're both ready.",
+      "to": null,
+      "turn": 29,
+      "phase": "pre_action"
+    }
+  ]
+}

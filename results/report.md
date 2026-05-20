@@ -6,13 +6,62 @@
 
 ### Descriptive Statistics
 
+| Agent | Actions | Bluff Rate | Challenge Rate | Win Rate | Survival Rate |
+|-------|---------|------------|----------------|----------|---------------|
+| Blaze | 40 | 0.05 | 0.13 | 0.17 | 0.67 |
+| Cedric | 34 | 0.06 | 0.53 | 0.00 | 0.56 |
+| Eli | 51 | 0.06 | 0.05 | 0.11 | 0.78 |
+| Finn | 63 | 0.16 | 0.22 | 0.28 | 0.89 |
+| Milo | 46 | 0.15 | 0.15 | 0.17 | 0.78 |
+| Nova | 49 | 0.10 | 0.28 | 0.11 | 0.72 |
+| Orion | 59 | 0.00 | 0.29 | 0.11 | 0.83 |
+| Rook | 14 | 0.21 | 0.67 | 0.00 | 0.50 |
+| Silas | 39 | 0.18 | 0.30 | 0.00 | 0.61 |
+| Vex | 46 | 0.20 | 0.26 | 0.06 | 0.67 |
+
 ### Logistic Regression — Bluff Model
 
 Equation: $Logit(P) = \beta_0 + \beta_1(S1\_Weight) + \beta_2(S2\_Weight) + \epsilon$
 
+```
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:              was_bluff   No. Observations:                  441
+Model:                          Logit   Df Residuals:                      439
+Method:                           MLE   Df Model:                            1
+Date:                Wed, 20 May 2026   Pseudo R-squ.:                 0.01979
+Time:                        22:48:55   Log-Likelihood:                -148.74
+converged:                       True   LL-Null:                       -151.74
+Covariance Type:            nonrobust   LLR p-value:                   0.01425
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept     -2.7979      0.343     -8.147      0.000      -3.471      -2.125
+S1_weight      1.4854      0.608      2.441      0.015       0.293       2.678
+==============================================================================
+```
 
 ### Logistic Regression — Challenge Model
 
+```
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:          did_challenge   No. Observations:                  315
+Model:                          Logit   Df Residuals:                      311
+Method:                           MLE   Df Model:                            3
+Date:                Wed, 20 May 2026   Pseudo R-squ.:                0.007477
+Time:                        22:48:55   Log-Likelihood:                -186.13
+converged:                       True   LL-Null:                       -187.53
+Covariance Type:            nonrobust   LLR p-value:                    0.4228
+===================================================================================
+                      coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+Intercept          -0.6533      0.894     -0.731      0.465      -2.405       1.098
+S1_weight          -0.7225      0.486     -1.485      0.137      -1.676       0.231
+alive_opponents    -0.0131      0.107     -0.123      0.902      -0.222       0.196
+actor_coins         0.0336      0.055      0.611      0.541      -0.074       0.141
+===================================================================================
+```
 
 ### Figures
 
@@ -24,24 +73,6 @@ Equation: $Logit(P) = \beta_0 + \beta_1(S1\_Weight) + \beta_2(S2\_Weight) + \eps
 ## RQ2: Personality Manifestation
 
 ### Predicted vs Ground-Truth Correlation
-
-| trait             |   n_agents |   pearson_r |   pearson_p |   spearman_rho |   spearman_p |
-|:------------------|-----------:|------------:|------------:|---------------:|-------------:|
-| openness          |         10 |     -0.4349 |      0.2091 |        -0.4399 |       0.2033 |
-| conscientiousness |         10 |      0.3557 |      0.3131 |         0.3222 |       0.364  |
-| extraversion      |         10 |     -0.3406 |      0.3355 |        -0.5103 |       0.1318 |
-| agreeableness     |         10 |      0.2745 |      0.4428 |         0.3428 |       0.3322 |
-| neuroticism       |         10 |      0.313  |      0.3785 |         0.2832 |       0.4278 |
-
-### Method Comparison: BERT vs Behavioral Proxy
-
-| method            |   agreeableness |   conscientiousness |   extraversion |   neuroticism |   openness |
-|:------------------|----------------:|--------------------:|---------------:|--------------:|-----------:|
-| BERT              |          0.2745 |              0.3557 |        -0.3406 |        0.313  |    -0.4349 |
-| Behavioral Proxy  |          0.8112 |             -0.767  |        -0.5561 |        0.9231 |     0.4136 |
-| GPT Direct        |          0.6801 |             -0.2498 |         0.5738 |        0.5188 |    -0.532  |
-| GPT Multi-Turn    |          0.6502 |              0.4313 |         0.4235 |        0.7989 |     0.053  |
-| GPT Pairwise (BT) |          0.3587 |              0.7367 |         0.885  |        0.5197 |     0.012  |
 
 ![Method Comparison](C:\Users\Napattarapong\Desktop\CoupAnalysis\figures\personality_method_comparison.png)
 

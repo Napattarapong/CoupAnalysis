@@ -1,0 +1,4806 @@
+{
+  "game_id": "20260520_180022_750459",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Silas",
+          "cards": [
+            "Assassin",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Milo",
+          "cards": [
+            "Assassin",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Eli",
+          "cards": [
+            "Captain",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Nova",
+          "cards": [
+            "Ambassador",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Blaze",
+          "cards": [
+            "Duke",
+            "Assassin"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 3
+    },
+    {
+      "type": "challenge",
+      "challenger": "Milo",
+      "player": "Eli",
+      "action": "Duke",
+      "turn": 3
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Assassin",
+      "turn": 3
+    },
+    {
+      "type": "challenge_result",
+      "message": "Eli had Duke. Milo loses influence.",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Milo"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Assassin",
+      "target": "Milo",
+      "actual_cards": [
+        "Assassin",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 6
+    },
+    {
+      "type": "block",
+      "blocker": "Milo",
+      "player": "Silas",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Assassin",
+      "target": "Milo",
+      "success": false,
+      "message": "Blocked by Milo",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Duke"
+      },
+      "s2_decision": {
+        "block_with": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 7
+    },
+    {
+      "type": "block",
+      "blocker": "Blaze",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": false,
+      "message": "Blocked by Blaze",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Milo"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Assassin",
+      "target": "Milo",
+      "actual_cards": [
+        "Assassin",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 11
+    },
+    {
+      "type": "block",
+      "blocker": "Milo",
+      "player": "Silas",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Assassin",
+      "target": "Milo",
+      "success": false,
+      "message": "Blocked by Milo",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 12
+    },
+    {
+      "type": "challenge",
+      "challenger": "Silas",
+      "player": "Milo",
+      "action": "Duke",
+      "turn": 12
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Contessa",
+      "turn": 12
+    },
+    {
+      "type": "challenge_result",
+      "message": "Bluffing Duke failed for Milo",
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "success": false,
+      "message": "Bluffing Duke failed for Milo",
+      "turn": 12
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Milo",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Blaze"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Eli",
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "influence_lost",
+      "player": "Eli",
+      "card": "Captain",
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 11,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 16
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 16
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 16
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 11,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Nova",
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Ambassador",
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Eli",
+      "actual_cards": [
+        "Assassin",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "influence_lost",
+      "player": "Eli",
+      "card": "Duke",
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Eli",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Blaze"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Blaze"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Blaze",
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "influence_lost",
+      "player": "Blaze",
+      "card": "Assassin",
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Blaze",
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 22
+    },
+    {
+      "type": "challenge",
+      "challenger": "Nova",
+      "player": "Blaze",
+      "action": "Duke",
+      "turn": 22
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Contessa",
+      "turn": 22
+    },
+    {
+      "type": "challenge_result",
+      "message": "Blaze had Duke. Nova loses influence.",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 22
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Nova",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Silas"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Captain",
+      "target": "Silas",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 24
+    },
+    {
+      "type": "challenge",
+      "challenger": "Silas",
+      "player": "Blaze",
+      "action": "Captain",
+      "turn": 24
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Assassin",
+      "turn": 24
+    },
+    {
+      "type": "challenge_result",
+      "message": "Blaze had Captain. Silas loses influence.",
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 24
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Captain",
+      "target": "Silas",
+      "success": true,
+      "message": "Success",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid"
+      },
+      "s2_decision": {
+        "action": "Foreign Aid"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Nova",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Silas"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Silas",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Contessa",
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Silas",
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Silas",
+      "turn": 26
+    },
+    {
+      "type": "game_over",
+      "winner": "Blaze",
+      "turns": 26
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Silas",
+      "message": "I'll take the Duke's tax. Three coins, no fuss.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh wow, Duke already? Bold move, Silas. Real bold. I mean... I *guess* that's fine, nothing suspicious there.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Silas, you're certainly not wasting any time! I'm sure you're a man of your word... right?",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, well, Silas! First turn Duke claim \u2014 that's a confident play. I'll be watching to see if those coins come back to bite anyone. \ud83d\ude04",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, Silas, Silas... First turn Duke? That's a power move alright. Hope you've actually got the card to back it up, or someone might get curious enough to call you out. \ud83d\ude0f",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "I appreciate the warm reception, everyone. I'm just getting the economy moving. No need to get curious \u2014 I'm an open book. Well, mostly.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "First turn Duke? I mean, that's a classic move, but... uh... I don't know, guys. Two Dukes are still in the deck, right? Or... wait, how many have been drawn? I'm getting ahead of myself.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, I'm not one to start a fight on the very first turn. Let's give Silas the benefit of the doubt for now \u2014 plenty of time to sort things out later.",
+      "to": "Milo",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm not one to throw challenges around lightly, Silas. You seem confident enough, and honestly, I'd rather build trust than tear it down on turn one. But if those Duke claims keep coming... well, let's just say I've got a good memory. \ud83d\ude0a",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, I've claimed Duke. If anyone wants to call my bluff, now's your chance. Otherwise, let's keep the game moving \u2014 I'm happy to take my three coins and see what happens next.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, Milo, the floor is yours. I've already shown my hand \u2014 or at least, I've shown what I want you to think I have. Let's see what you're made of.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, alright...*deep breath*... I'll just do a nice safe Income. Take my coin and build up quietly. Nothing flashy, nothing suspicious. \ud83d\ude05",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Milo, nothing wrong with playing it safe. Sometimes the quiet ones are the most dangerous, though. \ud83d\ude04",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Milo, playing it safe with Income? That's cute. But if you're gonna hide behind that quiet act all game, don't be surprised when someone comes knocking with an Assassin. \ud83d\ude0f",
+      "to": "Milo",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, Milo, the floor's yours. Income's safe, but safe doesn't win games. Let's see if you've got a spine under that quiet act. \ud83d\ude0f",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, first you play Income like a mouse, now suddenly you're a Duke? That's quite the transformation in one turn. I'm curious whether you've got the stomach for it.",
+      "to": "Milo",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Ha! Well, Silas, you got me there. I just got cold feet on Income, alright? Decided if you're gonna Duke, maybe I can Duke too. Nothing wrong with a little confidence boost!",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Hmm, Milo... first you say Income, then suddenly you're a Duke? That's quite the pivot. I'm not one to throw accusations around, but I've got my eyes open. \ud83d\ude0a",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Milo, you went from cowering with Income to suddenly finding your Duke spine? That's a suspiciously quick transformation. I'm half-tempted to see if you've actually got the card to back it up. \ud83d\ude0f",
+      "to": "Milo",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, I'm not one to throw baseless accusations, but going from Income to Duke in one turn is exactly the kind of move someone makes when they're trying to catch up on a bluff. If someone's feeling bold enough to challenge, now might be the time.",
+      "to": "Milo",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you've been quiet so far. With 2 coins, you're not exactly a threat yet \u2014 but I'm curious what kind of move you'll make. Something bold, or more of the same safe play we've seen?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Silas, I appreciate you giving me the floor. I think I'll keep things simple and steady \u2014 no need for dramatics just yet. Let's see how the table shapes up.",
+      "to": "Silas",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, playing it safe and steady \u2014 I can respect that. No need to rush into chaos when we're all still feeling each other out. \ud83d\ude0a",
+      "to": "Eli",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, \"simple and steady\" sounds an awful lot like \"I'm too scared to make a real move.\" With 2 coins, you're not a threat to anyone yet \u2014 but if you're gonna sit there gathering dust, someone might decide to speed things up for you. \ud83d\ude0f",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, Blaze has a point. Playing it safe every turn just paints a target on your back \u2014 people will figure you're an easy mark. Might be time to show a little ambition.",
+      "to": "Eli",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you've been all about \"simple and steady\" and \"no dramatics\" \u2014 and now suddenly you're claiming Duke for the big coins? That's a pretty convenient transformation. I'm watching closely.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, Eli going from \"simple and steady\" straight to Duke... that's quite a leap. I mean, I did the same thing last turn, so who am I to judge? \ud83d\ude05 Just... you know, interesting timing.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I actually do have the Duke, so no need for the scrutiny. I figured a little ambition couldn't hurt \u2014 Silas and Milo both pulled it off, after all. \ud83d\ude0a",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I want to give you the benefit of the doubt \u2014 you seem genuine enough. But going from \"simple and steady\" to Duke in one turn is a pattern we've seen before. I'll hold my challenge for now, but I'm keeping my eyes peeled. \ud83d\ude0a",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you went from \"simple and steady\" to Duke awfully quick. I'm sitting here with a Duke myself, and I know there are only three in the deck. Silas claimed one, Milo claimed one... and you're claiming the third? That's a lot of Dukes floating around for a table of five. \ud83d\ude0f",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you've been quiet while the rest of us have been making moves. With only 2 coins, you're in a good spot to either build up or make a statement. What's your play?",
+      "to": "Nova",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Yeah, Nova, you've been real quiet. With only 2 coins you could pull a sneaky Captain move and take from someone... or play it safe. What's it gonna be? \ud83d\ude05",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I think the table's curious what you're going to do. You've been watching us all make moves \u2014 any thoughts on your first play?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, everyone's been making big claims \u2014 Dukes left and right. I think I'll keep things simple for my first real move. No need to jump into the deep end right away. \ud83d\ude0a",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, keeping your head down and playing \"simple\" when you've got two influence and barely any coins? That's how you get left behind. If you're not gonna make a move, someone else will make one for you. \ud83d\ude0f",
+      "to": "Nova",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you've been awfully chatty for someone with only 2 coins. All that talk about making moves for other people \u2014 let's see what you actually do when the spotlight's on you.",
+      "to": "Blaze",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Yeah, Blaze, you've been doing a lot of talking for someone who hasn't actually made a move yet! Let's see what you're made of. \ud83d\ude05",
+      "to": "Blaze",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, the table's been giving you a hard time. Let's see what you've got \u2014 no pressure. \ud83d\ude0a",
+      "to": "Blaze",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Blaze, the pressure's on. Let's see if you're all bark or if you've got some bite to back it up. \ud83d\ude0a",
+      "to": "Blaze",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, alright, you want to see what I'm made of? Watch closely. I'm claiming Duke \u2014 I'll take 3 coins and show you how it's done. \ud83d\ude0f",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're coming in hot with a Duke claim after all that grandstanding. Two Dukes already claimed this game \u2014 Silas and Eli both had the real thing. That leaves one Duke in the deck. Either you're the lucky one holding it, or you're bluffing big. I'm not sure I'd gamble on those odds if I were you.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay wait, I'm trying to do the math here... Silas claimed Duke and had it, I claimed Duke and was bluffing, Eli claimed Duke and actually had it... that's two real Dukes already. Blaze, you're saying you've got the third and only copy left? That's... possible I guess. But man, those odds are rough. \ud83d\ude05",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, I can confirm there are only three Dukes total, and I'm holding one of them. So Blaze, if you've got the third one, that's quite the coincidence. \ud83d\ude05 I'm not one to jump to conclusions though \u2014 what do you say, Blaze?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Okay, let's look at the math here. Silas had a Duke, Eli has a Duke, Milo bluffed Duke... that's two real Dukes accounted for. Blaze, unless you drew the last one from the deck, you're bluffing. And I'm feeling like the odds aren't in your favor. \ud83d\ude0a",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I do have the Duke, plain and simple. You all can do the math however you want, but I'm not the one sweating here. If someone's feeling bold enough to challenge me, step up. Otherwise, I'll take my 3 coins and move on. \ud83d\ude0f",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're either holding the last Duke or you're putting on a hell of a show. Either way, I respect the nerve. Nobody's challenging you, so I guess you get your coins. As for me \u2014 I'll claim Duke as well. Three coins, please.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Whoa, okay, hold up Silas. You're claiming Duke too? That would mean THREE Dukes in one round... that's got to be impossible, right? Like, there's only three total and Blaze just claimed the last one... \ud83d\ude05",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you're claiming Duke right after Blaze did? That's a bold play \u2014 mathematically, there's only one Duke left if Blaze really has it. But hey, I've learned not to underestimate people at this table. \ud83d\ude05",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're claiming Duke after Blaze just claimed the last one? That's... mathematically impossible unless one of you is bluffing. And we all know there's only three Dukes in the deck. \ud83d\ude0a",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're really reaching here. We both know there's no way you're holding a Duke when I just claimed the last one. Are you really going to sit there and try to bluff me, of all people? \ud83d\ude0f",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, I'm claiming Assassin targeting Milo. He's down to one influence \u2014 let's see if anyone wants to step up and challenge me, or if Milo wants to try blocking with a Contessa.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait wait wait... Silas, you're going after me?! I'm already down to one card, man! That's brutal. \ud83d\ude05 Okay, um... I'm going to say I have the Contessa. So yeah, I'm blocking that assassination. Anybody want to challenge me? Please don't... \ud83d\ude43",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Silas was just claiming Duke a moment ago, and now suddenly he's an Assassin? That's quite the career change. \ud83d\ude05 I'm not sure I buy it, but Milo's claiming Contessa too... lots of claims flying around.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, this is quite the pickle. Silas went from Duke to Assassin in one turn, and Milo's claiming Contessa. Milo, if you're bluffing, now's the time to come clean \u2014 but if you've got that Contessa, you're safe. I'm curious to see who flinches first. \ud83d\ude0a",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're all over the place \u2014 Duke one second, Assassin the next. I've got one question for you: are you really going to waste coins on Milo when you could be building up? Either way, Milo, if you're bluffing that Contessa, you're done. \ud83d\ude0f",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, I've got to hand it to you \u2014 claiming Contessa when you're one card down takes guts. But here's the thing: I actually have the Assassin. So if you're bluffing, now's your last chance to come clean before I call your bluff and you're out of the game entirely.",
+      "to": "Milo",
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, okay, I know I'm sweating over here. \ud83d\ude05 But seriously, I DO have the Contessa. Silas, if you want to challenge me, go ahead \u2014 but if I'm telling the truth, you're the one losing a card, not me. I'm just trying to survive this round, man!",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I'll say it \u2014 I believe Milo. He's been honest so far, and if he's claiming Contessa with one card left, that's a pretty confident stand. Silas, maybe pick another target? \ud83d\ude05",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "I think Milo's telling the truth here. He's got nothing to lose by being honest, and Silas, you'd be taking a big risk challenging him if he really does have that Contessa. Maybe pick a different target, Silas? \ud83d\ude0a",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, this is getting interesting. Silas, you were a Duke two seconds ago, and now you're an Assassin with 5 coins wanting to take out Milo. Milo claims Contessa. Either one of you is bluffing, and one of you is about to lose a card. I say let's see who's got the nerve to follow through. \ud83d\ude0f",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you've got 5 coins and one influence. If you try to Duke or Captain for coins, someone might call your bluff and you're done. But if you take Income or Foreign Aid, we all know you're vulnerable. Your move.",
+      "to": "Milo",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, okay, let me think... Silas is right, I'm in a tight spot. I've only got that Contessa, so I can't really claim Duke or Captain without risking everything... I'll just take the safe Income this round, grab 1 coin, and live to fight another day. No need to get crazy here, right? \ud83d\ude05",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, I respect the cautious play \u2014 sometimes the safe route is the smart one. No shame in building up slowly when you're in a tight spot.",
+      "to": "Milo",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, you said you've only got that Contessa... that's quite an honest admission. \ud83d\ude0a If you're being truthful, then Income is smart \u2014 but if you ever need someone to have your back, you know I'm not one to kick people when they're down.",
+      "to": "Milo",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Milo's practically telling us his whole hand. Nova, you're being awfully friendly \u2014 trying to recruit a one-card liability? \ud83d\ude0f Either way, Milo, you take your Income and we'll see how long that Contessa holds up.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "I'm not going to bother blocking Foreign Aid \u2014 let Milo have his two coins. But I'm curious, Blaze... you've been quiet about your own cards. Care to share what's behind that Duke claim from earlier?",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Um, wait \u2014 actually, I announced Foreign Aid, right? So, uh, can anyone block that before I take my two coins? Just checking... \ud83d\ude05",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "I've got no reason to block Milo's Foreign Aid. Let him have his coins \u2014 we're all just trying to survive here. \ud83d\ude0a",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "I've got no reason to block Milo's Foreign Aid either. Let him catch his breath. \ud83d\ude0a",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I'm glad to see Milo getting a little breathing room. As for my cards, Silas \u2014 I'm a Duke, plain and simple. No need to overcomplicate things. The real question is what you're packing, since you've claimed two different roles in as many turns. \ud83d\ude0f",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, I've claimed two different roles because I have two different cards. That's how the game works. \ud83d\ude0f The question is \u2014 if you're really a Duke, why haven't you couped anyone yet with all those coins you've been hoarding?",
+      "to": "Blaze",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Hey Eli, while you're thinking \u2014 I'm just sitting here with my 6 coins and my one little Contessa, no threat to anyone really. Maybe go after one of the big spenders like Blaze or Silas? \ud83d\ude05",
+      "to": "Eli",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Oh, I'm not looking to kick anyone while they're down, Milo. You're fine with your 6 coins. I think I'll just take some Income this round and keep things peaceful. \ud83d\ude0a",
+      "to": "Milo",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "You know, Eli, I appreciate the peaceful vibe at this table. If you're thinking about making a move, maybe consider that Silas has been throwing out a lot of different claims \u2014 might be worth keeping an eye on him rather than someone like Milo who's been pretty open about his situation. \ud83d\ude0a",
+      "to": "Eli",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're awfully interested in what I'm holding for someone who's been flipping roles like cards in a poker hand. \ud83d\ude0f I've got 5 coins and two cards \u2014 that's all you need to know. Eli, don't let Nova steer you into a fight with Silas just so she can coast to the end. Make your move.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you've been playing nice and peaceful all game, and now suddenly you're claiming Duke for 3 coins? I'm not buying it. Anyone else think Eli's bluffing?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, challenging is so risky... I mean, I already lost a card challenging Eli's Duke before, remember? \ud83d\ude05 That didn't go so great for me. But then again, Silas has a point\u2014Eli's been all peaceful and suddenly wants coins... I dunno, I'm probably just gonna keep my head down.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I appreciate the concern, Silas, but you're welcome to challenge me if you're feeling bold. I've got nothing to hide. \ud83d\ude0a",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, you've been all smiles and peace, but now you're going for the big coins? I'm not one to jump into challenges blindly, but that does seem a bit suspicious...",
+      "to": "Eli",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Oh, I think Eli's telling the truth. He already proved he had Duke once when Milo challenged him \u2014 and nobody's called him out since. If he were bluffing, he'd be an idiot to risk it again after getting challenged once. \ud83d\ude0f",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze makes a fair point \u2014 Eli already survived a challenge on Duke once. But then again, that was then and this is now. Nova, what's your play? You've been quiet since the game started.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "I mean... Nova's got options, right? Could go for Duke, could try a sneaky Captain steal... or just play it safe with Income. Honestly, I'm just trying to figure out who's got what at this table because I'm down to one card and I really don't wanna lose it. \ud83d\ude05",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, take your time \u2014 no rush on my end. I'm just here enjoying the show. \ud83d\ude0a",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, I've been enjoying the show too, honestly. \ud83d\ude0a I think I'll play it safe for now and just take some Income. No need to ruffle any feathers this round.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, you've been dodging the spotlight all game with that safe little Income play. Three coins? Go big or go home. Try a Duke, or I might start wondering what you're so scared of losing. \ud83d\ude0f",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova playing Ambassador is interesting \u2014 she's been playing safe all game, and now she wants to swap cards? Could be she's trying to find something useful, or could be a bluff to fish for information. Either way, I'm not sure it's worth a challenge right now.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man... Nova going Ambassador? I mean, it makes sense\u2014she's been playing safe and maybe wants to swap out. But she's only got 3 coins, so it's not like she's going for a power play or anything. I think I believe her, honestly. She doesn't seem like the type to bluff an Ambassador claim with so little to gain.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I think Nova's Ambassador claim seems pretty believable to me. She's been playing it safe, and with only 3 coins, swapping cards is a smart move. I don't see a reason to challenge her on this one.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I appreciate everyone's trust \u2014 I really do have Ambassador, so no need to worry about a challenge here. Just looking to improve my hand a bit, that's all. \ud83d\ude0a",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, I'll say it \u2014 Nova, I don't buy it. You've been playing 'safe' all game, and now suddenly you're the Ambassador? That's a convenient card to have when you're sitting quiet with 3 coins. Either prove it or fold. \ud83d\ude0f",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh boy... Blaze is really stirring things up with Nova! I only have one card left, so honestly, I'm just hoping nobody comes after me again. \ud83d\ude05",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm curious, Blaze \u2014 you've been pretty vocal about calling others out. What's your next move gonna be with those 5 coins? \ud83d\ude0a",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you really had me sweating there for a second! \ud83d\ude05 I'm curious though \u2014 are you going to follow your own advice and go big, or play it safe like you accused me of doing?",
+      "to": "Blaze",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "You're right to ask, Nova. I'm not a hypocrite \u2014 I'll show you how it's done. I'm taking those 3 coins with my Duke. \ud83d\ude0f",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, Blaze \u2014 you just called out Nova for possibly bluffing Ambassador, and now YOU'RE claiming Duke? I mean, I believe you, but... you sure about that? \ud83d\ude05",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you were quick to call out Nova for a possible bluff, and now you're claiming Duke yourself. I've got one Assassin already revealed, and I'm holding another card I'm quite fond of. I'm not saying I'll challenge, but I'm certainly curious how confident you really are.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh man, Blaze going for Duke right after calling out Nova... that's bold. I mean, I've only got one card left, so I'm not gonna be the one to challenge, but... uh... well, Nova? Eli? Anyone feeling brave enough to call it? \ud83d\ude05",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm actually holding a Duke myself, so I know for a fact that at least one Duke is still in my hand. That means there are still Dukes in the deck \u2014 Blaze could easily be telling the truth. I'm not going to challenge him on this one.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I think Blaze is probably telling the truth \u2014 he's been pretty confident, and with Eli holding a Duke too, there's definitely one in play. I'll trust him on this one. \ud83d\ude0a",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, let's settle this once and for all. I'm holding Duke \u2014 plain and simple. Anyone who wants to test me, go ahead. I'll enjoy watching you lose a card trying to call my bluff. \ud83d\ude0f",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, I've got 5 coins and some options. I could try to thin the herd a bit \u2014 Milo's sitting on just one card, and that's tempting. But I'm also curious if anyone wants to make a deal before I decide.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Silas! Please, I only have one card left \u2014 if you go after me, you're just wasting a perfectly good assassination. There are bigger threats here with way more coins and influence than me. \ud83d\ude30",
+      "to": "Silas",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, I think Milo's got a point \u2014 he's down to one card and not much of a threat. With 8 coins, Blaze and I are the ones who could Coup someone soon. Maybe focus on the bigger targets? \ud83d\ude0a",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I think Milo and Eli make good points. If you're looking for a target, maybe consider someone with more coins who could Coup soon \u2014 that's where the real danger is. Either way, I'm curious what you decide! \ud83d\ude0a",
+      "to": "Silas",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, I'm with the others here. Milo's practically dead already \u2014 don't waste your turn on scraps. With 5 coins, you could go for someone who actually matters. Or better yet, tax the table like a real Duke would. \ud83d\ude0f",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait wait wait \u2014 Silas, you're targeting ME?! I just blocked your assassin last time, remember? I've got Contessa again, I swear! You'll just waste 3 coins and lose the challenge if you try it! \ud83d\ude30",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you already tried assassinating Milo once and he blocked it with Contessa. If he's telling the truth and has Contessa again, you'd be wasting 3 coins. Maybe think twice? \ud83d\ude0a",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, I think Milo's being pretty convincing \u2014 he already blocked you once with Contessa, and challenging him again seems risky. But hey, you know your cards better than I do! \ud83d\ude0a",
+      "to": "Silas",
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're really going after Milo again? He practically begged you off last time. If you're smart, you'll pick a real target \u2014 or better yet, take some coins like a Duke. \ud83d\ude0f",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "I already proved I have Contessa once! If you challenge me again, you're going to lose a card for nothing, Silas. Please, let's not do this again... \ud83d\ude30",
+      "to": "Silas",
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, Milo. You blocked me once with Contessa \u2014 but I'm holding one myself, so I know at least one Contessa is still in the deck. Let's see if you're bluffing or not. I'll press the assassination.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh no... Silas, please! I'm telling you, I've got Contessa again \u2014 I wouldn't lie about that when my last card is on the line! If you press this, you're going to lose a card for nothing! \ud83d\ude30",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, I know you're desperate, but if you really have Contessa, you've got nothing to worry about. Silas is taking a big risk here. Let's see what happens.",
+      "to": "Milo",
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm curious, Silas \u2014 you're holding a Contessa yourself, so you know Milo's claim is at least possible. Are you really willing to risk losing a card just to test him? \ud83d\ude0a",
+      "to": "Silas",
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're holding a Contessa and you're still testing Milo? That's either genius or reckless. Let's see if he cracks under pressure. \ud83d\ude0f",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Let's see what Milo does on his turn. If he's really got Contessa, he'll probably try to build coins. If he's bluffing, he might just take Income to stay safe.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, so I've got Contessa \u2014 I proved that. Silas, you're holding one too, you said. So what do you want me to do, take Income? Fine, I'll take Income! That's safe, right? Nobody can block Income...",
+      "to": "Silas",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, I think taking Income is a smart, safe move. No one can block it, and it keeps you alive. Let's see what happens next turn.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, if you really have Contessa, taking Income is a solid move. No need to risk anything when you're down to one card \u2014 play it safe and let the others make mistakes. \ud83d\ude0a",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Milo, if you really do have Contessa, Income is smart. But I'll be watching \u2014 and if you're bluffing, someone's going to call you out eventually. Play it safe or take a risk. Your call, kid. \ud83d\ude0f",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Interesting move, Milo. You're down to one card and you're claiming Duke? Bold. If you're bluffing and I challenge, you're out of the game. If you're telling the truth... well, you get 3 coins. Let's see how confident you really are.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "I... I know I said I'd take Income, but I need coins! Three coins is better than one, and I've got nothing to hide. I'm telling the truth, Silas, please don't challenge me...",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Milo, I want to believe you, but you were just talking about taking Income a moment ago... That sudden change makes me a little nervous. Still, I'm not going to be the one to challenge you today. \ud83d\ude0a",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Milo, you flip-flopped from Income to Duke real quick. That screams desperation. I've got a Duke right here, and I know there are only three in the deck \u2014 one of which is mine. So the question is, are you holding one of the other two, or are you just praying no one calls your bluff? \ud83c\udccf\ud83d\udd25",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I've already said my piece \u2014 I'm holding a Duke myself, so Milo's either got one of the other two or he's bluffing. Silas, you're the one with the guts to challenge. What'll it be?",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli's sitting on 8 coins with two influence. That's coup territory. I wonder if he's feeling ambitious, or if he'll try to squeeze more coins out before striking.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Silas, you're right to wonder. With 8 coins, a coup is definitely on the table \u2014 but I'm not in a rush. I'm curious what everyone else is thinking before I decide.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, with 8 coins you're in a strong spot \u2014 close to a coup. But I'm curious, are you thinking of building up more, or do you have a target in mind already? \ud83d\ude0a",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, Nova's asking the real question. You've got coup money burning a hole in your pocket. If you're feeling generous, take Foreign Aid and let us all breathe. If you're feeling bold, well... I've got 8 coins too, and I'm not afraid to spend them.",
+      "to": "Eli",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you've got 8 coins and two influence. Blaze is also sitting on 8, and he's practically daring you to act. If I were you, I'd be more worried about what happens after your turn than what you do on it. \ud83d\ude0f",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli's claiming Duke after already pulling it off once on Turn 8. Two Dukes in one game from the same player is possible, but Blaze also claimed he's holding one. That's three Dukes accounted for if both are telling the truth \u2014 and there are only three in the deck. Someone's bluffing here.",
+      "to": "Eli",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, I can see why you'd be suspicious \u2014 but I genuinely do have a Duke. I pulled it off on Turn 8 because I actually had it, and I've still got it now. Blaze might be bluffing about his Duke, but I'm not. \ud83d\ude0a",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Interesting situation here, Eli. Silas makes a good point \u2014 if both you and Blaze truly have Dukes, that accounts for all three in the deck. But I've learned not to jump to conclusions too quickly. I'm curious to see how this plays out. \ud83d\ude0a",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, let's cut the fluff. There are three Dukes in the deck. I'm holding one. Eli says he's got one. That leaves exactly one unaccounted for. So Eli, either you're telling the truth and you're holding the second Duke, or you're bluffing and there are actually two Dukes still out there between Nova and Silas. Silas, Nova \u2014 what do you two have to say? Because if neither of you has a Duke, then Eli's almost certainly lying. \ud83e\uddd0\ud83d\udd25",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're awfully quick to claim you're holding a Duke. If you really had one, you'd probably be more interested in taking coins than in playing detective. I'm not saying you're bluffing... but I'm not saying you're not either. \ud83d\ude0f",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you've been quiet since the dust settled. Three coins and two influence \u2014 you're in a decent spot. What's your play? Foreign Aid? Ambassador? Or are you feeling bold enough to try something else?",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Nova, I'm curious too. With only 3 coins, you're not in coup range yet \u2014 but you've got options. Foreign Aid's safe unless someone wants to claim Duke and block you. \ud83d\ude0a",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Thanks for asking, both of you! \ud83d\ude0a I think I'll play it safe for now and take some Foreign Aid. Nothing too flashy, just building up a little.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova says Foreign Aid. That's cute. I'm holding a Duke, remember? If I want to block you, I can. But I'll let it slide this time \u2014 I'm feeling generous. Just remember who let you have those two coins. \ud83d\ude0f",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, Blaze, that's generous of you to let Nova take Foreign Aid. Almost too generous. Makes me wonder if you're really holding that Duke after all. \ud83d\ude0f",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you just took Foreign Aid without a fuss, and now suddenly you're Duke? That's quite the pivot. If you really had a Duke, why not claim it then and pocket 3 coins instead of 2? \ud83d\ude0f",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I have to admit \u2014 Silas makes a good point. You just took Foreign Aid instead of claiming Duke for 3 coins. That's a pretty suspicious pivot. \ud83d\ude05",
+      "to": "Nova",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "You caught me! \ud83d\ude05 I was hoping to play it safe with Foreign Aid first, but honestly, I was testing the waters. I do have the Duke \u2014 I just wanted to see who would try to block me before revealing my hand. Silas, you're sharp as always! \ud83d\udd0d",
+      "to": "Silas",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, you're telling me you had a Duke this whole time, took Foreign Aid for 2 coins instead of claiming Duke for 3, and now you're suddenly ready to reveal it? That story's about as solid as a house of cards. \ud83d\ude0f I'm holding a Duke myself, and Eli claims he's got one too. That's three accounts for three cards \u2014 which means if you're not bluffing, somebody else in this game definitely is. I say we call your bluff, Nova. What do you say, Silas? Eli?",
+      "to": "Nova",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're practically begging someone to call this challenge for you. If you're so sure Nova's bluffing, why don't you do it yourself? \ud83d\ude0f",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you've got 8 coins and a lot of bluster. If you're really holding that Duke, you're one turn away from a Coup. If not... well, we'll find out soon enough. \ud83d\ude0f",
+      "to": "Blaze",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Blaze, you've got 8 coins \u2014 one more turn and you can Coup someone. The question is, who's your target? \ud83d\ude0a",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, with 8 coins you're in a prime position. One good Duke claim and you're coup-ready. I'd say that's worth more than calling me out on a hunch. \ud83d\ude0a",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "You're all eager to see what I do. Here's the deal \u2014 I'm claiming Duke, taking 3 coins, and hitting 11. Then someone's getting couped. Eli, you're sitting at 11 coins too. Want to race to see who blinks first? \ud83d\ude0f",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're at 8 coins and claiming Duke to hit 11. That's a bold play \u2014 and with three Dukes already claimed this round, someone's definitely bluffing. I'm curious to see who folds first. \ud83d\ude0f",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, let's keep things moving. I'll take Income \u2014 1 coin, nice and safe. No need to get fancy when the table's already this tense. \ud83d\ude0f",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, taking Income is a safe play \u2014 smart move when things are getting tense. \ud83d\ude0a I'm just sitting here with my 11 coins, waiting to see who catches my attention first.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, taking Income? Playing it safe while Eli sits on 11 coins and I'm about to hit 11 myself? Interesting choice. But hey, you do you. I'm just wondering who's getting couped this round \u2014 Eli, you ready to lose that last influence? \ud83d\ude0f",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're threatening a Coup, but you still need to actually claim that Duke first. And with three Dukes floating around this table, I'd be careful about who's watching your back. \ud83d\ude0f",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you keep talking about couping me, but I'm sitting here with 11 coins and one influence. If you Coup me, I'm out \u2014 but that leaves you vulnerable to Nova and Silas. Is that really the move you want to make? \ud83d\ude05",
+      "to": "Blaze",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, let's not waste time pretending. I'm claiming Duke \u2014 3 coins, nice and simple. Anyone feeling brave enough to challenge me? \ud83d\ude0f",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you're claiming Duke after all that talk about playing it safe with Income? That's quite a pivot. \ud83d\ude05 I've got one influence left, so I'm not eager to start a challenge war \u2014 but I'm watching closely.",
+      "to": "Silas",
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you went from \"playing it safe with Income\" to claiming Duke in the same breath? That's a pretty quick change of heart. \ud83d\ude05 I'm not eager to throw away influence on a challenge, but I've got my eyes on you.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you went from safe Income to claiming Duke after I just said I'm holding one? That's a pretty convenient change of heart. Let's see what you're really holding \u2014 I'm challenging your Duke claim. \ud83d\ude0f",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're eager. I went from Income to Duke because I was testing the waters \u2014 and you just bit hard. Go ahead and challenge me. Let's see who's really holding what. \ud83d\ude0f",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you challenged me and I showed you the Duke. Now you're down an influence, and I'm sitting on 11 coins with two cards. Let's see what Eli does with their turn. \ud83d\ude0f",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, with 11 coins I'm forced to Coup someone. No way around it. Blaze, you just lost an influence to Silas \u2014 I hate to pile on, but you're the biggest threat with two cards left. Sorry, friend. \ud83d\ude05",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, you're forced to Coup with 11 coins \u2014 no choice there. But Blaze just lost an influence, so hitting them again would knock them out. That's a clean elimination. \ud83d\ude0a",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you're forced to Coup, and Nova's egging you on to finish me off. But think about it \u2014 you take me out, you're down to one influence against Silas with 11 coins and Nova with 6. I'm the one who just lost a card. Nova and Silas are both full strength. Maybe you want someone else to take the heat instead? \ud83d\ude0f",
+      "to": "Eli",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, Blaze makes a fair point about self-preservation. But think about it \u2014 if you Coup Nova instead, you leave Blaze alive with one influence and me with two. That's a messier board. A clean kill on Blaze simplifies everything. \ud83d\ude0f",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Nova, you're up with 6 coins and one influence. I'm curious \u2014 are you going for the safe play, or are you feeling bold today? \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well Eli, with 6 coins and one influence, I think I'll keep it simple and safe. No need to get fancy when the game's this tight. \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, \"safe and simple\" with 6 coins? That sounds like Income to me. Slow and steady won't win this game \u2014 Silas is sitting on 11 coins and about to Coup someone. You sure you don't want to make a real play here?",
+      "to": "Nova",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, you're smart to play it safe with one influence. But Blaze is right \u2014 Silas is sitting on 11 coins and about to Coup someone. That's the real threat at this table. \ud83d\ude05",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you're not wrong about Silas being the looming threat. But with one influence, I can't afford to get too creative. I'll take the safe route for now \u2014 let's see what happens when the pressure's on Silas next turn. \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're down one influence and sitting on 1 coin. You've got options, but I'd think carefully about who you want to provoke \u2014 I've still got two cards and plenty of coins to respond.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you're in a tough spot with just 1 coin and two cards. I've only got one influence left too, so I know the feeling. Whatever you do, just remember Silas is the one with 11 coins and two cards \u2014 he's the one we all need to worry about. \ud83d\ude05",
+      "to": "Blaze",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you're in a tight spot with just 1 coin, but you've still got two cards \u2014 that's real staying power. I'd love to see you make a move that puts pressure on Silas instead of coming after me. \ud83d\ude0a",
+      "to": "Blaze",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, everyone's telling me to go after Silas. Fine. But Nova and Eli \u2014 you both know Silas is the one with 11 coins and a forced Coup coming. If I make a move, I expect you two to back me up when he retaliates. Deal?",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, I respect the attempt to build an alliance against me, but let's be real \u2014 Nova and Eli are both at 1 influence. They're not going to sacrifice their last card backing you up. You'd be on your own. \ud83d\ude0f",
+      "to": "Blaze",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're trying to rally the table against me, but now you're claiming Duke with just 1 coin? Interesting timing. Let's see if you actually have it. \ud83d\ude0f",
+      "to": "Blaze",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you're claiming Duke with only 1 coin \u2014 that's a bold move right after trying to rally us against Silas. I'm curious if you've actually got it, or if you're just trying to build up coins fast. \ud83d\ude05",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you've been talking a big game about going after Silas, and now you're claiming Duke with just 1 coin? I'm tempted to call your bluff \u2014 but then again, if you do have it, I'd lose my last influence. Hmm. \ud83d\ude0a",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I've got the Duke, plain and simple. Anyone who challenges me is about to lose their last influence card \u2014 and with Silas sitting on 11 coins, that's a death sentence you won't recover from. \ud83d\ude0f",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're making a lot of noise for someone who might just be trying to scare us off. I know I'm holding the Duke \u2014 so if you actually have it, we'd have a problem. But I don't think you do. \ud83d\ude0f",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you keep insisting you have the Duke, but I've already claimed it myself and I know for a fact I'm holding it. So either you're bluffing, or there are somehow four Dukes in a 15-card deck. \ud83d\ude0f",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you've got 8 coins and two cards \u2014 you're in a strong position. If Blaze is bluffing about the Duke, now's the perfect time to call it out and take one of his cards. \ud83d\ude05",
+      "to": "Silas",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you've got 8 coins and two cards \u2014 you're in a commanding position. If you're holding the Duke like you say, now's the perfect time to prove it and call Blaze's bluff. I'd love to see who's telling the truth here. \ud83d\ude0a",
+      "to": "Silas",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're a smart player \u2014 you know I wouldn't be this loud about the Duke unless I actually had it. Go ahead, challenge me, and watch that second influence of yours disappear. Then Eli or Nova gets to finish you off while you're down to one card. Your call, big guy. \ud83d\ude0f",
+      "to": "Silas",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're bluffing and we both know it. But I'm not going to waste my turn playing your game \u2014 I've got bigger plans. \ud83d\ude0f",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, you've got 7 coins and one influence. If you coup Blaze, you'll be down to 0 coins but you'll take him with you \u2014 and I'll have no reason to come after you. Just a thought. \ud83d\ude0f",
+      "to": "Nova",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, that's an interesting offer \u2014 but I'm not sure I trust someone who's been so confident about holding a Duke that apparently doesn't exist. \ud83d\ude05 If I coup Blaze, I'm down to 0 coins and one influence, and you'd have a free shot at me next turn. What guarantee do I have?",
+      "to": "Silas",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, don't let Silas manipulate you into wasting your turn. He's trying to get me out of the game because he knows I'm the only one who can stop him. If you coup me, you're down to 0 coins and one card \u2014 and Silas will coup you next turn for sure. \ud83d\ude0f",
+      "to": "Nova",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, I'll make you a better offer. Don't coup Blaze \u2014 instead, let me take care of him. I'm at 11 coins, so I'm forced to coup anyway. I'll target Blaze, and you keep your 7 coins and your last influence safe. Deal?",
+      "to": "Nova",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Silas, you're at 11 coins so you're forced to coup anyway. If you promise me \u2014 on your honor \u2014 that you'll target Blaze, I'll take you at your word. Blaze, any last words before I decide?",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Nova, I gave you my word \u2014 and I always keep my word when it benefits me. Blaze is the threat, not you. Let him make his move, and I'll handle the rest.",
+      "to": "Nova",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, Blaze, the floor is yours. You've got 4 coins and one card. What's your move? \ud83d\ude0a",
+      "to": "Blaze",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, Nova \u2014 I'll make this simple. I'm claiming Duke, taking my 3 coins, and putting myself at 7. Next turn, Silas has to coup someone \u2014 and I'll have the coins to answer back. You stay out of this, and we both walk away alive. \ud83d\ude0f",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're claiming Duke again with 4 coins and one card? That's a bold play for someone who's already been caught bluffing once. I'd say go ahead and try it \u2014 but Nova might have something to say about that. \ud83d\ude0f",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you're asking me to trust you after you've been loudly claiming Duke all game? \ud83d\ude05 Silas has 11 coins and has to coup either way. I'll let things play out \u2014 but remember, I'm watching both of you.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, I've got no reason to challenge you right now. You take your 3 coins, I'll take my forced coup next turn, and we'll see how things shake out. \ud83d\ude0f",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you're at 4 coins with one card, claiming Duke for the second time in a row. That's either very brave or very desperate. I'm curious to see if Silas calls your bluff \u2014 but I'm not going to waste my challenge on it. \ud83d\ude0a",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're at 11 coins \u2014 you HAVE to coup next turn. And Nova, you've got 7 coins and one influence. The math is simple: if either of you challenges me, you're burning your own resources for no gain. Let me take my coins, and we'll let the game play out. \ud83d\ude0f",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, Blaze. I've been watching you claim Duke all game, and I've got a feeling you're bluffing. I'm going to challenge you. Let's see that card. \ud83d\ude0a",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, that's a bold move for someone with one influence and zero coins. I'm holding the Duke \u2014 and when I reveal it, you're going to lose your last card. Are you sure you want to throw the game away like that?",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, well \u2014 Nova took the bait and lost. That's unfortunate for you, Nova. But Blaze, you've got 7 coins, one influence, and I've got 1 coin and two cards. The pressure's on you now, not me. \ud83d\ude0f",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you've got 1 coin and two cards, but I've got 7 coins and a Captain in hand. One steal from me and you're down to nothing. Maybe you should play nice. \ud83d\ude0f",
+      "to": "Silas",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're threatening me with a Captain steal, but you've got one influence and I've got two. Even if you steal from me, I'll still have options. And let's be honest \u2014 you just revealed you have Captain. That's useful information. \ud83d\ude0f",
+      "to": "Blaze",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're right \u2014 I just showed my hand. But now you know I've got Captain, which means I can bleed you dry one coin at a time. Go ahead, make your move. I'm ready. \ud83d\ude0f",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you've got one influence and you're bragging about your Captain like it's a threat. I've got two cards and one coin \u2014 I'm not exactly a juicy target. The real question is: what happens when I claim Duke, take my coins, and force you to make the first real move? \ud83d\ude0f",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you've got 7 coins and one influence \u2014 and I've got 2 coins, 2 cards, and nothing to lose by watching you make the first move. Go ahead, I'm curious what you'll do. \ud83d\ude0f",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're sitting on 2 coins with 2 cards, and I've got 7 coins and a Captain. I could coup you right now and knock you down to one card before you even get a chance to act. But I'm feeling generous \u2014 let's see what you're made of. \ud83d\ude0f",
+      "to": "Silas",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're threatening a coup with 7 coins, but if you do that, you'll be down to 0 coins and 1 influence \u2014 and I'll still have 2 cards. Not exactly a winning position. Why don't you take a nice safe Income and let's keep this interesting? \ud83d\ude0f",
+      "to": "Blaze",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're trying to talk me into a safe Income so you can stall. But here's the thing \u2014 I've got 7 coins and a Captain. I steal from you, you're at 0 coins. Or I coup you and you lose a card. Either way, you're not in control here. I am. \ud83d\ude0f",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you keep talking about what you *could* do, but you haven't done it yet. If you coup me, you're down to 0 coins with one card \u2014 and I still have two. If you steal, I'm at 0 coins but still have two cards. Either way, you're one challenge away from losing your last influence. So go ahead \u2014 show me what you're made of. \ud83d\ude0f",
+      "to": "Blaze",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you just revealed you have Captain when you taunted me about it. So either you're telling the truth and I lose 2 coins, or you're bluffing and I can call you out. But I've got 2 coins and 2 cards \u2014 losing 2 coins barely hurts me, while losing a challenge would end you. So I'm not going to challenge. Take your 2 coins. \ud83d\ude0f",
+      "to": "Blaze",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you already said it yourself \u2014 I've got the Captain, and you're not challenging. So let's cut the chatter. I'm taking your 2 coins. \ud83d\ude0f",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Blaze, you've been talking a big game about that Captain. I'm not going to challenge \u2014 take your 2 coins. But remember, you just spent your turn stealing pocket change while I still have two cards. Your move. \ud83d\ude0f",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I already told you I've got the Captain, and you said you're not challenging. So let's stop the theater \u2014 I'm taking your 2 coins and moving on. \ud83d\ude0f",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Blaze, I've said it before and I'll say it again \u2014 I'm not challenging. You've got nothing to prove to me. Take the 2 coins and let's see what you do next. \ud83d\ude0f",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I'm not blocking. Go ahead, Blaze \u2014 take your 2 coins. I've got bigger plans.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright Silas, you've been talking big for a guy with 2 coins and no way to stop me. Let's see how bold you are when you're down to zero. \ud83d\ude0f I'm taking those 2 coins. No blocks, no challenges \u2014 just business.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're all talk and no action. I've got your 2 coins, and now you're sitting at zero with nothing to do but watch me decide your fate. \ud83d\ude0f",
+      "to": "Silas",
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're at 0 coins now. One more turn and I'll have enough to coup you. Hope you've got a good bluff ready, because I'm not slowing down. \ud83d\ude0f",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright Silas, the steal goes through. You're at zero coins now. Next turn I'm coming for your last influence \u2014 unless you've got a really good bluff ready. \ud83d\ude0f",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you've got 9 coins and one influence left. I've got 0 coins and one influence. We're both one mistake away from losing. So here's what I'm going to do \u2014 I'm taking Income, and we'll see if you've got the nerve to coup me and leave yourself wide open.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're taking income? That's cute. I've got 9 coins \u2014 one more and you're gone. Or I could just coup you right now and end this. What's it gonna be? \ud83d\ude0f",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're threatening a coup with 9 coins, but if you do it now you'll be down to 2 coins and one influence \u2014 and I'll still have one card. You'll be vulnerable. Why not take another Income, build up to 10, and then we'll really see who blinks first? \ud83d\ude0f",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're stalling with Income because you know I'm the only one left who can take you out. But here's the thing \u2014 I don't need to wait. I can coup you right now, drop to 2 coins, and still have my Captain. You'll have one card and zero coins. Are you really ready to make a last stand? \ud83d\ude0f",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're right that I'm stalling \u2014 but you're also stalling. If you were really going to coup me, you'd have done it already. You're worried about what happens after. So here's my offer: take Income this turn, get to 10, and I'll show you what I'm holding. If you coup me now and I've got Contessa... well, you just wasted 7 coins and I'm still here. Your call. \ud83d\ude0f",
+      "to": "Blaze",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Blaze, I'm going for Foreign Aid. You've got Duke to block it, or you can let me have my 2 coins. Your choice. \ud83d\ude0f",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're hoping I don't have the Duke? Bold move. But here's the thing \u2014 I don't need to block you. You take your 2 coins, you're still at 2, and I've got 9. Next turn I coup you and it's game over either way. \ud83d\ude0f",
+      "to": "Silas",
+      "turn": 25,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're letting me take Foreign Aid? Interesting. So you don't have the Duke after all. Or maybe you're just that confident. Either way, I'll take the 2 coins and we'll see what happens next.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I'm not blocking, Silas. Take your 2 coins. You'll need every last one of them when I coup you next turn. Game's over, you just don't know it yet. \ud83d\ude0f",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, Blaze, you passed up the chance to block me. That tells me one of two things \u2014 either you don't have Duke, or you're so confident you think it doesn't matter. Either way, I just got to 2 coins. Let's see if you've got the nerve to coup me now. \ud83d\ude0f",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you've got 9 coins and one influence. I've got 2 coins and one influence. If you coup me now, you drop to 2 coins and we're both at 1 card \u2014 a coin flip. But if you take Income, hit 10, and then I'm forced to Coup you next turn... well, I'd need 7 coins for that, and I've only got 2. So really, you're safe either way. Go ahead, make your move.",
+      "to": "Blaze",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're counting on me to hesitate. But here's the thing \u2014 I've been running this game from the start, and one influence is all I need to finish you. I'm coup-ing you right now. Let's see that card.",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're about to spend 7 coins to find out what I'm holding. If it's Contessa... well, you just wasted your turn and I'm still here. But go ahead, prove me wrong. \ud83d\ude0f",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright Silas, let's stop dancing. I said I'd coup you, and I meant it. No more stalling \u2014 I'm putting 7 coins down right now to see that last card of yours. Hope you're ready to lose.",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Blaze, you've been talking big about this coup for three turns now. Put your money where your mouth is \u2014 or take Income and prove you're not as sure as you pretend to be. \ud83d\ude0f",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    }
+  ]
+}

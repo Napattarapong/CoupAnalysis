@@ -1,0 +1,3953 @@
+{
+  "game_id": "20260520_180022_803467",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Rook",
+          "cards": [
+            "Captain",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Silas",
+          "cards": [
+            "Captain",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Cedric",
+          "cards": [
+            "Duke",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Vex",
+          "cards": [
+            "Ambassador",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Milo",
+          "cards": [
+            "Contessa",
+            "Duke"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Rook"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Rook",
+      "actual_cards": [
+        "Captain",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Silas",
+      "action": "Captain",
+      "turn": 2
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Duke",
+      "turn": 2
+    },
+    {
+      "type": "challenge_result",
+      "message": "Silas had Captain. Rook loses influence.",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Captain"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Rook",
+      "success": true,
+      "message": "Success",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 3
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Cedric",
+      "action": "Duke",
+      "turn": 3
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Captain",
+      "turn": 3
+    },
+    {
+      "type": "challenge_result",
+      "message": "Cedric had Duke. Rook loses influence.",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Rook",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Milo"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Captain",
+      "target": "Cedric",
+      "actual_cards": [
+        "Ambassador",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 4
+    },
+    {
+      "type": "challenge",
+      "challenger": "Silas",
+      "player": "Vex",
+      "action": "Captain",
+      "turn": 4
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Captain",
+      "turn": 4
+    },
+    {
+      "type": "challenge_result",
+      "message": "Vex had Captain. Silas loses influence.",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Ambassador"
+      },
+      "s2_decision": {
+        "block_with": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 4
+    },
+    {
+      "type": "block",
+      "blocker": "Cedric",
+      "player": "Vex",
+      "action": "Captain",
+      "block_card": "Ambassador",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Captain",
+      "target": "Cedric",
+      "success": false,
+      "message": "Blocked by Cedric",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Silas"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Assassin",
+      "target": "Silas",
+      "actual_cards": [
+        "Ambassador",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 7
+    },
+    {
+      "type": "block",
+      "blocker": "Silas",
+      "player": "Cedric",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 7
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Cedric",
+      "blocker": "Silas",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 7
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Ambassador",
+      "turn": 7
+    },
+    {
+      "type": "challenge_result",
+      "message": "Player Silas has Contessa. Player Cedric loses influence.",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Assassin",
+      "target": "Silas",
+      "success": false,
+      "message": "Player Silas has Contessa. Player Cedric loses influence.",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Assassin",
+      "target": "Cedric",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 10
+    },
+    {
+      "type": "challenge",
+      "challenger": "Cedric",
+      "player": "Silas",
+      "action": "Assassin",
+      "turn": 10
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Assassin",
+      "turn": 10
+    },
+    {
+      "type": "challenge_result",
+      "message": "Silas had Assassin. Cedric loses influence.",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 10
+    },
+    {
+      "type": "action_error",
+      "player": "Silas",
+      "action": "Assassin",
+      "error": "Cannot choose from an empty sequence",
+      "turn": 10
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Cedric",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Silas"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Coup",
+      "target": "Silas",
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Captain",
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Coup",
+      "target": "Silas",
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Silas",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Ambassador"
+      ],
+      "was_bluff": true,
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 16
+    },
+    {
+      "type": "challenge",
+      "challenger": "Vex",
+      "player": "Milo",
+      "action": "Duke",
+      "turn": 16
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Ambassador",
+      "turn": 16
+    },
+    {
+      "type": "challenge_result",
+      "message": "Milo had Duke. Vex loses influence.",
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Milo"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Milo",
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": true,
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 17
+    },
+    {
+      "type": "block",
+      "blocker": "Milo",
+      "player": "Vex",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Milo",
+      "success": false,
+      "message": "Blocked by Milo",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Assassin",
+      "target": "Vex",
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 18
+    },
+    {
+      "type": "block",
+      "blocker": "Vex",
+      "player": "Milo",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Assassin",
+      "target": "Vex",
+      "success": false,
+      "message": "Blocked by Vex",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": true,
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Cedric",
+          "coins": 5,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 9,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Assassin",
+      "target": "Vex",
+      "actual_cards": [
+        "Contessa",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 20
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Ambassador",
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Assassin",
+      "target": "Vex",
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Vex",
+      "turn": 20
+    },
+    {
+      "type": "game_over",
+      "winner": "Milo",
+      "turns": 20
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Rook",
+      "message": "I'll take the Duke's tax. Three coins to the treasury, gentlemen.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Bold move, Rook. Claiming Duke on the first turn takes nerve. Let's see if anyone's feeling brave enough to call it.",
+      "to": "Rook",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook's got nerve, I'll give him that. But claiming Duke on turn one is a bold bluff or a boring truth. Either way, I'm not wasting a challenge on it yet.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook's talking big for a man who's either got the Duke or is about to get caught with his hand in the cookie jar. I'll let it slide this time, but I've got my eye on you.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Well, Rook, Duke on turn one... that's a spicy claim. I suppose we'll find out soon enough if you're actually holding those cards or just trying to get a head start.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "I'm holding the Duke, plain and simple. Anyone who wants to waste their influence on a challenge is welcome to try \u2014 I'll gladly take your card and add it to my collection.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook talks with confidence, but confidence is cheap in Coup. Still, I'm not about to burn influence on a first-turn Duke claim. Let him have his coins\u2014I'll be watching when it matters.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook's confidence is interesting, but first-turn Duke claims are statistically more likely to be true than false \u2014 three copies in the deck, after all. I'll let the math play out.",
+      "to": "Rook",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Three Dukes in the deck, sure, but Rook's awfully eager to collect taxes first thing. I'm not calling it yet, but I'll be watching that coin stack like a hawk.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Rook's got me nervous \u2014 three Dukes in the deck, sure, but he's awfully eager to set the pace. I think I'll hold my fire for now, but I've got my suspicions.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Silas, you're up. I'm curious to see what you reach for \u2014 income, foreign aid, or something with a bit more bite. Don't keep us waiting too long.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, Rook. Since you're so eager to see what I'll do \u2014 let's keep things simple for now. I'll take the income. One coin, no fuss, no bluff to pick apart.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, income is safe but slow. If you're looking to build momentum, there are faster ways to get coins \u2014 just saying.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, income's safe but boring. If you want to make a real statement, try something with a little more spice. Rook's already thrown down the gauntlet with that Duke claim \u2014 might be time to show him he's not the only one with nerve at this table.",
+      "to": "Silas",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Silas, income is safe and all, but you've got 2 coins now \u2014 one more turn of income and you're still nowhere. If you want to keep up with Rook's little tax scheme, you might need to take a risk sometime.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Captain, huh? Interesting choice, Silas. I've got a Captain of my own, and I'm not afraid to prove it. Anyone want to guess whether he's got the nerve to actually show his card?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've got the Captain, Rook. If you're holding one too, then we both know how this works \u2014 I steal, you claim to block, and then someone gets to decide if they want to call a bluff. I'm comfortable with my hand.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas claims Captain, Rook claims Captain to block. That's two Captains in a room where only three exist in the whole deck. The math is getting interesting. I'll let the two of you sort it out \u2014 no need for me to jump into that fire.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Two Captains on turn two? That's rich. I'm holding one too, which makes three Captains in play \u2014 and there's only three in the deck. Someone's definitely bluffing here, and I've got my money on it being the guy who already claimed Duke.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Three Captains already? That's... well, that's basically the whole deck, isn't it? Someone's about to lose a card, and honestly I'm not sure who I'd put my money on.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "You heard me, Silas \u2014 I'm blocking your steal with my Captain. If you want to call my bluff, go ahead and challenge. Otherwise find another target.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook, you're already down a Duke and now you're claiming a Captain too? That's a bold position for someone with one card left. I'm not calling it yet \u2014 but I'd think carefully about how much you want to escalate this.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook, you're sitting on one card and you've already lost a Duke. Claiming a second character \u2014 Captain \u2014 with only one influence left is a high-risk play. Silas, if you're confident in your Captain, the math favors a challenge here. I'm just observing the odds.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, Rook, you're on your last card and you're claiming Captain after already losing a Duke? That's a pretty expensive bluff to die on. Silas, if you're smart, you'll call him on it \u2014 I'd love to see that second influence hit the table.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, so Rook's down to one card and he's blocking with a Captain after already losing a Duke? That's... that's either the bravest play I've seen or a massive bluff. Silas, if you've really got the Captain, a challenge here sends Rook packing. No pressure though \u2014 I'm just saying what everyone's thinking.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Cedric, you've been quiet while everyone else has been pointing fingers. What's your play \u2014 income, or are you feeling bold enough to try something with some teeth?",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Cedric, I'd be curious to see if you're going to follow Rook's lead with a Duke claim, or if you've got something else in mind. Either way, I've got my Captain ready in case anyone gets too grabby with my coins.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook, you're down to one card and already lost a Duke. Silas, you've got a confirmed Captain. I'm sitting on two cards and I like my position. I think I'll take the safe route for now \u2014 Income. No need to overcomplicate things on turn three.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, so Cedric's just taking income? After all that chatter about math and odds? Man, I was hoping for some fireworks. Guess I'll just sit here with my two coins and... think about my options.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Cedric, income's safe but safe doesn't win games. With 2 coins you're still a turn away from any real play. If you've got a Duke in that hand, now's the time to use it.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Cedric, you were just lecturing me about risk and now you're claiming Duke yourself? After one Duke is already in the graveyard? I'm calling your bluff \u2014 challenge it, let's see that card.",
+      "to": "Cedric",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, well \u2014 Rook challenging Cedric's Duke. One Duke already revealed, two left in the deck. Cedric, if you've got it, Rook just lost his last card. If you don't... well, that's a quick exit for you too. Either way, someone's leaving the table.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I do hold the Duke, Rook. You're on your last card and you're betting it all on a hunch. I respect the aggression, but the math isn't on your side this time.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook's already got one foot out the door, and he's betting his last card on this challenge. Cedric, if you're telling the truth, we're down a player. If you're bluffing... well, that's a two-for-one special. Either way, I'm just here for the show.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Man, this is intense. Rook's got nothing to lose and everything to gain here. Cedric, if you're bluffing, now would be a spectacular time to fold. But if you're telling the truth... well, Rook, you're about to have a very bad day.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you've got 2 coins and two cards. Plenty of options \u2014 though I'd suggest you avoid trying to steal from me. My Captain's already been proven once today.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, I appreciate the warning about your Captain, but you're holding 4 coins \u2014 that's a tempting target for someone with my particular skills. Let's see how the turn plays out.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, I've got 2 coins and a couple of options. Cedric, you're sitting pretty with 5 coins after that Duke claim. Milo, you've been quiet. Silas, you warned me off your coins... but I'm thinking maybe I should test that Captain of yours. What's it worth to you if I look elsewhere?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've been awfully quiet while the rest of us have been trading threats. With 2 coins you're not much of a target, but I don't trust quiet players. How about we make a deal \u2014 you tell me what you're holding, and I'll leave your coins alone for now.",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo's not answering, so I'll just take the safe route. Income. Let's see what you all do when it's your turn.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex claiming Captain against Cedric... bold move right after Cedric proved he had a Duke. If Cedric's got that Duke, he could be sitting on 8 coins soon. Vex, are you trying to slow him down, or are you hoping nobody notices you're bluffing?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, you're trying to steal from me right after I proved I had a Duke? That's either very brave or very foolish. If I'm holding a Captain or Ambassador to block you, this could get expensive for you. What do you think the odds are that I'm not holding one of those?",
+      "to": "Vex",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you're asking about odds? Well, one Duke's already in the graveyard, and you just proved you're holding another. That leaves one Duke and two Captains in the deck. I'm holding a Captain \u2014 so unless you're holding the last Captain or an Ambassador, you can't block me. And I know exactly what my cards are.",
+      "to": "Cedric",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Whoa, okay, so Vex is claiming Captain against Cedric who just proved he has a Duke... and Vex says they're holding a Captain? That's... that's either really confident or really risky. I mean, Cedric could be holding anything with that second card.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex is awfully confident about that Captain claim. One Captain already in the graveyard, and I'm holding the other one myself. So unless you're holding the last copy, Vex... well, that'd be quite the coincidence, wouldn't it?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're claiming Captain against Cedric, and you said you're holding one yourself. But I already revealed I'm holding the other Captain. So unless Cedric is holding the third copy... you might want to reconsider before this gets messy.",
+      "to": "Vex",
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, Silas just claimed he's holding the other Captain. That means there's only one Captain left in the deck \u2014 the one you're supposedly holding. And I'm holding the Ambassador, not a Captain. So if Silas is telling the truth about his Captain, you're bluffing. And if I challenge your block... well, that's a quick way to lose a card, isn't it?",
+      "to": "Vex",
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, so Silas claims he's holding the other Captain, and Cedric says he's holding Ambassador. That's a neat story, but let's think about this \u2014 I've already proven I can back up my claims once today. Are you really willing to bet a card on whether I'm telling the truth or not?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay wait, so Silas says he's got a Captain, Vex claims she's got the third one, and Cedric says he's got Ambassador... that's a lot of claims flying around. Vex, if Silas really does have that Captain, you're either telling the truth or about to lose a card. I'm just sitting here with my 2 coins trying to figure out who's bluffing who.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, you're asking if I'm willing to bet a card. The real question is \u2014 are you willing to bet yours? Silas has already shown he's truthful once today, and I'm telling you straight up I've got the Ambassador. That leaves one Captain unaccounted for, and you're claiming it. If I challenge your block and you're bluffing, you lose a card. If you're telling the truth, I lose one. I like those odds when the math says you're likely bluffing.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you've been quiet through all that chaos. With 2 coins and 2 cards, you're in a good spot. Just remember \u2014 I've got one card left and nothing to lose if someone tries something funny.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're the only one with a full hand and low coins \u2014 that's a safe position. But Silas is down to one card and talking tough. If I were you, I'd take the income and see how things shake out. No need to make enemies when you're not the threat.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've got a full hand and everyone's been running their mouths trying to figure out who's got what. All I know is Silas already lost a Captain once today, and now he's claiming he's got another one. Funny how that works.",
+      "to": "Milo",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Yeah, so everyone's been making big claims and I'm just... I've got 2 coins, right? I think I'll just play it safe for now. Income, no need to ruffle feathers.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you're smart to play it safe. But don't forget \u2014 Vex and Cedric have both been very confident about their cards. One of them is almost certainly bluffing, and when that house of cards falls, the real power play will be who's got coins to act.",
+      "to": "Milo",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you're claiming Duke right after Cedric proved he had one? That's a bold play for someone who just said they'd play it safe. I'm curious \u2014 are you really holding that last Duke, or are you hoping nobody's got the nerve to call you out?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you just said you'd play it safe with Income, and now suddenly you're claiming Duke? That's quite the pivot. There's only one Duke left in the deck \u2014 and I'm holding it.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Hold on, Milo. You just told us you'd take Income, and now suddenly you're a Duke? That's quite the 180. And Cedric's already claiming he's holding the last Duke. So either one of you is bluffing, or the deck has more copies than I thought.",
+      "to": "all",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look, I know I said I'd play it safe, but sitting here with 2 coins while everyone else is building up... I need to catch up somehow. And yeah, Cedric proved he had a Duke earlier, but that was one use \u2014 who says he didn't swap it out with Ambassador later? I'm holding the last Duke, plain and simple.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you're making a pretty convenient pivot. Cedric proved he had Duke once, and now he's claiming he still has it. You're both claiming the same card, and there's only one left. One of you is lying \u2014 and I'm inclined to believe the person who's already proven it once today.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've only got one card left, but I've got 4 coins and plenty of options. The question is who wants to test whether I'm holding what I claim.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, you're down to one card and you're talking like you've got all the leverage. I've got 5 coins and two cards \u2014 one of which I've already proven. If you're thinking about an assassination, just remember the Contessa block is always an option. And if you're thinking about stealing from me, you already saw how that went last time.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're sitting on 4 coins with one card and you're trying to look tough. I've got two cards and I remember exactly who cost me a Captain earlier. What's it gonna be \u2014 Income like a sensible man, or something flashy that gets you eliminated?",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Silas, you've got one card and 4 coins \u2014 that's just one turn of Duke away from a Coup. But you're also one bad challenge from being out of the game. I'm just saying, if you're feeling bold, maybe aim at someone who's already lost a card this game, not the guys with full hands.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Cedric, you've got 5 coins and proven cards, but that makes you the biggest target once someone hits 7. Milo, you're right that I'm one bad challenge from elimination \u2014 but I'm also one good play from winning this whole thing. I think I'll take the safe route for now and see who blinks first.",
+      "to": "all",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Cedric, you've got 5 coins and a proven Duke. If I were you, I'd take that income and build toward a Coup \u2014 no need to give anyone a reason to challenge you when you're already ahead.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, you're not wrong \u2014 I'm in a strong spot. But sitting on 5 coins and taking Income feels like I'm giving everyone else time to catch up. I think I'll make a real play here.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Cedric, you've been talking big about that Duke of yours. If you're really holding it, there's nothing to worry about \u2014 but if you're bluffing, Silas and I both know there's only one left and I'm the one holding it.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Cedric, if you're smart, you'll take that Income and let Milo and Vex fight over who's bluffing. You've got the strongest position at this table \u2014 don't throw it away on a flashy move that gets you challenged.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, you're awfully confident about that Duke for someone who just flipped his story five seconds ago. I've already proven mine once. If you want to test who's bluffing, go ahead and challenge me \u2014 but I'd think twice before losing a card over a hunch.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Cedric, you're assassinating me? The guy with one card? That's either a very confident play or a very desperate one. I've got one card left, and I'm telling you right now \u2014 it's a Contessa. You're about to waste 3 coins and lose a card if you follow through.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, I've got 5 coins and two cards. You've got one card and you're claiming Contessa. If that's true, I lose 3 coins and you survive. If it's not, you're out of the game. I like those odds.",
+      "to": "Silas",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, if you really had Contessa you'd have shut this down fast instead of blabbing about it. You're bluffing with nothing left to lose \u2014 and Cedric's going to call you on it.",
+      "to": "Silas",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Hang on, Cedric \u2014 you're spending 3 coins to go after Silas, the guy with ONE card and nothing to lose? If he's bluffing, sure, you knock him out. But if he's actually holding Contessa, you just wasted your turn and made yourself a target. I've got 5 coins and two cards, and I'm watching very closely.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're awfully eager to see me lose my last card. Almost like you want Cedric to waste his coins so you can take the lead. But I'll say it one more time \u2014 I'm holding Contessa. Cedric, you can pay 3 coins to find out the hard way, or you can back off and let someone else make the first mistake.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've already told you what I'm holding. If you want to waste 3 coins and hand the game to Milo or Vex, go ahead and try the assassination. But I'm not bluffing \u2014 that Contessa is real.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, you've been very insistent about that Contessa. Almost too insistent. But I'm not here to gamble on your word \u2014 I'm here to make the mathematically sound play. Let's see if you're telling the truth.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you talk too much. If you really had Contessa you'd just let him waste his coins and laugh about it. The fact that you're begging tells me everything I need to know.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Silas, you're talking way too much for someone who actually has Contessa. If I were holding it, I'd just smirk and let Cedric waste his coins. But here's the thing \u2014 I AM holding Contessa, and watching you squirm makes me think you're not.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, Cedric. You want to see my card? Fine. I'm blocking your assassination with Contessa. Go ahead and challenge if you think I'm bluffing \u2014 but I'm not. And if you don't challenge, your 3 coins are wasted.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, you've got 2 coins and two cards. If you're smart, you'll take Income and let the rest of us sort ourselves out. No need to make a flashy move when you're not in danger yet.",
+      "to": "Vex",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Cedric, you're right that I'm not in danger \u2014 but you're forgetting I owe Silas for that challenge a few turns back. He's down to one card and I'd love to be the one to finish it. Careful who you give advice to.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, if you're thinking of going after Silas with a Captain or Assassin, just remember \u2014 I've got 5 coins and two cards sitting here. Take the Income, build up, and let's see what Cedric does next. No need to rush.",
+      "to": "Vex",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, you're right that Silas cost you a card. But revenge plays are how you end up dead before the final round. You've got two cards and two coins \u2014 that's a solid position. Don't burn it on sentiment.",
+      "to": "Vex",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're sitting on one card and I haven't forgotten that challenge. Milo and Cedric can give me all the advice they want \u2014 I'll do what I please. Let's see who's actually got the guts to do something this round.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex is claiming Ambassador after just watching me survive a challenge. Interesting timing. Anyone feeling lucky enough to call that bluff?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, you've got two cards and you're going for Ambassador after watching me lose a card on a challenge? That's either a smart play to get real cards, or a very convenient bluff. I'm curious \u2014 anyone else want to test that claim?",
+      "to": "Vex",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "I'm literally holding Ambassador, you paranoid fool. If you or anyone wants to waste a card challenging the truth, be my guest. I'd love to see who's brave enough to test me after watching Cedric just eat his own challenge.",
+      "to": "Silas",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex is practically daring someone to challenge her. That's either the confidence of truth or the bravado of a good bluff. Me? I've only got one card left \u2014 I'm not wasting it on a guess. But if someone else wants to test her, I'll happily watch.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Vex, you're practically begging for a challenge. That's either a very confident truth or a very clever bluff. But I just lost a card on a challenge \u2014 I'm not about to lose another on a guess. Let's see if someone else has the stomach for it.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, Milo, the floor's yours. Five coins, two cards \u2014 plenty of options. I'm just sitting here with one card and a Contessa that's already been proven real. Whatever you're planning, make it count.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, five coins and two cards is a strong position. If you're smart, you'll take Duke and build up \u2014 let Vex and Silas waste their energy on each other. I've got my eyes on the long game.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've got 5 coins and a decision to make. Whatever you do, just make sure it doesn't look like you're ganging up on me \u2014 I've got a long memory for that sort of thing.",
+      "to": "Milo",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, okay, everyone's watching me... 5 coins, 2 cards, everyone's got advice. Alright, I'm just gonna do what makes sense \u2014 Duke, take my 3 coins, build up nice and safe. Nothing flashy, no drama. Cedric's right, let's see the long game.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, Duke's a safe play \u2014 8 coins puts you in striking distance of a Coup. I'm just sitting here with one card and nothing to prove. Take your coins and let the rest of us figure out who's next.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, two Dukes are already out of the deck. That leaves one Duke in the remaining five cards. Odds aren't exactly in your favor, but I'm too close to elimination to waste my last card guessing. Let's see if anyone else wants to test that claim.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas is right \u2014 two Dukes are already revealed, only one left in the deck. Milo, that's a 1-in-5 chance you're telling the truth. I just lost a card on a challenge, so I'm not rushing in blind, but someone might want to think hard about those odds.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, I've got a long memory and I'd rather not waste a card calling you out. But if you're bluffing with those odds, you're either very brave or very stupid. I'll let someone else test that theory.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Guys, come on... you're all ganging up on me with the math. Two Dukes gone, sure, but I've got the last one right here. I wouldn't be stupid enough to bluff when the whole table's counting cards, would I? ...Would I?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Milo, I've got one card left and I'm not about to waste it on a 1-in-5 gamble. But you're right \u2014 bluffing with those odds would be reckless, and you don't strike me as reckless. I'll let it slide.",
+      "to": "Milo",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, 5 coins and one card. Cedric's down to one influence too. Milo's sitting pretty at 8 coins. Vex has two cards and keeps talking big. I'm thinking it's time to thin the herd a little.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, you're down to one card just like me. If you're thinking of making a move, just remember \u2014 whoever wins that exchange might end up handing the game to Milo. Let's not be hasty.",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you've got 5 coins \u2014 that's an Assassin shot if you want it. But Cedric's right, we're all circling Milo at 8 coins. Maybe we should think about who's actually ahead before we start taking potshots at each other.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Silas, look... I'm sitting on 8 coins and two cards. If you try anything against me, I can Coup you next turn and you're gone with one influence. Let's not make enemies here \u2014 take a shot at Vex if you've got to shoot someone.",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you're threatening to Coup me if I touch you, but Vex is the one with two cards and a big mouth. Cedric's practically dead on his feet. I think we both know who the real threat is here.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Cedric, I'm holding the Assassin and you know it. I've got 5 coins and one card \u2014 I'm not bluffing when I can just prove it. You're down to one influence and I'm taking it. Anyone want to waste a card challenging a truth?",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Silas, you're right \u2014 I just lost a card challenging your Contessa, so I know you're not afraid to tell the truth. But you also know I'm holding Assassin myself. If you're bluffing, I'll call it and you're out. If you're not... well, I'm down to one card either way, so I've got nothing to lose by calling your bluff.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're threatening Cedric with an Assassin you claim to hold \u2014 but he's already lost a card calling your bluff once, so he's desperate enough to call again. Let's see if you've got the nerve to follow through.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Silas, you're really going after Cedric with Assassin? That's 3 coins from your 5, leaving you at 2 \u2014 then I could Coup you next turn with my 8 coins if I wanted to. Are you sure you want to be that exposed?",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Cedric, I just proved I had Contessa when you challenged me. Now I'm proving I have Assassin. You're down to one card \u2014 I'm not bluffing, I'm finishing what I started. Anyone who challenges this is losing a card for nothing.",
+      "to": "Cedric",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, no one challenged. Smart choice. Cedric, I'm sorry it has to be you, but someone's got to go first. Any last words before I pull the trigger?",
+      "to": "Cedric",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've got a question for you, Silas. You're about to kill the guy with one card left, leaving yourself at 2 coins and one influence. Milo's got 8 coins and two cards. Once Cedric's gone, what's stopping Milo from Couping you next turn and handing himself the win?",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex makes a good point \u2014 Silas, if you take out Cedric, you're at 2 coins and one influence staring down my 8-coin Coup. But here's the thing: I'm not your enemy. Let Cedric live, and we can all focus on Vex who's got two cards and keeps trying to pit us against each other.",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, Milo, you're both trying to talk me out of this, but you've got your own agendas. I'm taking Cedric out \u2014 that's settled. The question is what happens after, and I've got a few coins and a card left to deal with whoever comes at me next.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, I've got nothing against you taking out Cedric \u2014 he was dead weight anyway. But once he's gone, remember Milo promised he'd Coup you. I'm your best ally now: I'll help you deal with Milo if you don't come after me next.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're sitting at 2 coins with two cards and you've been playing peacemaker all game. Milo's got 8 coins and two cards \u2014 he's the one who can end this. Maybe we should be talking about what you're planning to do with your turn instead of what I did with mine.",
+      "to": "Vex",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright Silas, fair enough. I'm at 2 coins \u2014 not enough to do anything flashy. I'll take some Income and build up like a good little politician. No need to get jumpy.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you said you'll take Income \u2014 that's slow and steady, but I've got 8 coins and I'm watching. You and Silas both know if I Coup either of you, that's one influence gone. Let's not get rash, okay?",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you've got the biggest pile of coins at the table, and you're trying to sound reasonable. But we all know the moment you hit 10, someone's getting Couped. Maybe we should all be thinking about how to handle that instead of threatening each other.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I said I'd take Income, but honestly? That's boring. Let's shake things up \u2014 I'll claim Duke and grab 3 coins. Anyone feeling brave enough to challenge?",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you've got 8 coins and two cards. If you Coup me, I'm down to zero and you've wasted 7 coins on a one-influence player. But if you Coup Vex, we can both go after each other and you'll have the advantage. Think about it.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, Silas is trying to point you at me, but think about it \u2014 I've got 3 coins and two cards, he's got 2 coins and one card. If you Coup me, you're down to 1 coin and he'll steal from you or assassinate you next turn. If you Coup him, he's dead and it's just us two.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, both of you are making good points. Vex, you say Silas is one influence and easy pickings. Silas, you say Vex has two cards and I should focus there. I've got 8 coins\u2014enough to Coup either of you. But you're both trying to save yourselves. So here's what I'll do: I'll play it safe and take 3 coins as Duke. No one's challenging that, right?",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Milo, you're at 8 coins now. If you take Duke, you'll be at 11 next turn and forced to Coup someone. Might as well Coup now and keep control of the choice.",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, Silas is desperate \u2014 he's got one card and he's trying to talk you into wasting your Coup on me so he can slip through. If you take Duke now and hit 11, you're *forced* to Coup anyway. Why not just Coup him now and be done with it?",
+      "to": "Milo",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've got 8 coins and I see you sweating. You claimed Duke last turn and nobody blinked. How about I claim Duke too, grab 3 coins, and we both just keep building? No need for anyone to get reckless.",
+      "to": "Milo",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you're welcome to claim Duke \u2014 I won't challenge. But remember, if you're bluffing and I catch you later... well, let's just say I've got a Duke in my back pocket and I'm not afraid to use it.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you keep hinting you've got a Duke, but I'm calling your bluff \u2014 I'll take my 3 coins as Duke right now. Anyone want to test me?",
+      "to": "Milo",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you're really doubling down on that Duke claim, huh? I told you I won't challenge, so go ahead \u2014 take your 3 coins. But I'll be watching what you do next turn.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, no challengers. Duke it is \u2014 3 coins for me. Simple enough.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Ambassador, huh? That's interesting timing, Vex \u2014 you just claimed Duke and now you want to swap your cards? Sounds like you're nervous about someone catching you in that bluff.",
+      "to": "Vex",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you just loudly claimed Duke and took 3 coins \u2014 and now you're switching to Ambassador? That's a pretty quick pivot. I'm thinking maybe you don't actually have either card...",
+      "to": "Vex",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you went from claiming Duke to claiming Ambassador last turn \u2014 that's a real quick change of heart. I've only got 1 coin so my options are limited, but I'm watching you closely.",
+      "to": "Vex",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, I've only got 1 coin so my options are pretty limited. I'll just take Income and build up slowly. No need for anyone to panic.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've been watching me like a hawk and I respect that. But here's the thing \u2014 I just swapped into two Ambassadors, so if you try to steal from me, I'll block it clean. Might as well take my Income and let's see what you do next.",
+      "to": "Milo",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you say you've got two Ambassadors now? That's convenient timing. I'm holding something that counters Ambassadors pretty well, so... maybe think twice before you try anything cute this turn.",
+      "to": "Vex",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you keep hinting you've got answers for everything I do, but you've only got 2 coins and I've got 3. I'll take my Income, build up steady, and we'll see who blinks first.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you're right that I've only got 2 coins, but I've still got both my cards and you don't know what they are. You going to take Income again, or are you feeling bold enough to try something?",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you're the last one standing against me. Two cards each, and I've got more coins. How about you just let me take my Income in peace and we dance another round?",
+      "to": "Milo",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've been circling this whole game like a patient predator \u2014 but you're at 2 coins and I just took 3 as Duke. You gonna challenge me and find out, or are we both gonna keep pretending?",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you just took 3 coins claiming Duke \u2014 and I actually *have* a Duke right here. So either you're holding the other copy, or you're bluffing and I can call you out right now. What do you think? Do you want to risk losing a card?",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you say you've got a Duke. Maybe you do, maybe you don't. But I'm not afraid of a challenge \u2014 go ahead and try me if you think I'm bluffing. Otherwise, I'm taking my 3 coins and moving on.",
+      "to": "Milo",
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, here's the thing \u2014 I actually do have a Duke, and you're claiming Duke right after I just hinted at it. If I challenge you and you're bluffing, you lose a card. If I'm wrong, I lose one. But I've been watching you flip-flop between Duke and Ambassador all game... and honestly, you're making me nervous enough that I'm just gonna let you take your coins. I'll catch you next round.",
+      "to": "Vex",
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you keep claiming you've got a Duke, but you didn't challenge me. Either you're bluffing or you're just talk. I've got nothing to hide \u2014 take your best shot or stop threatening me.",
+      "to": "Milo",
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've been running your mouth about having a Duke for two turns now and haven't backed it up once. I took 3 coins to your face and you let it slide. So either put up or shut up \u2014 I'm tired of the theatrics.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Vex, you want me to put up or shut up? Fine. I DO have a Duke. I've been holding it since the start. You took 3 coins in my face and I let it slide because I thought maybe you had the other copy. But now I'm starting to think you're full of it.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you keep saying you've got a Duke but you've let me walk all over you twice now. If you really had it, you'd have challenged me already. I think you're the one bluffing, and I'm calling your whole act out.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you're all talk. You had your chance to challenge me twice and you blinked both times. I'm done listening to your Duke story \u2014 make your move or fold.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've been dancing around this whole game. It's just you and me now, so stop the act. Make a move \u2014 any move \u2014 and let's settle this like players.",
+      "to": "Milo",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've been claiming Duke all game but never had the guts to challenge me when I took it. Now you're the one claiming it? I think you're bluffing \u2014 but I'm not gonna waste my challenge on you if you're not. Go ahead and take your coins, I'll catch you next turn.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you're right I didn't challenge you before \u2014 and I let you talk me out of it. But this time it's ME taking the Duke action, and I actually have the card. So go ahead and challenge if you want, but I'm taking my 3 coins.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you've been talking about that Duke for three turns now and never pulled the trigger. I think you're running the same bluff you accused me of. I'm calling your challenge bluff \u2014 go ahead, take your 3 coins. But I'll remember this.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look, Vex, I know I've been talking a big game about this Duke, but I swear I'm not bluffing this time. I actually have it. I just... I didn't want to risk a challenge before because I wasn't sure. But now I am. So if you want to call me out, go ahead \u2014 but you'll be the one losing a card.",
+      "to": "Vex",
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright Milo, you're begging me to challenge you. That's either genius double-bluff or you're sweating bullets. I've got two Ambassador cards and I know there's only one Duke left in the deck... so if you really have it, prove it. I'm challenging you.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you just cost me an Ambassador with that challenge. I don't forget that. Now it's just you and me, and I'm coming for payback.",
+      "to": "Milo",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, I know you're upset about losing that Ambassador, but now it's just us and I've still got two cards. You've got one. Maybe we can talk this out before you waste your turn trying to coup me?",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "You want to talk it out, Milo? Fine. I'll make you a deal \u2014 you let me take my coins this turn without a fuss, and maybe I won't spend my next 7 on your face. But cross me again and I'll make sure you're the one packing up next.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, look \u2014 you're threatening me with a Coup, but you've only got 6 coins. That's one turn of Income or Foreign Aid away. Meanwhile I've got two cards and you've got one. Let's not be hasty here.",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you're right I'm one coin short of a Coup. But I've still got options \u2014 and I'm not afraid to use that Ambassador to rebuild while you sit on your pile of coins playing patty-cake.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've got one Ambassador left, and I just paid 3 coins to send an Assassin your way, Milo. You gonna Contessa that, or are you gonna let me settle the score?",
+      "to": "Milo",
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex... you're really going after me with an Assassin? You just lost an Ambassador calling my bluff, and now you're down to one card. If you're bluffing this Assassin... well, I've got a Contessa and I'm not afraid to prove it. But if you actually have the Assassin, I'm toast either way. So go ahead \u2014 I'll block with my Contessa.",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "You're blocking with Contessa, Milo? Alright then \u2014 I challenge your Contessa. Let's see that card.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, wait \u2014 I was just talking, I didn't actually play my Contessa yet! You haven't even resolved your Assassin action fully, Vex. I said I'd block, but you jumped the gun challenging me before we even got to the blocking phase properly.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you talked yourself into a corner there. You said you'd block with Contessa \u2014 that's a claim. I'm holding you to it. Either you show it, or you lose a card. Don't try to weasel out now.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you said you were blocking with Contessa. That's a claim. I'm calling it \u2014 either show the card or lose one. No take-backs at this table.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, Vex. You want to see the Contessa? Fine. Here she is.",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Wait, Vex \u2014 you challenged my block BEFORE I even officially declared my Contessa block! The rules say the blocking phase hasn't even started yet, you jumped the gun!",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, okay, Vex, you called my bluff... I mean, my block. Look, I DO have the Contessa, I swear! I just got flustered because you jumped in so fast. But fine, you want to see her? I'll show you. Let's resolve this properly.",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, Vex. You want to see the Contessa? Fine. Let's settle this properly \u2014 I'm blocking your Assassin with my Contessa. Show's over.",
+      "to": "Vex",
+      "turn": 17,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Nice Contessa, Milo. Real convincing. Let's see how long your other card holds up.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Vex, nice try with that Assassin. Now it's just you and me. I'm going to take some coins and we'll see how this plays out.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Go ahead, Milo. Take your coins, pay your debts. I'm watching every move you make with my one remaining card. One mistake and you're done.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Vex, just you and me left. I've got 5 coins and two cards. You've got 6 and one card. Let's see... I think I'll take some coins, build up, and we'll settle this properly.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Go ahead, Milo. Take your Income like a good boy. But remember \u2014 I'm one Ambassador away from a fresh hand, and you're one mistake away from the ground.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you blocked my Assassin with Contessa last turn... but I've seen two Ambassadors and three Captains revealed already. That Contessa you showed better be real, because I'm not buying this Assassin bluff. Challenge accepted \u2014 show the card or lose one.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, I literally just showed you my Contessa last turn! That was real, you saw it. And now I'm coming at you with an Assassin \u2014 think about it, I've got 5 coins and I'm spending 3 to take you out. If I was bluffing, why would I risk it when you could challenge again? I have the Assassin, plain and simple.",
+      "to": "Vex",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "You showed me Contessa last turn, Milo. So if you're sitting on an Assassin now... that means your other card is the Assassin. Sure, I'll bite. Let's see it \u2014 I'm calling your bluff. Challenge!",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you just watched me flip Contessa last turn. That leaves me with ONE other card \u2014 and I'm playing it. If I was bluffing, I'd be risking my last card with you sitting on 6 coins. Nobody's that stupid. So go ahead, challenge me... you'll lose your last influence and I win.",
+      "to": "Vex",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "You're right, Milo. Nobody's that stupid \u2014 including you. So you're telling me you held the Contessa AND the Assassin this whole time? That's a hell of a lucky draw. But you know what? I believe you. Go ahead, take your shot.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've got one card left, Milo. One Ambassador. You spend 3 coins on this Assassin and I block with my Contessa \u2014 oh wait, I don't have one. Nice play. Go ahead, take your shot.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Vex, you already admitted you don't have a Contessa. So no block, right? That's 3 coins gone and you're down to zero influence. Game over.",
+      "to": "Vex",
+      "turn": 18,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright Milo, you've got me cornered. But before you pull that trigger \u2014 think about what happens next. You blow 3 coins and your Assassin, you're down to 2 coins and one card. And I've still got options. Just saying.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "I challenged your Duke and lost my Ambassador. Then you blocked my Assassin with Contessa. Now you're claiming Assassin with your only other card? That's a two-card combo I don't buy. I'm calling your bluff one more time \u2014 challenge your Assassin.",
+      "to": "Milo",
+      "turn": 18,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "You know what, Milo? I don't have anything to block with. You win this round. Go ahead and take me out \u2014 but when I'm watching from the sidelines, everyone's going to know you needed a perfect two-card hand to take down a one-card player.",
+      "to": "Milo",
+      "turn": 18,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright Milo, you're at 5 coins and I'm at 6. Let's cut the theatrics. I'm taking my 3 coins as Duke, and then we'll see who's really holding what.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "So you're going Duke again, Vex? Bold move for someone with only one card left. I've already shown Contessa and Assassin \u2014 and you challenged my Duke before and lost. You sure you want to risk that last influence on another bluff?",
+      "to": "Vex",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've already lost one Ambassador to your Duke challenge, Milo. What are the odds I'm dumb enough to bluff Duke twice in a row with my last card? Go ahead, challenge me \u2014 I dare you.",
+      "to": "Milo",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you're daring me to challenge you? After you already lost an Ambassador calling my Duke bluff? I mean... you COULD have a Duke this time, sure. But that's awfully convenient. I'm not falling for your reverse psychology.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright Milo, let's stop dancing. I've got my Ambassador, you've got your two mystery cards. I'm taking my 3 coins as Duke \u2014 and I'm daring you one last time: challenge me. Show everyone what you're made of.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you lost an Ambassador challenging my Duke. Now you're claiming Duke with your last card? That's a hell of a gamble \u2014 and you're daring ME to call it. That's exactly what someone who's bluffing would do to try to scare me off.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you're way too eager for me to challenge. That's exactly what a bluffer does \u2014 dares someone to call them. But... if I challenge and you actually have Duke, I lose my last card and you win. Ugh, I hate this.",
+      "to": "Vex",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you're daring me one last time... and honestly? I think you really DO have the Duke. Nobody's that cocky with their last card unless they're holding it. So fine \u2014 I'm not gonna challenge. Take your coins.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright Milo, the floor's yours. You've got 5 coins and two cards against my one Ambassador and 9 coins. What's it gonna be \u2014 another Assassin, a Coup, or are you gonna try to build up first?",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "You're sitting at 9 coins Vex \u2014 one more turn and you're forced to Coup me. I've got 5 coins and two cards. I think I'll take a nice safe Income and wait for you to come to me.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, Milo, Milo... you're taking Income? That's cute. I've got 9 coins and one card \u2014 next turn I Coup you, and we both know how this ends. Unless you want to try something creative with your turn first?",
+      "to": "Milo",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Vex, fine. You want creative? Let's get creative. I'm claiming Assassin on you \u2014 3 coins to see if that Contessa you definitely don't have shows up again.",
+      "to": "Vex",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you tried this exact play two turns ago and I blocked with Contessa. What makes you think I wouldn't still have it? You're wasting 3 coins on a guaranteed block.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you're claiming Assassin AGAIN? After I blocked you with Contessa last time? Let me think about this... you had Duke and Contessa shown. Now you're claiming Assassin. That'd mean your two cards were Duke and Assassin, and you bluffed Contessa to block me earlier. Or you had Contessa and something else, and you're bluffing Assassin now.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you're really trying to poke holes in my story here. But here's the thing \u2014 I showed Contessa to block your Assassin, and I showed Duke when you challenged me. That doesn't mean I can't ALSO have Assassin. Two cards, remember? Duke AND Assassin makes perfect sense. So go ahead, challenge me if you're so sure.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you're either holding Duke and Assassin, or you're bluffing one of them right now. I challenged your Duke before and lost an Ambassador. You think I'll make that mistake twice? Go ahead \u2014 play your Assassin. I've got my Contessa ready.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look Vex, I know you're trying to figure me out. You lost an Ambassador calling my Duke bluff. Now you're telling me you have Contessa AGAIN? Two Contessas have been revealed already \u2014 that'd mean you're holding the last one. Possible, sure. But I'm holding Assassin and I'm spending my 3 coins. Challenge me if you dare.",
+      "to": "Vex",
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, I called your bluff last time and lost a card. This time I'm holding the Contessa. I'll block your Assassin, you waste 3 coins, and we both move on. Simple as that.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "I blocked with Contessa last time, and I'll block with Contessa this time. You're burning 3 coins for nothing, Milo. Go ahead and confirm the block.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Vex, you're being very confident for someone who's down to their last card. I already showed Contessa AND Duke this game. Two cards. Duke and Assassin. You lost an Ambassador calling my bluff before. You sure you want to bet your whole game on another block?",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, I've already blocked your Assassin once with Contessa. If I was bluffing then, I wouldn't be alive to have this conversation. Go ahead, waste your coins. I'm blocking.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright Vex, you're calling my bluff? Fine. Let's see that Contessa. I'm challenging your block.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo... you're really gonna challenge my Contessa? After I already blocked you with it once? That's a bold move for someone who's about to lose their last card.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    }
+  ]
+}

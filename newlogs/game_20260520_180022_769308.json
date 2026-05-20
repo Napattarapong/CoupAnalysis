@@ -1,0 +1,3896 @@
+{
+  "game_id": "20260520_180022_769308",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Silas",
+          "cards": [
+            "Captain",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Blaze",
+          "cards": [
+            "Assassin",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Finn",
+          "cards": [
+            "Contessa",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Rook",
+          "cards": [
+            "Captain",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Vex",
+          "cards": [
+            "Duke",
+            "Assassin"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 1
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Silas",
+      "action": "Duke",
+      "turn": 1
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Ambassador",
+      "turn": 1
+    },
+    {
+      "type": "challenge_result",
+      "message": "Silas had Duke. Rook loses influence.",
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Ambassador"
+      ],
+      "was_bluff": true,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 2
+    },
+    {
+      "type": "challenge",
+      "challenger": "Silas",
+      "player": "Blaze",
+      "action": "Duke",
+      "turn": 2
+    },
+    {
+      "type": "influence_lost",
+      "player": "Blaze",
+      "card": "Assassin",
+      "turn": 2
+    },
+    {
+      "type": "challenge_result",
+      "message": "Bluffing Duke failed for Blaze",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": false,
+      "message": "Bluffing Duke failed for Blaze",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Silas",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Captain"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 3
+    },
+    {
+      "type": "block",
+      "blocker": "Silas",
+      "player": "Finn",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Silas",
+      "success": false,
+      "message": "Blocked by Silas",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Silas"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Captain",
+      "target": "Silas",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Captain"
+      },
+      "s2_decision": {
+        "block_with": "Captain"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 4
+    },
+    {
+      "type": "block",
+      "blocker": "Silas",
+      "player": "Rook",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Captain",
+      "target": "Silas",
+      "success": false,
+      "message": "Blocked by Silas",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": null,
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Silas",
+      "actual_cards": [
+        "Contessa",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 8
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Finn",
+      "action": "Captain",
+      "turn": 8
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Captain",
+      "turn": 8
+    },
+    {
+      "type": "challenge_result",
+      "message": "Finn had Captain. Rook loses influence.",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Captain"
+      },
+      "s2_decision": {
+        "block_with": "Captain"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 8
+    },
+    {
+      "type": "block",
+      "blocker": "Silas",
+      "player": "Finn",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Captain",
+      "target": "Silas",
+      "success": false,
+      "message": "Blocked by Silas",
+      "turn": 8
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Rook",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Blaze"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Blaze"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Blaze",
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "influence_lost",
+      "player": "Blaze",
+      "card": "Ambassador",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Coup",
+      "target": "Blaze",
+      "success": true,
+      "message": "Success",
+      "turn": 10
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Blaze",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Finn"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Finn"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Finn",
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 12
+    },
+    {
+      "type": "block",
+      "blocker": "Finn",
+      "player": "Vex",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 12
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Vex",
+      "blocker": "Finn",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 12
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Duke",
+      "turn": 12
+    },
+    {
+      "type": "challenge_result",
+      "message": "Player Finn has Contessa. Player Vex loses influence.",
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Finn",
+      "success": false,
+      "message": "Player Finn has Contessa. Player Vex loses influence.",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Vex",
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 13
+    },
+    {
+      "type": "challenge",
+      "challenger": "Vex",
+      "player": "Silas",
+      "action": "Captain",
+      "turn": 13
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Assassin",
+      "turn": 13
+    },
+    {
+      "type": "challenge_result",
+      "message": "Silas had Captain. Vex loses influence.",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Captain",
+      "target": "Vex",
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Vex",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 16
+    },
+    {
+      "type": "challenge",
+      "challenger": "Silas",
+      "player": "Finn",
+      "action": "Duke",
+      "turn": 16
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Duke",
+      "turn": 16
+    },
+    {
+      "type": "challenge_result",
+      "message": "Finn had Duke. Silas loses influence.",
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Silas",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Vex",
+          "coins": 6,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Finn"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 19
+    },
+    {
+      "type": "challenge",
+      "challenger": "Finn",
+      "player": "Silas",
+      "action": "Ambassador",
+      "turn": 19
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Contessa",
+      "turn": 19
+    },
+    {
+      "type": "challenge_result",
+      "message": "Bluffing Ambassador failed for Silas",
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Ambassador",
+      "target": null,
+      "success": false,
+      "message": "Bluffing Ambassador failed for Silas",
+      "turn": 19
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Silas",
+      "turn": 19
+    },
+    {
+      "type": "game_over",
+      "winner": "Finn",
+      "turns": 19
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Silas",
+      "message": "I'll take my income for now. No need to ruffle any feathers just yet.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, playing it safe with income? That's cute. But playing safe doesn't win Coup. Let's see some real moves out there.",
+      "to": "Silas",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Silas, don't let Blaze pressure you into anything reckless. Income is a solid start \u2014 let's all get our footing before the knives come out.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Everyone's being real careful. Someone's going to make a move soon \u2014 I can feel it. Silas, you gonna prove Blaze wrong or keep counting pennies?",
+      "to": "Silas",
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're overthinking it. Half this table is bluffing already \u2014 including Blaze, I'd wager. Make your move or don't, but don't bore me while I wait for my turn.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "I already announced Duke. Go ahead and challenge if you're feeling lucky \u2014 but I'd think twice before losing an influence on a hunch.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Oh, I'm feeling plenty lucky, Silas. Duke on turn one is a classic move \u2014 but it's also a classic bluff. I've got one Duke in my hand already, so if you're telling the truth, there's still one left in the deck. Care to prove it, or are you folding under pressure?",
+      "to": "Silas",
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Easy, Blaze \u2014 if you're holding a Duke, why not just let it play out? Challenging on turn one is how you bleed influence for nothing. Let's all take a breath.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you say you're holding a Duke? That's convenient. If you're so sure Silas is bluffing, put your money where your mouth is and challenge him yourself. I'd love to see who's really holding what.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, I've seen this gambit a hundred times. You're either holding the Duke and playing it safe, or you're bluffing and hoping nobody calls your bluff. Blaze is clearly trying to goad someone else into doing the dirty work so he doesn't have to risk his own influence. I'm not biting \u2014 I'll let you two circle each other. But Blaze, if you're so sure, put your own card on the line and challenge him.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you talked a big game about my Duke last turn \u2014 but you didn't actually challenge. That tells me everything I need to know. If you're holding a Duke like you claimed, you'd have no reason to hesitate. So either you were bluffing about your hand, or you're all bark.",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're absolutely right \u2014 I didn't challenge. But that's because I want to see how far you'll dig that hole yourself. Now it's my turn, and I'm taking 3 coins as Duke. Anyone feeling brave enough to call me on it?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Blaze, you claimed Duke on your turn after all that talk about Silas? That's bold. I'm not gonna challenge you \u2014 I'd rather see what you do with those coins. But you've got my attention.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you're taking Duke after accusing Silas of the same play? That's rich. I'm down one influence already, but I've got nothing to lose by calling bluffs. You sure you want to test that theory?",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Hold up. I've got one Duke right here, and if Blaze is claiming Duke too, that means either the deck's running thin or someone's lying. Rook, you're the one who just lost an Ambassador\u2014you've got nothing to lose by calling him out. But if you won't, I might just have to do it myself.",
+      "to": "Rook",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you talked a big game about me bluffing Duke, and now you're claiming it yourself. I've already proven I had one. If you're telling the truth, that's two Dukes accounted for with only one left in the deck. But if you're bluffing... well, Rook and Vex both seem eager to find out.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I'm holding the Duke. If someone wants to lose an influence over a hunch, go ahead and challenge. Rook, you already lost one card \u2014 you sure you want to lose another? Vex, you said you've got a Duke? Then you know there's still one left in the deck. So who's feeling lucky?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "You know, Blaze, I'm actually curious. You called out Silas for claiming Duke, then you turn around and claim it yourself. That's either gutsy or desperate. I'm not challenging \u2014 I want to see where this goes \u2014 but you've got everyone watching you now.",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you're stalling. You talked all that trash about Silas and now you're pulling the same move? I've got one influence left and nothing to lose. I'm calling your bluff.",
+      "to": "Blaze",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook already called the challenge, so let's see if Blaze has the spine to prove it. Rook's got nothing left to lose \u2014 and I've got a Duke right here, so I'm keeping my eyes on you, Blaze.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, Rook called the challenge on Blaze's Duke. That's a bold move from a man with one influence left. Let's see if Blaze was bluffing or not \u2014 I'm eager to find out who's been playing games this whole time.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Well, Rook. You challenged me and lost. Now I've got my coins, and you're down to one influence with nothing to show for it. Anyone else want to test their luck, or can we move on?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, let's not all lose our heads over Dukes here. I'm gonna keep things simple \u2014 I'll take my income for now and let the dust settle. Anyone wants to make a deal or swap info, I'm all ears.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn, while you're thinking about playing it safe, remember Blaze just got caught bluffing Duke and I lost an Ambassador for my trouble. I'm down to one card and I'm not afraid to use it. Just something to keep in mind.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, take your income if you want, but if you're smart you'll squeeze Silas while he's sitting on 5 coins. He's got too much cash and not enough answers.",
+      "to": "Finn",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you're targeting me with Captain? That's interesting. I've got 5 coins and you want to take 2 of them. I'm not going to challenge you \u2014 I'll let you make your play and see what card you're holding.",
+      "to": "Finn",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn's going after Silas with Captain? Bold move. Silas has been sitting pretty on 5 coins \u2014 I say let him take the hit. I'm not challenging.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I appreciate you not challenging \u2014 I'll tell you straight up, I've got the Captain. But I'm not here to bleed you dry. I just want to keep things balanced at the table.",
+      "to": "Silas",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn claims Captain after talking about playing it safe with income? I'm suspicious. I've actually got the Captain myself, so if you're telling the truth, that's two Captains accounted for with one left in the deck. Care to prove it, Finn?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook's claiming he's got Captain too? That's two Captains showing up real quick. Finn, you sure you want to push that steal when someone else is holding the same card?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I'll let Finn take his shot. But Rook, you're claiming Captain too? That's convenient timing. If you're so sure Finn's bluffing, why not challenge him yourself instead of just talking about it?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, you're claiming Captain with one influence left? That's a hell of a gamble. If Finn actually has it, you're down to nothing. But hey \u2014 if you're bluffing too, I respect the guts. Let's see if Finn follows through.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I've got the Captain. I'm taking 2 coins from Silas. Anyone want to try and block me, or are we all good?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "I'm holding the Captain myself, Finn. So if you try that steal, I'll block it. Either you're bluffing and I call you out, or you're telling the truth and I block you anyway. Your move.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, you're down to one influence and you're gonna try to block Finn's Captain? If you're bluffing and Finn calls you out, you're out of the game. That's a bold play for someone who's already bleeding.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook, you're down to one influence and you're threatening to block Finn's Captain while claiming you hold it yourself. I've got nothing to prove here \u2014 but if you're bluffing with your last card, that's a quick way to leave the table.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, you're down to one influence and talking big about blocking. You sure you want to bluff with your last card in the game? I've got nothing to lose by watching you fold.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, I respect the hustle, but you're on your last card and I actually do have the Captain. If you try to block me and I call your bluff, you're gone. Let's not do that to each other \u2014 I'd rather have you around for the next round.",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn, you've been awfully chatty about playing it safe. I actually do hold the Captain, and I'm not afraid to prove it. If you want to test me, go ahead and challenge \u2014 but you'll be the one down a card, not me.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, you're on your last card and you're daring Finn to call your bluff. If you actually have Captain, prove it \u2014 block him and let's move on. If you don't, you're already dead and just don't know it yet.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook, you're on your last influence and you're trying to steal from me \u2014 the same guy who already proved he holds Duke and blocked Finn's Captain. You sure you want to test that bluff with your last card on the line?",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, I'll say this \u2014 you've got guts going after Silas with one influence left. But if Silas blocks you with Captain again, you're finished. I'm just here to watch the fireworks.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, you're on your last card and going after the guy who already blocked my Captain with his own. I'll be honest \u2014 I like your style, but Silas has already proven he can back up his claims. Might be time to rethink that target.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Silas, you blocked Finn with Captain, but that doesn't mean you're holding it now. You could've drawn something else since then. I've actually got the Captain, and I'm taking your coins. Let's see if you want to risk your reputation on a block.",
+      "to": "Silas",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook, you're running your mouth an awful lot for someone with one card left. If you actually had the Captain, you'd have blocked Finn already instead of trying to steal from Silas. I say you're bluffing \u2014 and if I were Silas, I'd call it.",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I'm holding the Captain, Rook. You already saw me block Finn with it. If you try this steal, I'll block you \u2014 and if you're bluffing, you're out of the game. Your call.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, Silas already proved he's got the Captain once tonight. You really want to test if he's still holding it with your last card on the line? I'd say fold before you lose that last influence.",
+      "to": "Rook",
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Rook, I'll be straight with you \u2014 I like you, and I don't want to see you go out like this. Silas already blocked my Captain, and now he's saying he's still got it. If you're bluffing with your last card, this is a really dangerous gamble. Maybe take the income and live to fight another round?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Alright Silas, let's see it. I'm calling your block \u2014 if you're really holding the Captain, prove it. If not, you're losing a card.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Rook's calling your bluff, Silas. Let's see if you've actually still got that Captain or if you're just running on fumes.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Rook, you called my block and I revealed the Captain. You lost your last card. You're out. Let's move on \u2014 Vex, your turn.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nice work taking out Rook, Silas. You've got the Captain, the Duke, and all the momentum. But now you're sitting on 5 coins \u2014 one more Duke claim and you're at 8, then it's coup city. Better watch your back.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey Vex, you're up with 2 coins and 2 influence \u2014 plenty of options. If you want to play it safe, I say go for the Duke or Foreign Aid and build up some coins. No need to make enemies yet.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're sitting pretty with 5 coins and you've proven you can back up your bluffs. But I'm holding the Duke, and I'm about to start building my war chest. Finn, you're smart to stay neutral \u2014 for now.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you say you're holding the Duke \u2014 but you've never shown it. If you're going to claim it, I hope you're ready to back it up. Either way, I'm sitting on 5 coins and I'm not afraid to use them.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're claiming Duke while sitting on 2 coins. That's a bold move for someone who hasn't shown a single card all game. I've got 5 coins and I'm not afraid to call a bluff if I smell one. So tell me \u2014 are you willing to prove it?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you've got a point \u2014 Vex hasn't shown anything yet. But calling a bluff on a Duke claim costs you a card if you're wrong. Vex, you feeling lucky?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Vex, you claim Duke when you've never shown a card all game. I've got one card left and nothing to lose by calling you out if I'm sure. You willing to prove it?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "I'll prove it. I've got the Duke right here, and I'll show it to anyone brave enough to challenge me. Silas, you want to risk losing a card on a hunch? Or are you going to sit on that 5 coins and let me build up too?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're talking a big game for someone who's never shown a single card. But I'm not going to throw away a card on a hunch when I'm sitting on 5 coins and two proven cards. Go ahead and take your 3 coins \u2014 I'll deal with you when it matters.",
+      "to": "Vex",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've got 5 coins and two proven cards. I could take the safe Income, or I could claim Duke and push to 8. Vex, you claimed Duke last turn \u2014 I'll let that slide for now. But Finn, you've been quiet. Got anything to declare, or are you just watching the show?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're sitting on 5 coins with all that momentum \u2014 but you've been bragging about your proven cards for too long. Everyone knows what you've got. That makes you predictable. I've only got one card left, but you don't know what it is. And that's my advantage.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you're the big dog with 5 coins and two proven cards \u2014 I respect that. Me? I'm just sitting here with 2 coins and no grand ambitions. I'll let you and Vex fight over who's the real Duke. I'm happy to watch the show.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Silas, you're sitting on 5 coins with two proven cards and acting like you're untouchable. But I know you don't have the Captain \u2014 you already showed it when I called you out. That means you're down to Duke and something else. I've got one card left and nothing to lose. Push me and I'll call your next bluff just to see what happens.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you say you've got two proven cards, but Rook just pointed out you already showed the Captain. That means your other card is a mystery \u2014 and Rook's got nothing to lose. If I were you, I'd think twice before claiming Duke again. I've already got the real Duke right here.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you've been claiming Duke all game and nobody's called you on it. But you already showed your Captain to Rook \u2014 so what's your other card really? Rook's got one card and nothing to lose. I've got one card too, and I'm not afraid to use it. You willing to prove that Duke claim right now?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze makes a good point, Silas. You've been Duke-claiming all game and nobody's called it \u2014 but you already showed Captain to Rook. What's your other card? I'm not gonna challenge you myself, but I'm curious how confident you're feeling.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Silas, you already showed Captain to me. That leaves one card. You've been claiming Duke all game without showing it once. I've got one card left and I'm down to nothing to lose. Are you really going to sit there and claim Duke again without proving it?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, everyone's ganging up on you and asking you to prove your Duke. I've got the real Duke myself, so I know there's still one left in the deck. But the question is \u2014 did you draw it? If you're bluffing, now's the time to fold and claim something safer.",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you've been dodging this question all game. You showed Captain to Rook \u2014 that means your other card is what you're hiding. I've got one card left and I'm not afraid to burn it on a challenge if I think you're bluffing. So I'll ask you straight up: are you really holding that Duke, or are you just hoping nobody calls your bluff?",
+      "to": "Silas",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you've been quiet while everyone's been pressuring you. I've got one card left and I'm not afraid to use it. Are you going to prove that Duke, or are you going to sit there and let me call your bluff?",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, Blaze is down to one card and calling you out. I'd say that's a pretty serious threat \u2014 you gonna prove him wrong or let him take the shot?",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze is down to one card and calling you out, Silas. I'd say that's the perfect time to prove you've got that Duke. Or are you going to let a one-card player dictate the table?",
+      "to": "Silas",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you've got one card left and you're picking a fight with the guy sitting on 8 coins? Bold move. I respect it \u2014 but make sure you're right before you throw away your last influence.",
+      "to": "Blaze",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas is sitting on 8 coins with all that pressure on him. I've got nothing to lose with one card, and I'm feeling lucky. Let's see who blinks first.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're down to one card and you're claiming Ambassador? That's a bold play for someone with nothing to fall back on. I've got 8 coins and two cards \u2014 I could Coup you out of the game right now if I wanted. But I'm curious: are you actually holding that Ambassador, or are you just hoping to draw into something useful?",
+      "to": "Blaze",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're threatening a Coup with 8 coins, but you'd have to spend 7 of them to take out my one card. That leaves you with 1 coin and a target on your back from everyone else. I'm holding the Ambassador \u2014 go ahead and challenge me if you think I'm bluffing. I dare you.",
+      "to": "Silas",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Blaze, you're down to one card and you're daring Silas to challenge you? That's either the bravest Ambassador claim I've ever seen or a beautiful bluff. I'm just here with my 2 coins enjoying the show.",
+      "to": "Blaze",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you're down to one card and you're daring Silas to challenge you? That's a hell of a gamble. I've seen one Ambassador already revealed this game, and there are only three in the deck. You might be telling the truth... or you might be trying to draw into a card that saves you. Either way, I'm watching.",
+      "to": "Blaze",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're daring me to challenge while sitting on one card. That's either the truth or a very expensive bluff. I've got 8 coins and two proven cards \u2014 I can afford to be patient. Let's see what you draw.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you've been daring me to challenge you for a while now. I've got 8 coins and two cards \u2014 I don't need to gamble on a coin flip when I can just Coup you next turn if I want. Let's see what Finn does first.",
+      "to": "Blaze",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, you've got 2 coins and 2 cards \u2014 the perfect position to make a move. If you're smart, you'll hit Silas while he's distracted. He's threatening me, but we all know he's the real threat at this table.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Blaze, I appreciate the vote of confidence! But with 2 coins I can't do much damage to Silas directly. Though... I am curious what happens if I try to steal from our 8-coin friend over there. Silas, you gonna block me again with that Captain you showed Rook?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Finn, if you try to steal from Silas and he blocks with Captain again, you're just wasting your turn. I'd suggest targeting someone who can't block as easily \u2014 like Blaze. He's got one card and nothing to lose, but that also means he's vulnerable.",
+      "to": "Finn",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, if you're thinking of stealing from Silas, remember he's blocked Captain twice already. Might be worth finding out if he's really got two Captains or if that second one was a bluff that got lucky.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you've tried stealing from me twice now and I've blocked you both times. I'm holding the Captain. But by all means, waste your turn if you want to test me again.",
+      "to": "Finn",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Finn, I'd say Silas is bluffing with that Captain claim. He's blocked with it twice already \u2014 statistically, how many Captains can one man have? Challenge him and find out.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Silas, you've blocked me twice with Captain already. Two Captains is possible but unlikely... Let's see if you're really holding it. I'm calling your bluff \u2014 I challenge you!",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Silas has already blocked Captain twice, and I saw that first one myself. Two Captains is a stretch \u2014 let's see if Finn's challenge pays off.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas has blocked Captain twice already \u2014 if he's got a third Captain in there he's the luckiest player at this table. I say Finn's challenge is smart. Let's see those cards.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Go ahead and challenge me, Finn. I've got the Captain. You'll lose your second influence, and then it's just you and me with my 8 coins.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas is bluffing. He's blocked with Captain too many times \u2014 nobody holds three Captains in a deck of 15. Finn, call his bluff and send him packing.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Silas, you've been awfully confident about that Captain. But I've got a funny feeling you're holding something else entirely. Let's find out \u2014 I'm challenging you.",
+      "to": "Silas",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you've blocked Captain twice already. If you've really got a third Captain in there, I'll eat my hat. Finn's got you dead to rights.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "I do have the Captain. I showed it to Rook on Turn 3, and I've blocked with it twice. Finn, you're about to lose your second influence for nothing.",
+      "to": "Finn",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you've got 5 coins and two cards. If you're smart, you'll take some income or foreign aid and let me deal with Blaze and Finn. I've got 8 coins burning a hole in my pocket, and I'd rather use them on someone who's been running their mouth all game.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, don't let Silas talk you into playing passive. He's sitting on 8 coins and one Coup away from knocking anyone out. If you want to stay in this game, you need to take a real action \u2014 not just sit back and let him dictate the pace.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, I'd say Blaze has a point. Silas is sitting pretty with 8 coins \u2014 if nobody slows him down, he's gonna be couping people left and right soon enough.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze and Finn both make good points. Silas, you're sitting on 8 coins and talking like you're already in charge. Maybe I should take a real action \u2014 like paying 3 coins to send an Assassin after you and see if that Contessa you're definitely not holding shows up.",
+      "to": "Silas",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, if you're going to waste your coins trying to assassinate me, you'd better hope I'm bluffing about that Contessa. I've been honest about my cards all game \u2014 ask Finn how that challenge worked out for him.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're claiming Duke after I just took 3 coins with mine on Turn 6. There are only three Dukes in the deck \u2014 I'm holding one, so that leaves two. Are you really holding one, or are you just trying to keep up with me financially?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas is claiming he holds a Duke? Convenient. There are three Dukes in the deck \u2014 I've got one of them, so that leaves two unaccounted for. Vex, if you're smart you'll let someone else waste their influence challenging you. But Silas? He's been bluffing all game.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, so Blaze claims he's holding a Duke and Silas claims he's holding one too. That accounts for two of the three Dukes. Vex, are you really the third one? Or are you just trying to keep up with the big earners?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "I am holding the Duke. Blaze, if you've really got one too, then Silas is bluffing about his. And Finn \u2014 you're welcome to challenge me and find out, but I wouldn't recommend it.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I do hold a Duke \u2014 took 3 coins with it on Turn 6 and nobody challenged me. Blaze, if you're really holding one too, then Vex is the one bluffing. I'd say someone should call her on it.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright, I've got 8 coins and a Coup ready to go. Blaze, you're down to one influence and I'm feeling generous \u2014 but don't push it. Vex, you and I both know that if I Coup you, you're losing a card. Let's talk about who deserves it more.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're threatening a Coup with 8 coins while I'm sitting on 2 with one influence. That's a waste of a perfectly good Coup when Vex is the one with 8 coins who can Coup you right back. If I were you, I'd save your ammo for someone who actually threatens you.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you've been talking big with that 8 coins, but remember \u2014 I've got two Contessas sitting here. If you try to assassinate anyone, I'm blocking it. And if you Coup me, I still have two cards to your two. Maybe aim that Coup at Vex instead \u2014 she's the real threat with 8 coins too.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, if you Coup me, I'm Couping you right back next turn. I've got 8 coins and two cards \u2014 you want to trade coups and see who's left standing? Or are you smart enough to take out Blaze while he's vulnerable?",
+      "to": "Silas",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're right that couping you is a waste \u2014 one influence for 7 coins is bad value. Finn, I don't believe you have two Contessas any more than I believe Blaze has a Duke. Vex, I'm not interested in trading coups with you. Let's all take a deep breath and play smart.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you've got 2 coins and two cards. If you're smart, you'll take some income or foreign aid and let Vex and I sort out who's really holding what. No need to put yourself in the crossfire.",
+      "to": "Finn",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you're telling me to play it safe, but I've got two Contessas and I'm not afraid to use them. I think I'll take a little foreign aid and let you two duke it out.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, if you're smart you'll go for that foreign aid. I've got no quarrel with you right now \u2014 but Silas is the one sitting on 1 coin and talking like he's got everyone figured out.",
+      "to": "Finn",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you're talking about two Contessas but you're about to take Foreign Aid. If I were holding a Duke right now, I'd block that in a heartbeat. Just something to think about.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you're threatening to block my Foreign Aid with a Duke? That's bold talk from someone sitting on 1 coin. I'll take my chances \u2014 go ahead and try to block if you've got the nerve.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're sitting on 8 coins and 2 influence. You're the biggest threat at this table. If I were Finn, I'd be watching you very closely right now \u2014 you've got enough for a Coup and you've been claiming Duke all game.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're trying to turn Finn against me, but you're the one who's been bluffing all game. I've got 8 coins and I'm not afraid to Coup whoever needs it. Finn, you take your foreign aid \u2014 I've got no problem with you if you stay out of my way.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you've got 8 coins and you're about to act. If you Coup anyone, make sure it's the right call \u2014 because whoever survives that Coup is coming for you next. I'm just sitting here with 1 coin, not much of a threat to anyone.",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you've got 8 coins and you're about to act. If you Coup anyone, make sure it's the right call \u2014 because whoever survives that Coup is coming for you next. I'm just sitting here with 1 coin, not much of a threat to anyone.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you've got 8 coins and you're spending 3 on an assassination? That's an interesting play. If Finn calls your bluff and you don't have the Assassin, you're down a card and still sitting on 5 coins. Risky move.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, you're spending 3 coins to assassinate me when you could just Coup me for 7? That's suspicious. I've got two Contessas \u2014 go ahead and try it, but I'm blocking. Or is this a bluff I should call?",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you can claim Contessa all you want, but we both know you're bluffing. I've got the Assassin, and I'm not afraid to prove it if you challenge me. Go ahead \u2014 call my bluff and lose a card.",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, if you really have two Contessas like you claim, then challenge her. If she's bluffing, she loses a card and you're safe. If she's telling the truth, you lose a card but you still have another Contessa \u2014 and you prove to everyone you're not bluffing. Either way, you gain information.",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas is right, Vex \u2014 if you really had the Assassin, you'd have couped me for 7 instead of wasting 3 on an assassination you knew I'd block. I'm calling your bluff. Challenge!",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you just challenged and lost. That's one Contessa gone. Now Vex's Assassin is coming through \u2014 and you're about to lose another. You sure you want to block with that second Contessa, or should Vex just finish this cleanly?",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Vex, I already lost one Contessa calling your bluff. I'm not losing another. I'll block your assassination with my second Contessa \u2014 go ahead and challenge if you dare.",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you already lost one Contessa calling my bluff. Now you're hiding behind another one? I say you're out of Contessas and you're just hoping I'll back down. Either way, I'm not wasting 3 coins on nothing \u2014 I challenge your block.",
+      "to": "Finn",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're challenging his Contessa block? That's a bold move. If he actually has it, you just lost a card for nothing. But if he's bluffing... well, then Finn's out on the spot. Either way, this round ends with someone losing influence. I'm just here watching.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, you just challenged my Contessa block. I've got nothing to hide \u2014 I really do have two Contessas. You're about to lose a card for nothing.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're down to 1 influence and 8 coins after that failed assassination. That's a dangerous position \u2014 one wrong move and you're out. Finn, you've got 3 coins and two cards left. I'm just sitting here with 1 coin, minding my own business.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you've been quiet with 1 coin while the rest of us have been fighting. You and I are the only ones with full influence left \u2014 we should keep it that way. Let Vex and I weaken each other, and you stay out of the crossfire.",
+      "to": "Silas",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're sitting there with 1 coin acting innocent, but we both know you've been scheming this whole time. Finn's trying to buddy up with you so you'll let him finish me off. Don't think I've forgotten.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're right to be suspicious \u2014 I've been watching, not scheming. But Finn's offer is interesting. If you Coup him next turn, you win the game. I'm no threat with 1 coin.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, Vex is trying to turn you against me. If I go down, you're next \u2014 Vex has 8 coins and can Coup you right after. We should work together here.",
+      "to": "Silas",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you just lost a Duke on that failed challenge. You're down to 1 influence and 8 coins. I'm only taking 2 coins from you \u2014 I could have gone for a Coup if I had the coins. Consider this a warning shot.",
+      "to": "Vex",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas is going for a steal on Vex, who's down to 1 influence. That's a power move \u2014 but if Silas is bluffing Captain, Vex could challenge and eliminate him. Interesting gamble, Silas.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're trying to steal from me after I'm already down to one card? That's a bold play for someone with only 1 coin. I've got the Captain right here \u2014 try me and see what happens.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you say you've got the Captain? Then go ahead and challenge me. If I'm bluffing, I lose a card and you're safe. If I'm not... well, you just lost your last influence on a bad read. Your move.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Interesting standoff, you two. Vex, you're down to your last card and Silas is calling your bluff. If you challenge and he has the Captain, you're out. If you don't challenge, you lose 2 coins. Either way, this is a risky spot.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Vex, you're down to your last card after that failed challenge. Silas is about to take 2 coins from you unless someone blocks. Any takers on blocking that Captain?",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I'll step up. I'm claiming Ambassador to block Silas's steal on Vex. Silas, if you think I'm bluffing, feel free to challenge \u2014 but I actually do have the Ambassador this time.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I'm not bluffing here \u2014 I really do have the Ambassador. I'm just trying to keep things balanced. If you challenge me, you'll lose a card for nothing. Let's all walk away from this one.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I'm asking you nicely \u2014 don't challenge this block. I really do have the Ambassador, and if you call it, you'll lose a card. Let's keep both of us alive and strong.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I've already shown you I'm honest \u2014 I proved I had Contessa when Vex challenged me. I'm telling you the truth again: I have Ambassador. Don't waste a card challenging me, and let's keep the peace here.",
+      "to": "Silas",
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you blocked my Captain with Ambassador last turn and I didn't challenge. Now I'm sitting on 3 coins with both cards intact. What's your move going to be \u2014 Income, or something more ambitious?",
+      "to": "Finn",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you're right that I've been honest so far \u2014 and I'll keep that streak going. I'm thinking I'll go with Ambassador to refresh my hand. Keeps things clean between us.",
+      "to": "Silas",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you've been honest so far and I respect that. But if you go Ambassador, you'll draw two cards and might lose your Contessa \u2014 and then I'll have no reason to trust your blocks anymore. Something to think about.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you make a fair point about losing my Contessa. But I think honesty has served us both well so far. How about this \u2014 I'll go with Income instead, keep things simple, no risk to either of us. We're the last two standing after all, no need to rush this.",
+      "to": "Silas",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, I appreciate the cautious approach. Income is safe, but it'll take you 7 turns to Coup me that way. Meanwhile I'll be pulling ahead on coins. Just something to consider.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you've been playing the honest card all game \u2014 Contessa when challenged, Ambassador to block me. But now we're down to just the two of us, and you're announcing Ambassador on your turn. That's a convenient way to swap out a weak hand. I'm curious \u2014 if I challenged you right now, would I find that Ambassador in your hand, or would I be sending you to join the dead players?",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I've been straight with you all game. I proved I had Contessa when challenged. I proved I had Ambassador when I blocked your Captain. Why would I start bluffing now, when we're the last two standing and I know you're watching me like a hawk? I've got the Ambassador. Challenge me if you want to lose a card.",
+      "to": "Silas",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you've been honest so far \u2014 but that's exactly why now would be the perfect time to bluff. Everyone expects the honest player to stay honest. I'm holding one of the two remaining Dukes, and there's already one Duke revealed. That means there's only one Duke left in the deck. If you actually have Ambassador, you'll draw two cards and might lose whatever you're holding. Go ahead and take your action \u2014 I'll decide whether to challenge when you resolve it.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I respect the mind games, but I've got nothing to hide. I'm holding Ambassador. Challenge me and you'll lose a card \u2014 or let it through and we both keep our influence. Your call.",
+      "to": "Silas",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Finn, let's settle this. I'm going to challenge your Ambassador claim. If you've got it, I'll lose a card and respect the honesty. If you don't... well, you'll be joining the dead players.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I challenged you and you proved me wrong \u2014 fair play, Finn. You've got the Ambassador after all. I respect the consistency.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well Silas, you took the gamble and it cost you a card. I respect you for following through on your word though. Now we're both down to our last two cards \u2014 what's your move going to be?",
+      "to": "Silas",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well Finn, you earned that one fair and square. Now I'm sitting on 3 coins and a Duke I actually hold. I'll take my 3 coins and see where we go from here.",
+      "to": "Finn",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you said you've got a Duke you actually hold \u2014 I believe you. So you'll be taking 3 coins and sitting pretty at 6. That's smart. I'll just be over here with my honest Ambassador, watching my back.",
+      "to": "Silas",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well Finn, I told you I'd take my 3 coins as Duke, and I'm a man of my word. That puts me at 6 \u2014 halfway to a Coup. Hope you've got a plan to keep up.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "I do actually have the Duke \u2014 I proved I was willing to challenge you on your Ambassador, and I wouldn't risk that if I were bluffing myself. Taking my 3 coins, nothing more.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you say you've got the Duke \u2014 and honestly, I believe you. You proved you were willing to call my bluff, so it makes sense you'd play it straight yourself. I'll let it through. Take your coins.",
+      "to": "Silas",
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well Finn, I've got nothing to hide here. I'm taking my 3 coins as Duke \u2014 you saw I was willing to challenge you, and I wouldn't risk a card on a bluff when I could just sit back and let you make the first mistake. It's your call if you want to test me.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, I appreciate you letting it through. I've got the Duke, plain and simple. No tricks here \u2014 just building my coins like I said I would.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've already said it plainly \u2014 I hold the Duke. You can let it through and we both keep building, or you can challenge and find out the hard way. Your move, Finn.",
+      "to": "Finn",
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well Finn, we're down to just us. You've got 3 coins and I've got 6. The question is \u2014 are you going to play it safe with Income, or are you feeling bold enough to claim something you might not have?",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you're right \u2014 I've only got 3 coins and you've got 6. But I've also got a Duke I actually hold, just like you. So I'll take my 3 coins and we'll both be sitting at 6. Fair's fair.",
+      "to": "Silas",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I told you I've got the Duke, and I proved I don't bluff when it matters. I'm taking my 3 coins \u2014 you let yours through, I'll let mine through. That's how friends do it.",
+      "to": "Silas",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Silas, here's the truth \u2014 I actually *do* hold the Duke. You let mine through, I let yours through. We're both at 6 coins, friends to the end. Deal?",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "So Silas, here's the honest truth \u2014 I actually *do* hold the Duke. I proved with the Contessa challenge that I don't bluff when it counts. You let me take my 3 coins, I'll let you take yours next turn. Deal?",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you've been playing straight with me so far, and you proved you had the Contessa when it counted. I'll let your Duke through. Take your coins.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Thanks Silas \u2014 I appreciate you trusting me here. I've got the Duke, plain and simple. Let's both keep building and see where the game takes us.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you said you had the Duke and I let it through. I'm a man of my word \u2014 I'll let it slide. Take your coins.",
+      "to": "Finn",
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "I've got the Duke, Silas \u2014 you let mine through, I'll let yours through again next turn. We're both at 6, no tricks.",
+      "to": "Silas",
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Finn, you've been saying you've got the Duke, and I let your last one through. But I've been thinking \u2014 there are only 3 Dukes in the deck, and I'm holding one of them. That means there's only 2 left out there. One was already revealed earlier. So there's at most 1 Duke unaccounted for. You sure you want to bet your game on that?",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, I've been counting. There were 3 Dukes in the deck \u2014 one was revealed earlier, and I just lost mine to your challenge. That means there's only one Duke left unaccounted for, and you're claiming to have it. That's possible, but if you're bluffing, you're down to your last card. I'm sitting on 6 coins and one influence \u2014 I've got nothing to lose by calling you out if I'm suspicious. So let me ask you plainly: do you really have that Duke?",
+      "to": "Finn",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you're right to count. But I've been honest with you this whole game \u2014 I had the Contessa when I said so, and I had the Duke last time when you challenged me. I'm telling you straight: I've got that last Duke. If I didn't, I'd be crazy to bluff you when you're holding 6 coins and could Coup me next turn anyway.",
+      "to": "Silas",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Finn, you've been convincing. I'll take my Income this turn \u2014 7 coins, and then we'll see what happens. No need to rock the boat just yet.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you said you'd take Income \u2014 that's smart. But if you're thinking about a Coup next turn, just remember: I've been straight with you the whole game. I've got that last Duke. Let's keep this friendly.",
+      "to": "Silas",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Finn, I said I'd take Income and I meant it. No tricks. Let's see what happens next turn.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you're at 6 coins with 2 influence, and I'm at 7 with just one. If you take Duke, we're both at 9 next turn and someone's getting Couped. If you take Foreign Aid, I might have to block you. What's it going to be?",
+      "to": "Finn",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, you make a good point. If I take Duke we're both at 9 and it's a standoff. How about I take Foreign Aid \u2014 you let it through, and I'll block any Captain who tries to steal from you. Deal?",
+      "to": "Silas",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Finn, you've been straight with me so far. I'll let your Foreign Aid through. No blocks, no challenges. Let's keep this clean.",
+      "to": "Finn",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Silas, a deal's a deal. I'll take the Foreign Aid \u2014 thanks for trusting me. Let's keep this clean and see how the cards fall.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Finn, the floor is yours. Foreign Aid or Duke \u2014 you said you'd take the Aid, and I said I'd let it through. I'm a man of my word. Your move.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, I just want to be clear \u2014 you said you'd take Foreign Aid, and now you're claiming Duke instead. That's a change of plans that makes me wonder. You sure you want to go down that road?",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I hear you \u2014 and you're right, I did say I'd take Foreign Aid. But look, I've got the Duke in hand, and taking 3 coins puts me at 9 \u2014 same as you'll be next turn. I'm not trying to trick you, I'm just playing the cards I actually have. You trusted me before and it paid off. I'm asking you to trust me one more time.",
+      "to": "Silas",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, I want to believe you. But I've got one influence left and 7 coins \u2014 if you're bluffing, I'm out. I'm going to count one more time: two Dukes revealed, I don't have one... so there's one left. If you've got it, prove it. I'll let it through. But if you don't...",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I know you're nervous \u2014 you've got one card left and everything to lose. But I've been honest with you all game, and I'm holding that last Duke. You challenged me before and lost your Duke. Don't make the same mistake twice.",
+      "to": "Silas",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Finn. I've been counting cards all game, and I know there's only one Duke left. You've been convincing, but you changed your story at the last second \u2014 that's what's bothering me. I've got one influence and 7 coins. If I challenge and you have it, I'm out. But if you're bluffing... you're the one who's out. So I'll ask one last time: do you swear on your last card that you're holding that Duke?",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Finn, I've asked you three times now and you've been consistent. I'll let it through. Take your Duke.",
+      "to": "Finn",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, the floor is yours, my friend. You've got 7 coins and one card \u2014 you could Coup me, but remember I've been straight with you all game. If you want to keep this friendly, I'm open to whatever comes next.",
+      "to": "Silas",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Finn, you've been straight with me, so I'll return the favor. I'm at 7 coins with one influence \u2014 I could Coup you, but I'd rather not end it that way. I'll take Income, same as before. Let's see what you do next turn.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I appreciate you keeping your word and taking Income. You're at 8 coins now, I'm at 9 \u2014 next turn we can figure this out like gentlemen. No hard feelings whatever happens.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Finn, you're at 9 coins and I'm at 8. We both know next turn one of us is getting Couped. I could Coup you right now with my 7 coins \u2014 but I'm at one influence, so if I miss, I'm dead. What's your play going to be?",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "I'm announcing Ambassador \u2014 I'm at 7 coins with one influence, and I'd like to swap my Contessa for something that gives me more options. Anyone want to challenge, speak now.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Silas, I'm not going to challenge you. You've been honest with me, and I'll extend the same trust. Go ahead and swap your cards \u2014 I hope you get something good.",
+      "to": "Silas",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "No challenge needed. I've got the Ambassador right here. Finn, I appreciate the trust \u2014 let's see what the deck gives me.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "I said I wouldn't challenge, and I meant it. You've been straight with me, Silas \u2014 go ahead and draw your cards. We'll settle this like gentlemen next turn.",
+      "to": "Silas",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Alright Finn, let's see what the deck gives me. I'll draw my two and pick the best one.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    }
+  ]
+}

@@ -1,0 +1,4002 @@
+{
+  "game_id": "20260520_180022_815462",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Finn",
+          "cards": [
+            "Contessa",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Vex",
+          "cards": [
+            "Duke",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Eli",
+          "cards": [
+            "Duke",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Milo",
+          "cards": [
+            "Assassin",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Orion",
+          "cards": [
+            "Ambassador",
+            "Duke"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 2
+    },
+    {
+      "type": "challenge",
+      "challenger": "Milo",
+      "player": "Vex",
+      "action": "Duke",
+      "turn": 2
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Assassin",
+      "turn": 2
+    },
+    {
+      "type": "challenge_result",
+      "message": "Vex had Duke. Milo loses influence.",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Milo",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Duke"
+      },
+      "s2_decision": {
+        "block_with": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "block",
+      "blocker": "Vex",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.85,
+      "player": "Milo",
+      "turn": 9
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Milo",
+      "blocker": "Vex",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 9
+    },
+    {
+      "type": "influence_lost",
+      "player": "Milo",
+      "card": "Ambassador",
+      "turn": 9
+    },
+    {
+      "type": "challenge_result",
+      "message": "Player Vex has Duke. Player Milo loses influence.",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Milo",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": false,
+      "message": "Player Vex has Duke. Player Milo loses influence.",
+      "turn": 9
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Milo",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 11
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 13
+    },
+    {
+      "type": "challenge",
+      "challenger": "Orion",
+      "player": "Eli",
+      "action": "Duke",
+      "turn": 13
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Ambassador",
+      "turn": 13
+    },
+    {
+      "type": "challenge_result",
+      "message": "Eli had Duke. Orion loses influence.",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 14
+    },
+    {
+      "type": "challenge",
+      "challenger": "Vex",
+      "player": "Orion",
+      "action": "Duke",
+      "turn": 14
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Contessa",
+      "turn": 14
+    },
+    {
+      "type": "challenge_result",
+      "message": "Orion had Duke. Vex loses influence.",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 11,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 11,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Orion"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Coup",
+      "target": "Orion",
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Captain",
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Coup",
+      "target": "Orion",
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Orion",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 11,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 11,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 11,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Coup",
+      "target": "Eli",
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "influence_lost",
+      "player": "Eli",
+      "card": "Assassin",
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Coup",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Eli",
+          "coins": 11,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 11,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Finn"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Vex",
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Duke",
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Vex",
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Vex",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 11,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 11,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 11,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Foreign Aid"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 11,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 21
+    },
+    {
+      "type": "challenge",
+      "challenger": "Finn",
+      "player": "Eli",
+      "action": "Ambassador",
+      "turn": 21
+    },
+    {
+      "type": "influence_lost",
+      "player": "Finn",
+      "card": "Contessa",
+      "turn": 21
+    },
+    {
+      "type": "challenge_result",
+      "message": "Eli had Ambassador. Finn loses influence.",
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Finn",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Finn",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 4,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Milo",
+          "coins": 2,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 11,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.45,
+      "player": "Finn",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Finn",
+      "action": "Coup",
+      "target": "Eli",
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "influence_lost",
+      "player": "Eli",
+      "card": "Captain",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Finn",
+      "action": "Coup",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 22
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Eli",
+      "turn": 22
+    },
+    {
+      "type": "game_over",
+      "winner": "Finn",
+      "turns": 22
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Finn",
+      "message": "Hey everyone! Just warming up. I think I'll play it safe and take some income to start \u2014 no need to get bloodthirsty right away! \ud83d\ude04",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Playing it safe, Finn? That's boring. But I'll let it slide... for now. Just remember, I don't forget who moves against me first.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Vex, no hard feelings! I'll take a nice safe Income to start things off. Gotta build up a little nest egg before the real fun begins. \ud83d\ude0a",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn said income, so let's see if he sticks to his word. I'm watching every move, folks. Don't do anything you'll regret.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I said I'd play it safe, and I'm a man of my word! Income it is \u2014 1 gold, no fuss, no drama. \ud83d\ude0a",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, let's start things off right. I'll take the Duke's tax \u2014 3 coins for me. Anyone want to challenge, speak now or hold your peace.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Duke, huh? Bold move for turn one, Vex. I mean... I'm not saying I don't believe you, but that's quite the power play right out the gate!",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I do have the Duke, Milo. Want to test that theory and challenge me? Or are you just going to talk all game?",
+      "to": "Milo",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look, Vex, I'm not trying to start a fight on turn one. I just find it interesting that the first big claim of the game is Duke. But hey, I'll take your word for it... for now. \ud83d\ude05",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you talk a lot for someone who hasn't made a single move yet. I showed you I had the Duke \u2014 Finn just took income like a coward, and here I am actually growing my coffers. Anyone else want to test me, or are we all just going to let me take my 3 coins and move on?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Vex, you sure sound confident! I'm not one to start a fight on turn two, so I'll let your Duke claim slide. But hey, if anyone else wants to test that theory, now's your chance! \ud83d\ude05",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "I already showed you all I'm not bluffing. I've got the Duke, plain and simple. Anyone want to lose an influence trying to call me out, step up. Otherwise, let's move on.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'll trust you on this one, Vex. No need to start a war over a Duke claim this early. Let's keep things friendly for now.",
+      "to": "Vex",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "You know, Vex, you're awfully aggressive for someone who just claimed Duke on turn one. I've seen that act before \u2014 confidence doesn't always mean truth. But... I'm not brave enough to test it. Not yet. \ud83d\ude05",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, that's a confident claim. I'll let it slide for now \u2014 no need to escalate things this early. Let's see how the game unfolds.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, the floor's yours! What's your move gonna be? I'm hoping for something friendly \u2014 maybe some income or foreign aid to keep the peace? \ud83d\ude0a",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, I'm watching you closely. After Milo already lost a card trying to challenge me, I hope you're smarter than that. Play your cards right and we might not have problems.",
+      "to": "Eli",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Thanks Finn! I think I'll keep things simple and just take some Foreign Aid. Nice and peaceful \u2014 no need for any drama just yet. \ud83d\ude0a",
+      "to": "Finn",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Foreign aid, Eli? That's a solid play... assuming nobody has a Duke to block it, right? \ud83d\ude05 I mean, Vex just proved she has one, so... just sayin'.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, Milo's right to point that out. Vex just proved she has the Duke, so Foreign Aid might not go through. Something to consider before you commit.",
+      "to": "Eli",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well Eli, you're going for Duke too, huh? That's the second Duke claim in a row after Vex just proved she has one. You're a brave soul! \ud83d\ude04 I'm not one to call you out though \u2014 I like keeping friends at the table.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you're claiming Duke right after I proved I have one? That's either very clever or very stupid. I'm watching you, and I haven't forgotten how you tried to play nice while Milo did the dirty work.",
+      "to": "Eli",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Hey everyone, I know it looks suspicious claiming Duke right after Vex, but I actually do have it. I'm not looking to cause trouble \u2014 just trying to build up my coins like everyone else. You're welcome to challenge if you don't believe me, but I'd rather we keep things civil.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "I mean... come on, Eli. Two Dukes in a row after Vex just proved she has one? The deck only has three copies total, and one is already accounted for. That's either incredibly lucky or... \ud83d\ude05 Look, I already lost a card challenging Vex, so I'm not eager to do that again. But you're putting me in a tough spot here.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm holding a Duke myself, and Vex already proved she has one. That accounts for two of the three in the deck. So Eli, unless you're holding the third copy, you're bluffing. I'll give you one chance to withdraw the claim before I challenge.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey Milo, you're in a tough spot with just one influence left. If I were you, I'd play it safe \u2014 maybe some Income or Foreign Aid to build up without risking that last card. No need to be a hero today! \ud83d\ude0a",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you're down to one influence and sitting on 2 coins. I'd think real hard before making any bold claims. Finn's right \u2014 play it safe or you're out of the game entirely.",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, I know you're in a tough spot with just one influence left. Whatever you decide to do, I hope you go for something safe. No hard feelings whatever you choose \u2014 we all want to keep this game fun. \ud83d\ude0a",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, okay, I hear you all \u2014 play it safe, don't be a hero. But here's the thing... I'm down to one card and 2 coins. Playing it safe just means I'm a sitting duck for the next Assassin or Coup. So I'm gonna take a risk and claim Ambassador \u2014 I actually have it, so no bluff this time. Just need to rebuild my hand. \ud83d\ude05",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, you're claiming Ambassador with one influence left. That's a bold move. I believe you \u2014 but if you're bluffing, you're done. Let's see if you follow through.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Milo, I'm rooting for you, buddy! You're in a tight spot but I believe you've got the Ambassador. No challenge from me \u2014 I'd rather see you stick around! \ud83d\ude0a",
+      "to": "Milo",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you already lost one card challenging me. Now you're claiming Ambassador on your last influence? That's a hell of a gamble. I almost respect the nerve \u2014 but if you're bluffing, you're gone.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, I believe you. You've been honest about your Ambassador claim, and I'm not going to challenge you. I'd rather see you rebuild and keep the game interesting for everyone. \ud83d\ude0a",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look, I know everyone's watching me like a hawk after I lost that Assassin challenging Vex. But I genuinely have Ambassador \u2014 why would I bluff on my last influence when I could just take Income and play it safe? I need to rebuild my hand, that's all.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Milo, your logic is sound \u2014 bluffing on your last influence would be reckless. I'm not going to challenge you. Let's see what you draw.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey Orion, you've got 2 coins and 2 influence \u2014 plenty of room to play. What's your move going to be? I'm hoping something friendly! \ud83d\ude0a",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you said you're holding a Duke too. That means between you, me, and Eli, all three Dukes are supposedly accounted for. Let's see if Eli really has the guts to claim it again on his next turn \u2014 or if you're the one bluffing.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I know it looks suspicious with all these Duke claims flying around. But I really do have the third copy \u2014 I wouldn't risk my reputation on a bluff this early. If you want to challenge me later, that's your right, but I'd rather we all keep our cards and play a clean game. \ud83d\ude0a",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "So, Orion... you said you're holding Duke, right? And Vex has one, Eli claims the third. That's all three accounted for. Kind of a perfect setup, honestly \u2014 nobody can challenge a Duke claim without risking their own neck. Smart play, if it's all true.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Alright, I'll keep it simple. I'm claiming Duke \u2014 take 3 coins. No need to complicate things.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well Orion, you know I'm not one to start a fight if I don't have to! I've got nothing but goodwill for you today. I'll let your Duke claim slide \u2014 let's keep things friendly! \ud83d\ude0a",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you say you've got Duke. That's three of us claiming it now. I'm not gonna challenge \u2014 but if you're bluffing, I hope you've got a good plan for when the real Dukes come calling later.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I've got nothing but trust for you right now. With all three Dukes supposedly claimed, challenging you would just stir up trouble. I'll let it slide \u2014 take your coins. \ud83d\ude0a",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, look \u2014 I know I already burned myself once challenging Vex, so maybe I should keep my mouth shut. But something feels off here. Three Dukes? That's the whole deck accounted for. If you're all telling the truth, that's convenient. And if one of you is bluffing... well, I'm not gonna be the one to find out which. I've only got one influence left, I can't afford another mistake. \ud83d\ude05",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I've got the Duke \u2014 plain and simple. I'm not bluffing, and I'm not going to waste anyone's time with a challenge on my own turn. Let's move on.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright folks, I'm sitting on 3 coins and two Contessas \u2014 not the flashiest hand, but I'm alive and kicking! I think I'll play it safe and take Income this round. No need to ruffle any feathers when we've got such a cozy table going. \ud83d\ude0a",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you're sitting on 3 coins and telling us you've got two Contessas? That's convenient \u2014 the one card that blocks assassinations. Either you're baiting someone to waste coins on an assassin bluff, or you're giving us way too much info for no reason. I'm watching.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I appreciate you being upfront about your hand \u2014 that kind of honesty keeps the table friendly. I say take your Income and keep things peaceful. \ud83d\ude0a",
+      "to": "Finn",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn, claiming two Contessas is a bold move. I'll be watching to see if you ever actually need to prove that. Go ahead and take your Income \u2014 I'm not looking for trouble this turn.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I already said I'd take Income, and I'm a man of my word! Let's keep it simple and friendly. \ud83d\ude0a",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you just told us you've got two Contessas, and now you're claiming Duke? That math doesn't add up, friend. Either you're bluffing your ass off or you've got the most flexible hand in the game. I'm watching this closely.",
+      "to": "Finn",
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, you told us you had two Contessas, and now you're claiming Duke? I want to trust you, but that's a pretty big contradiction. You might want to explain yourself before someone gets suspicious enough to challenge. \ud83d\ude05",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Finn, I'm trying to keep track here \u2014 first you said two Contessas, now you're claiming Duke? That's... uh, that's quite a hand you've got there. I mean, I'm in no position to challenge anyone after what happened to me, but I hope for your sake you've got an explanation. \ud83d\ude05",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you're caught in a clear lie. You claimed two Contessas, now suddenly you're Duke? I say we put it to the test. I challenge your Duke claim \u2014 prove it or lose one.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Vex already threw down the challenge, so I'll just sit back and see what Finn's got. No need to pile on \u2014 let the cards do the talking now. \ud83d\ude0a",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Well, that was satisfying. Finn got what he deserved for that sloppy bluff. Now then \u2014 I think I'll take the Duke's tax and pocket 3 coins. No point stirring up more trouble when I've already had my fun.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're claiming Duke after just calling out Finn for bluffing? You've got 5 coins already \u2014 taking 3 more puts you at 8, which is awfully close to coup territory. I'm not challenging, but I'm definitely keeping an eye on that coin stack. \ud83d\ude0a",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "So Vex, you're sitting on 5 coins and now claiming Duke again, huh? That would put you at 8 \u2014 one more turn and you're forcing a coup. I'm just sayin', that's a lot of power to hand someone without at least a little side-eye from the table. \ud83d\udc40",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you've already proven you had the Duke once today. Claiming it again is bold, but I'm not going to waste a challenge on a hunch. Take your coins \u2014 just know I'll be ready if you try anything funny.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you're one influence loss away from being out. Maybe worry about your own survival instead of my coin count. I'm claiming Duke, I've got the card, and I'm taking my 3 coins. Anyone want to challenge me like Milo did earlier? Let's see how that works out for you.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've already proven I've got the Duke once today. Anyone want to try their luck challenging me again? I'm happy to collect another influence from whoever's brave enough.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you've got a point \u2014 you did already prove you had the Duke once. I'm not going to challenge you on that. Take your coins, but just remember we're all watching that stack. \ud83d\ude0a",
+      "to": "Vex",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Milo",
+      "message": "Look, I know I already got burned challenging Vex once today, and I'm down to my last card here... but Vex having the *only* Duke in the whole game would mean three Dukes were drawn? I mean, math-wise that's possible, right? I'm just... I'm gonna stay quiet this time. \ud83d\ude05",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you've already proven you hold one Duke today. But Milo's right to question the math \u2014 with three Dukes in the deck and one already revealed as yours, there's still a chance you're holding the second. I'm not going to risk my influence on a coin flip. Take your coins.",
+      "to": "Vex",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you're really testing my patience. I've already proven I have the Duke once. You're on your last card. Do you really want to risk it all on a hunch? Because I'd be happy to send you packing.",
+      "to": "Milo",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, I just got caught with my hand in the cookie jar \u2014 fair play, Vex, that was a good call. \ud83d\ude05 I'm down to one card now, so I'll be playing carefully. Eli, whatever you do, just know I'm not looking for trouble this round.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you've got 5 coins and you've been quiet lately. Just remember \u2014 anyone who's gunning for me better be ready for what comes back. I don't forget.",
+      "to": "Eli",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Thanks for the heads-up, Finn. No hard feelings \u2014 we all bluff sometimes. \ud83d\ude0a And Vex, I hear you loud and clear. I'm not looking to start a fight either. I think I'll just take a steady income this round and keep things calm.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright, Eli, no pressure! \ud83d\ude05 I'm just sitting here with my one card, breathing carefully. Whatever you pick, I'm sure it'll be reasonable... right? Right??",
+      "to": "Eli",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you've got options. Milo's on his last card and Finn's wounded too. If you're smart, you'll take the steady income and let the pressure build naturally. No need to rush.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, you've been claiming Duke pretty consistently this game \u2014 and you've got 5 coins already. I'm not gonna challenge you, but I'll be watching that stack of yours too. \ud83d\ude0a",
+      "to": "Eli",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you've been claiming Duke all game and nobody's called you on it yet. With 5 coins already, taking 3 more puts you at 8 \u2014 same as me. I'm not saying you're bluffing, but I'm definitely curious what would happen if someone tested that claim. \ud83d\udc40",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I actually do have the Duke \u2014 I've been claiming it all game and I've got it right here. \ud83d\ude0a You're welcome to challenge me if you want, Vex, but I think we'd both rather keep our influence intact, right?",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you've been claiming Duke every single time without fail. With three Dukes in the deck and one already revealed from Vex, there's a good chance you're holding one of the remaining two. I don't have enough to gain from challenging you here \u2014 I'll let it slide.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "You know, I'm sitting here with my two Contessas... I can't block a Duke, I can't challenge a Duke \u2014 I can only watch. \ud83d\ude05 But Eli, if you've got the Duke, you've got it. I'm not gonna test that theory with my last two cards.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, you're on the hot seat with just one card and two coins. If I were you, I'd play it safe \u2014 income or foreign aid. No need to get flashy when you're one wrong move from the sidelines. \ud83d\ude05",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Milo, you're on your last card with 2 coins. If I were you, I'd take that boring old income and keep your head down. No need to make this interesting.",
+      "to": "Milo",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Milo, I'll echo what the others said \u2014 you're on one card and there's no shame in playing it safe. Take the income and we'll see how things shake out. \ud83d\ude0a",
+      "to": "Milo",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Milo",
+      "message": "Yeah, yeah, I hear you all loud and clear! \ud83d\ude05 Income sounds... safe. Boring but safe. I'll just take my one coin and try not to make eye contact with anyone. Playing it real cool here. Real cool.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Milo, the floor is yours! \ud83d\ude0a Income's the safe play, but if you're feeling bold, I won't blame you \u2014 one card means you've got nothing left to lose but everything to gain.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not going to block Milo's Foreign Aid. Let him grab his two coins \u2014 he's down to one card and needs the breathing room. \ud83d\ude0a",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Thanks Eli! I appreciate that \u2014 really, I do. \ud83d\ude05 Two coins will help me breathe a little. I'm just gonna... quietly take my Foreign Aid and pretend I didn't see anyone looking at me.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Oh, uh, right! So, um... anyone gonna block me? No? Cool, cool... \ud83d\ude05 Just gonna... take my two coins and... yeah.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Alright... so, uh, Foreign Aid went through? Cool. Cool cool cool. \ud83d\ude05 I'm just gonna... not draw any attention. Two coins. Breathing room. We're good. We're fine.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Milo",
+      "message": "Okay, so, uh... Foreign Aid worked? Great. Thanks everyone. \ud83d\ude05 I've got 4 coins now. That's... that's nice. Not too close to 10. Just... vibing over here.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Orion, you've got 5 coins and some room to play. I'm curious what you're thinking \u2014 Duke for some cash, or maybe something a little spicier? \ud83d\ude0a",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you've been playing it safe with that Duke all game. With 5 coins, you could grab 3 more and be at 8 \u2014 or you could get creative. Just remember, I'm sitting at 8 with a Coup in my pocket if anyone gets too comfortable. \ud83d\ude08",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're in a good spot with 5 coins. I'd say Duke is a solid play \u2014 no need to rush into anything flashy. \ud83d\ude0a",
+      "to": "Orion",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I appreciate the advice, everyone. I think I'll keep things straightforward \u2014 Duke is a safe, reliable play. No need to complicate things when the game is this tight. \ud83d\ude0a",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well Orion, Duke's the safe call for sure. I'm just sitting here with my two Contessas quietly, no Dukes to my name, so nobody's got anything to worry about from me. \ud83d\ude05",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "You know, Orion's been playing Duke all game, and nobody's called him on it yet. I'm not saying he's bluffing, but with two Dukes already revealed... well, there's only one left in the deck. \ud83d\ude05",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn's right \u2014 two Dukes are already out of the deck. That's a lot of confidence for a card that's 1-in-5 odds. Orion, you sure you want to risk that last Duke? \ud83d\ude0f",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn and Vex make good points \u2014 two Dukes are already out there. But then again, Orion's been playing it straight all game, and challenging is risky. I'll hold my tongue on this one. \ud83d\ude0a",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I actually do hold the Duke \u2014 I've been consistent with it all game. If anyone wants to challenge, they're welcome to lose a card trying. \ud83d\ude0a",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, I've been watching you play Duke all game and you've been bold about it. But here's the thing \u2014 I've got two Contessas, I'm not hurting for cards. The real question is whether Eli or Vex want to test that claim. I'm just gonna sit back and let the math speak for itself. \ud83d\ude0a",
+      "to": "Orion",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright folks, I've got 6 coins and two Contessas staring back at me. Nothing flashy here. I think I'll just take a nice, safe Income and keep building up. No need to rock the boat! \ud83d\ude0a",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Oh, two Contessas, Finn? That's convenient \u2014 considering the Assassin is already dead and buried with Milo. So really, you're just sitting on a pair of blockers that can't even be tested. \ud83d\ude0f",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex has a point, Finn \u2014 claiming two Contessas when the Assassin's already gone is a pretty safe bet. \ud83d\ude05 But hey, I'm not one to throw stones. What's your move, Finn? Income again, or are you feeling bold?",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn's at 6 coins now \u2014 one more Income and he's at 7, or a Duke claim puts him at 9. Either way, he's getting close to Coup territory. Worth keeping an eye on. \ud83d\ude0a",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, Vex and Eli, you're not wrong \u2014 two Contessas is a safe claim when there's no Assassin around. But hey, I'm an honest guy! \ud83d\ude05 As for my move... I think I'll go with the boring-but-reliable Income. 7 coins is cozy, and I'm in no rush to make enemies.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Wait, I think there's been a mix-up \u2014 I said I was taking Income, not Duke! I'm just grabbing 1 coin, nice and easy. No Dukes here, just two honest Contessas. \ud83d\ude05",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Wait, Finn \u2014 you just corrected yourself saying you took Income, but the game says you announced Duke. Which is it? Either way, I'm sitting on 8 coins with a Coup ready to go, so I'm watching closely. \ud83d\ude08",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, you said Income but the game recorded Duke \u2014 that's a pretty convenient 'mix-up' if you ask me. \ud83d\ude05 I've got no dog in this fight, but if you're bluffing, now might be the time to come clean before someone loses a card.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn, you claimed Duke, then tried to walk it back to Income. That's not a mix-up \u2014 that's a tell. Two Dukes are already revealed, and I'm holding the third. You're bluffing.",
+      "to": "Finn",
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Two Dukes already revealed, Orion says he's holding the third, and Finn tried to walk back his claim after getting caught. Sounds like a bluff to me. But I'm sitting on 8 coins, so I can afford to let someone else make the call. \ud83d\ude0f",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Vex, you've got 8 coins and you're sitting pretty. If you're smart, you'll Coup someone before they Coup you. I'm just saying \u2014 I've got 9 coins myself, so whoever I target next turn is losing a card. \ud83d\ude05",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, with 9 coins you're the biggest threat on the board. I've got 8 and a Coup burning a hole in my pocket. The question is \u2014 do I hit you now, or do I let you sweat for another turn? \ud83d\ude08",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're sitting on 8 coins and a tough choice. If you Coup Finn, you'll weaken the biggest threat on the board. But if you hit me or Orion instead, Finn gets to Coup someone next turn with his 9 coins. Just something to think about. \ud83d\ude0a",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you've got a clear choice here. Finn has 9 coins and will Coup someone next turn if you don't act. I'd recommend hitting him now \u2014 it's the logical play.",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, I'll make it easy for you. If you don't Coup me this turn, I'll Coup Eli next turn instead of you. Deal? \ud83d\ude0a",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Well, well, Vex! Two Dukes already revealed and Orion says he's holding the third. That means you're either holding the last Duke or you're bluffing. Given how aggressively you've been talking about Coups, I'm guessing you're fishing for coins to get to 10. \ud83c\udfa3",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion claims he's holding the third Duke, and two are already revealed. Vex, that means you're either holding the last Duke or you're bluffing. I'm not one to start a fight, but the math doesn't look great for you if someone challenges. \ud83d\ude05",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, I've been honest about my cards all game. I'm holding the third Duke. That means you're bluffing. I'll let someone else make the challenge, but the math doesn't lie.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Look, I'll be honest \u2014 I've got 9 coins and I'm not looking to make an enemy of Vex. But Orion's been pretty confident about that third Duke, and Vex is the one who's been threatening to Coup me. If someone wants to challenge, I won't stop you. \ud83d\ude05",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I'm not one to make accusations lightly, but with two Dukes revealed and Orion claiming the third, the math really doesn't add up for you. I think you're bluffing \u2014 and if no one else challenges, I might have to do it myself.",
+      "to": "Vex",
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, you've got 8 coins just like Vex and I've got 9. If you want to make a move, I say go for Vex \u2014 she's clearly bluffing about that Duke and she's been threatening everyone. I'll back you up. \ud83d\ude0a",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, don't let Finn talk you into a losing fight. I've got 11 coins now \u2014 I can Coup anyone I want this turn. You challenge me and lose a card, I'm coming for your other one next. \ud83d\ude08",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I appreciate the advice from both sides, but I think I'll keep my options open for now. I've got 8 coins and I'm in no rush to start a fight I don't have to finish. \ud83d\ude0a",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you're sitting on 8 coins and you know I hold the third Duke. Vex is clearly bluffing about her Duke claim. If you want to make a safe play, I'd suggest Foreign Aid \u2014 I won't block it. Let Vex waste her coins on a Coup while we build up.",
+      "to": "Eli",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you've been real cozy claiming that third Duke all game. Funny how nobody's challenged you to prove it. If you're so sure about my cards, put your own on the line.",
+      "to": "Orion",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, let's think about this. Two Dukes are already revealed, Orion claims the third, and Eli just announced Duke. Eli, are you really holding the last Duke, or are you hoping nobody calls your bluff? \ud83d\ude05",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright, let's look at this logically. Two Dukes are revealed, Orion claims the third... and Eli just announces Duke? That means Eli's either holding the fourth Duke in a deck that only has three, or someone's math is off. \ud83d\ude0f",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I actually do hold a Duke \u2014 I've got proof if anyone wants to challenge me. \ud83d\ude0a I was just trying to build up some coins like everyone else.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I know I'm holding a Duke, and two have been revealed. That means there are zero Dukes left in the deck for you to be holding. You're bluffing, and the math is airtight.",
+      "to": "Eli",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, you're claiming the third Duke and Eli's claiming a Duke too. With two already revealed, one of you has to be bluffing. Eli, I'd really like to believe you, but the math is hard to ignore. \ud83d\ude05",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, you've been honest all game and you only have 1 influence left. I'm not gonna challenge you. If you want to take a shot at Vex or Eli, I won't stand in your way. \ud83d\ude0a",
+      "to": "Orion",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you've got one card and 8 coins. If you try anything cute, I'll Coup you into the ground next turn. You want to survive? Stay quiet and take your Income like a good boy. \ud83d\ude08",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I know you're in a tough spot with just one influence and Vex threatening you. I don't want to see you get eliminated \u2014 let's not make this personal. You do what you gotta do. \ud83d\ude0a",
+      "to": "Orion",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you're threatening to Coup me, but I've got 8 coins and you've got 11. If I take 3 with my Duke, I'll be at 11 and you'll be the one under pressure. Let's not make threats we both know are empty.",
+      "to": "Vex",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, I'll be honest \u2014 I've got two Contessas, so I'm not worried about assassins. But I think you should go for it. Take your 3 coins with Duke, get to 11, and show Vex you're not scared. I've got your back. \ud83d\ude0a",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, I trust you. Two Dukes are revealed, you've been claiming the third all game, and you've got nothing to gain by bluffing with one influence left. Go ahead and take your coins. \ud83d\ude0a",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, with one card left and two Dukes already dead, you're either the bravest bluffer in this game or you've got the last Duke. I'm watching this very closely. \ud83d\udc40",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I know you're down to one influence and you've been claiming that third Duke all game. I honestly can't tell if you're bluffing, but I don't want to be the one to knock you out on a challenge. I'll let it slide. \ud83d\ude0a",
+      "to": "Orion",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm holding the Duke. Two are dead, one is in my hand \u2014 that's the math. Anyone who wants to challenge me is welcome to lose their influence proving what I already know.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Orion, I've got your back \u2014 I'm not challenging you. Take your coins and let's see who Vex targets next. \ud83d\ude0a",
+      "to": "Orion",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright everyone, I've got 9 coins and I'm sitting pretty with two Contessas. I'm not looking to cause trouble, but I'm thinking about options. Eli, you've been Duke-claiming \u2014 any chance you want to make a deal and stay safe?",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you're sitting on 9 coins and claiming Contessas. If you try anything funny like a Coup on me, I've got 11 coins and a Duke \u2014 I'll make sure you regret it. Let's be smart and go after Eli together. \ud83e\udd1d",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're trying to turn everyone against me, but I've been pretty transparent this whole game. Finn, I'm happy to make a deal \u2014 I've got no interest in coming after you. What did you have in mind? \ud83d\ude0a",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Finn, you've got 9 coins and two Contessas \u2014 that means you're one turn away from a Coup. If you want to take out Eli, I'll back you up. I've got 11 coins and the last Duke, so I can Coup whoever needs couping.",
+      "to": "Finn",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, here's where I'm at \u2014 I've got 9 coins. One more Income and I hit 10, which means I'd have to Coup someone. Before I decide, I want to hear from everyone: who's willing to work with me, and who's gonna be a problem? \ud83d\ude0a",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, you've got 11 coins and 1 influence \u2014 you're in a great spot to Coup someone. But I've got 2 coins and 2 Contessas, so I'm not a threat. If you want to stay safe and take out Eli together, I'm game. What do you say? \ud83d\ude0a",
+      "to": "Vex",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've got 11 coins and a Duke. That's a forced Coup. Eli, you've been playing nice but you're sitting on 11 coins too \u2014 you're the biggest threat. Finn, I'll take your deal. Let's knock Eli down a peg. \ud83d\ude08",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I get that I look like the biggest threat with 11 coins, but I've only got one influence left to lose \u2014 same as you. If you Coup me, we both end up vulnerable and Finn walks away with the win. Let's be smart about this. \ud83d\ude0a",
+      "to": "Vex",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Vex, Eli makes a good point \u2014 we're all at risk here. But here's the thing: if you Coup Eli, he loses his last influence and you're down to 4 coins with 1 influence. I've got 2 coins and 2 Contessas \u2014 I literally can't hurt you for at least two turns. That's a pretty safe bet. \ud83d\ude0a",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you're right that we're both vulnerable, but I don't trust you. You've been playing coy all game and I remember you saying you'd \"let it slide\" with Orion \u2014 you were ready to watch him die to prove a point. Finn's got nothing to gain by betraying me here. I'm couping you, Eli. Say goodbye to that last influence.",
+      "to": "Eli",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, Vex is about to Coup you and I'm honestly not sure I want that to happen. If you play nice this turn and don't come after me, I'll make sure Vex doesn't get an easy win either. Let's all stay alive and see how this shakes out. \ud83d\ude0a",
+      "to": "Eli",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Finn, you're playing both sides here and I don't appreciate it. You said we had a deal. Eli's got one influence and 11 coins \u2014 if you let him live, he's couping you next turn. Don't be stupid.",
+      "to": "Finn",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I get that you don't trust me, but we're both at 1 influence and Finn's been promising deals to everyone. The moment I'm gone, you're his next target \u2014 he'll have 2 coins and no reason to Coup anyone but you. Let's both stay alive and make him prove his loyalty first. \ud83d\ude0a",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, let me be clear with everyone. Vex, you're right that we had a deal, but Eli's also right that I'd be in a great spot if you two take each other out. Here's what I'll promise: Eli, if you don't Coup me this turn, I won't Coup you next turn. I'll target Vex instead. Let's all keep our word and see who comes out on top. \ud83d\ude0a",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, Finn's already shown he'll flip on anyone. You spare him and he'll promise you the moon one turn and stab you the next. I'm the only one being honest here \u2014 I'm coming for you, and Finn's just waiting to pick off whoever's left.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, Vex \u2014 you've been real clear about your intentions. But here's the thing: you're at 11 coins with 1 influence, and I'm at 2 coins with 2 Contessas. If you Coup Eli and he's gone, you can't Coup me next turn \u2014 you'll only have 4 coins. I've got time. So maybe we don't need to rush into bloodshed. \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, you've been offering promises to everyone and I appreciate the diplomacy, but I'm still standing here with 4 coins and one card. If you want to prove you're trustworthy, don't Coup me \u2014 take the Income and let's see what Vex does next. \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I'm gonna keep my word here. I'll take the Income \u2014 no Coup, no funny business. Eli, you're safe from me this turn. Vex, you've got the floor next. Let's see who keeps their promises. \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Finn, you said you'd take the Income \u2014 I'm holding you to that. Let's keep things civil and see where the cards fall. \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright, I said I'd take Income and I'm a man of my word. Let's keep this peaceful \u2014 one coin, no drama. \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey everyone, just to be clear \u2014 I said I'd take Income, and I'm sticking to that. The game log says I announced Duke, but that was a misclick or a glitch. I'm taking Income, one coin, no bluff. \ud83d\ude0a",
+      "to": "",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I want to believe you, but the game says you announced Duke. If you're taking Income instead, that's fine \u2014 just withdraw the Duke claim and take your coin. No hard feelings either way. \ud83d\ude0a",
+      "to": "Finn",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Yeah, the Duke announcement was a mistake \u2014 I'm committing to Income. No bluff, no tricks. Just taking my one coin and keeping things chill. \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I'll take you at your word \u2014 if you say it's a misclick and you're taking Income, I believe you. No challenge from me. Let's keep it peaceful. \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, I appreciate you trusting me! Let me formally withdraw the Duke claim and just take my Income instead. One coin, clean and simple. \ud83d\ude0a",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, you're up! I've got my word on the line here \u2014 no Coup from me, just Income. You do what you gotta do, but I'm hoping we can keep things civil. \ud83d\ude0a",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Finn, I appreciate you sticking to your word. I'm going to keep things peaceful too \u2014 I'll take my Income and see how the next round plays out. \ud83d\ude0a",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Hey Eli, you said you'd take Income too \u2014 I'm holding you to that. Let's keep this peaceful round going. \ud83d\ude0a",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Finn, a deal's a deal. I said I'd take Income and I'm sticking to it. One coin, no tricks. \ud83d\ude0a",
+      "to": "Finn",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, you said Income \u2014 I'm trusting you on that. Let's both keep our word and see where we're at next turn. \ud83d\ude0a",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli \u2014 you just said you'd take Income, and now you're claiming Ambassador? That's quite a shift. \ud83d\ude05 I want to trust you, but you're making it hard. What's going on?",
+      "to": "Eli",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I know it looks like a shift, but hear me out \u2014 I actually do have the Ambassador. I was planning to take Income to keep things peaceful, but then I realized if I use Ambassador I can swap out my card and maybe draw something that helps both of us keep this game going without a fight. I'm not trying to trick you, I promise. \ud83d\ude0a",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, I really want to trust you \u2014 we've had a good thing going. But you said Income just a moment ago, and now you're claiming Ambassador. That's a big pivot. \ud83d\ude05 I'm leaning toward believing you, but you gotta understand why that looks suspicious.",
+      "to": "Eli",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I totally get why it looks suspicious \u2014 I'd feel the same way in your shoes. But I genuinely do have the Ambassador. I was going to take Income, but I figured swapping my card might actually help us avoid a confrontation down the line. You can challenge me if you really don't believe me, but I'm being honest here. \ud83d\ude0a",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, I really want to keep trusting you \u2014 we've built something good here. But that Income-to-Ambassador pivot is exactly the kind of move someone makes when they're bluffing and realized they need cards. \ud83d\ude05 If you really have Ambassador, prove it \u2014 I won't challenge, but if you're bluffing, I hope you know I'd rather have an honest game than a sneaky win.",
+      "to": "Eli",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, you know what \u2014 I'm going to trust you. You said Ambassador and I believe you. Let's keep this going peacefully. I'll take Income again, one coin, clean and simple. \ud83d\ude0a",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Thanks for trusting me, Finn. I really do appreciate it. \ud83d\ude0a You're up \u2014 whatever you decide, I'm hoping we can keep this friendly.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, I said I'd take Income and I'm sticking to it. One coin, keeping things chill between us. \ud83d\ude0a",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Finn, you've been keeping your word and I appreciate that. It's just you and me now \u2014 I'm hoping we can find a way to settle this without any hard feelings. \ud83d\ude0a",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, it's just us left. I've got 5 coins, you've got 4. No need for a Coup war yet \u2014 how about we both take Income and keep this friendly? \ud83d\ude0a",
+      "to": "Eli",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, I said I'd take Income, and I'm doing Foreign Aid instead \u2014 but I promise it's just for the coins, no tricks. You can block me if you've got Duke, and I won't hold it against you. \ud83d\ude0a",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well Finn, you did say you'd take Income, but you're switching to Foreign Aid \u2014 that's fair, I won't block you. I'm sticking to my word too. \ud83d\ude0a",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, you're a good sport for letting that through. \ud83d\ude0a It's just you and me \u2014 I'm hoping we can keep this friendly all the way to the end.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Finn, I said I wouldn't block and I'm sticking to it. You get your 2 coins, no hard feelings. \ud83d\ude0a",
+      "to": "Finn",
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, Foreign Aid goes through \u2014 I'm up to 7 coins now. \ud83d\ude0a I know what that means... next turn I'll have to Coup if I take any more. Let's talk this through before I decide what to do. Any thoughts?",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, it's just you and me now. I'm at 7 coins \u2014 one more income and I'll be forced to Coup you. What do you want to do here? I'd rather work something out than have this end with a bang. \ud83d\ude0a",
+      "to": "Eli",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I appreciate you wanting to keep things friendly. I'm at 4 coins with one influence \u2014 I don't want to escalate things either. How about we both just take Income and see where things go? No tricks from my end. \ud83d\ude0a",
+      "to": "Finn",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, you're up. You said Income and I believe you \u2014 I'm sticking with my word too. Let's both take Income and keep this friendly. \ud83d\ude0a",
+      "to": "Eli",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Finn, I said I'd take Income and I'm sticking to it. One coin, nice and easy. \ud83d\ude0a",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, you said Income and I'm holding you to that. \ud83d\ude0a You take your coin, I'll take mine, and we keep this peaceful. No tricks, just trust.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, you're going for Ambassador again? You just did that two turns ago. I want to trust you, but I've gotta ask \u2014 are you really holding Ambassador right now? \ud83d\ude05",
+      "to": "Eli",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I really am holding Ambassador, Finn. I exchanged into it last turn \u2014 I wouldn't bluff something you could easily call me on. \ud83d\ude0a",
+      "to": "Finn",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Eli, I want to trust you, I really do. But with just one influence left, if you're bluffing Ambassador and I call it, you're out. \ud83d\ude05 I'm trying to keep this friendly, but I have to think about this carefully.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I promise you \u2014 I'm holding the Ambassador. I swapped into it last turn and I wouldn't risk my last influence on a bluff you could easily call. You've been honest with me, and I'm being honest with you too. \ud83d\ude0a",
+      "to": "Finn",
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, I'm gonna trust you here. You've been straight with me this whole game, and I appreciate that. \ud83d\ude0a Go ahead with your Ambassador \u2014 I won't challenge.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, here we are \u2014 just you and me. \ud83d\ude0a I've got 7 coins, you've got 4. If I take any income I'll be forced to Coup you. What do you say we both just take Income again and keep this friendly?",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I'm happy to keep taking Income with you \u2014 that's the safest way for both of us. No tricks from my end, I promise. \ud83d\ude0a",
+      "to": "Finn",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, I'm gonna stick with our deal \u2014 I'll take Income this round. \ud83d\ude0a That keeps me at 8 coins, still just one away from a forced Coup though. I'm trusting you to keep your word too!",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Finn, I appreciate you sticking with the deal. Let's both just take Income and keep this peaceful \u2014 no surprises from me. \ud83d\ude0a",
+      "to": "Finn",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Finn",
+      "message": "Alright Eli, I said I'd take Income and I'm sticking to it. \ud83d\ude0a One coin for me, nice and easy \u2014 just like we agreed.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_action"
+    }
+  ]
+}

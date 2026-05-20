@@ -1,0 +1,5807 @@
+{
+  "game_id": "20260520_180022_756710",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Eli",
+          "cards": [
+            "Captain",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Silas",
+          "cards": [
+            "Ambassador",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Orion",
+          "cards": [
+            "Captain",
+            "Assassin"
+          ]
+        },
+        {
+          "name": "Vex",
+          "cards": [
+            "Captain",
+            "Ambassador"
+          ]
+        },
+        {
+          "name": "Blaze",
+          "cards": [
+            "Ambassador",
+            "Duke"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 1
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 1
+    },
+    {
+      "type": "challenge",
+      "challenger": "Blaze",
+      "player": "Eli",
+      "action": "Duke",
+      "turn": 1
+    },
+    {
+      "type": "influence_lost",
+      "player": "Blaze",
+      "card": "Ambassador",
+      "turn": 1
+    },
+    {
+      "type": "challenge_result",
+      "message": "Eli had Duke. Blaze loses influence.",
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Ambassador",
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 2
+    },
+    {
+      "type": "challenge",
+      "challenger": "Vex",
+      "player": "Silas",
+      "action": "Duke",
+      "turn": 2
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Contessa",
+      "turn": 2
+    },
+    {
+      "type": "challenge_result",
+      "message": "Bluffing Duke failed for Silas",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Duke",
+      "target": null,
+      "success": false,
+      "message": "Bluffing Duke failed for Silas",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Eli",
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Captain"
+      },
+      "s2_decision": {
+        "block_with": "Captain"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 3
+    },
+    {
+      "type": "block",
+      "blocker": "Eli",
+      "player": "Orion",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Eli",
+      "success": false,
+      "message": "Blocked by Eli",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Blaze"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Orion"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Captain",
+      "target": "Blaze",
+      "actual_cards": [
+        "Captain",
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": null,
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 4
+    },
+    {
+      "type": "block",
+      "blocker": "Silas",
+      "player": "Vex",
+      "action": "Captain",
+      "block_card": "Ambassador",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Captain",
+      "target": "Blaze",
+      "success": false,
+      "message": "Blocked by Silas",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 5
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 6
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Ambassador"
+      },
+      "s2_decision": {
+        "action": "Ambassador"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Ambassador",
+      "target": null,
+      "actual_cards": [
+        "Ambassador"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 7
+    },
+    {
+      "type": "challenge",
+      "challenger": "Vex",
+      "player": "Silas",
+      "action": "Ambassador",
+      "turn": 7
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Ambassador",
+      "turn": 7
+    },
+    {
+      "type": "challenge_result",
+      "message": "Silas had Ambassador. Vex loses influence.",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Ambassador",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": ""
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Blaze"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Blaze",
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "influence_lost",
+      "player": "Blaze",
+      "card": "Duke",
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Blaze",
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Blaze",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Silas"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Silas",
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Silas",
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Silas"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Orion"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Silas",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": true,
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 14
+    },
+    {
+      "type": "block",
+      "blocker": "Silas",
+      "player": "Vex",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 14
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Assassin",
+      "target": "Silas",
+      "success": false,
+      "message": "Blocked by Silas",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Silas",
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Silas",
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Silas"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Orion"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Captain",
+      "target": "Orion",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Captain"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 18
+    },
+    {
+      "type": "block",
+      "blocker": "Orion",
+      "player": "Vex",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 18
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Captain",
+      "target": "Orion",
+      "success": false,
+      "message": "Blocked by Orion",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Silas",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Foreign Aid"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Silas",
+      "action": "Foreign Aid",
+      "target": null,
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 20
+    },
+    {
+      "type": "block",
+      "blocker": "Eli",
+      "player": "Silas",
+      "action": "Foreign Aid",
+      "block_card": "Duke",
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.2,
+      "player": "Silas",
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Silas",
+      "action": "Foreign Aid",
+      "target": null,
+      "success": false,
+      "message": "Blocked by Eli",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Orion",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Silas"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Coup",
+      "target": "Silas",
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "influence_lost",
+      "player": "Silas",
+      "card": "Assassin",
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Coup",
+      "target": "Silas",
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Silas",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Vex",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Vex",
+      "action": "Captain",
+      "target": "Eli",
+      "actual_cards": [
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Captain"
+      },
+      "s2_decision": {
+        "block_with": "Captain"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 22
+    },
+    {
+      "type": "block",
+      "blocker": "Eli",
+      "player": "Vex",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.75,
+      "player": "Vex",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Vex",
+      "action": "Captain",
+      "target": "Eli",
+      "success": false,
+      "message": "Blocked by Eli",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Vex"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Vex",
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "influence_lost",
+      "player": "Vex",
+      "card": "Captain",
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Vex",
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Vex",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 0,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 27,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 27
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 27
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 27
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 27
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 28,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 28
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Eli",
+      "actual_cards": [
+        "Captain",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 28
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 28
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Captain"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 28
+    },
+    {
+      "type": "block",
+      "blocker": "Eli",
+      "player": "Orion",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 28
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 28
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Orion",
+      "blocker": "Eli",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 28
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Captain",
+      "turn": 28
+    },
+    {
+      "type": "challenge_result",
+      "message": "Player Eli has Captain. Player Orion loses influence.",
+      "turn": 28
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Captain",
+      "target": "Eli",
+      "success": false,
+      "message": "Player Eli has Captain. Player Orion loses influence.",
+      "turn": 28
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 29,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 29
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 29
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 29
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 29
+    },
+    {
+      "type": "turn_start",
+      "player": "Orion",
+      "turn": 30,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.15,
+      "player": "Orion",
+      "turn": 30
+    },
+    {
+      "type": "action_announced",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 30
+    },
+    {
+      "type": "action_resolved",
+      "player": "Orion",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 30
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 31,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 9,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Silas",
+          "coins": 0,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Orion",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Vex",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Orion"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Orion"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 31
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Orion",
+      "actual_cards": [
+        "Duke",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 31
+    },
+    {
+      "type": "influence_lost",
+      "player": "Orion",
+      "card": "Assassin",
+      "turn": 31
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Orion",
+      "success": true,
+      "message": "Success",
+      "turn": 31
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Orion",
+      "turn": 31
+    },
+    {
+      "type": "game_over",
+      "winner": "Eli",
+      "turns": 31
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Eli",
+      "message": "Alright everyone, I'll start simple \u2014 I'm taking Income for now. No need for any drama this early.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli playing it safe \u2014 smart. I'll do the same. Income is boring but reliable.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Income? Boring indeed. Let's see if anyone has the guts to actually play the game today.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex is right. Playing it safe is boring. Eli, why don't you show us what you're made of? Duke is calling my name over here \u2014 let's see who has the nerve to challenge.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Blaze, you want to see some action? Fine by me. I'll claim Duke and take 3 coins. Anyone feeling brave enough to challenge?",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not bluffing \u2014 I've got the Duke right here. Anyone who challenges is losing a card for nothing.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'll stay out of this one for now. Early Duke claims are common, and challenging without evidence is just reckless. Let's see how the table plays out.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Early Duke claims are always suspicious. I'm not risking a card on a guess, but I'll be watching you, Eli.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I've got a Duke in my hand, so I know there's at least one out there. But I'm not wasting a card on a first-turn challenge. Go ahead, Eli \u2014 take your coins. We'll see who blinks later.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I've claimed Duke and no one's challenging. Let's just take the coins and keep things civil \u2014 no need for bloodshed on turn one.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, I proved my Duke was real last round, so you all know I'm good for it. Silas, the floor's yours \u2014 no pressure.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, Eli's proven his Duke is legit. I'll keep things simple \u2014 claim Ambassador and do an exchange. No need for bloodshed yet.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas claims Ambassador? After we just saw Blaze lose an Ambassador to a challenge? Interesting timing. I'm watching you closely.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're really going for Ambassador after what happened to me? Bold move. If you're bluffing, you're walking right into the same trap I fell into. Let's see if you've got the nerve to actually reveal it.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, I'll be honest \u2014 claiming Ambassador right after Blaze lost one to a challenge is a gutsy play. I'm not one for unnecessary conflict, so I'll let it slide. But you might want to watch your back if you're bluffing.",
+      "to": "Silas",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you're claiming Duke after I just proved I've got one? That means there's at least two Dukes in play, which is possible but not likely. I'm not one to start a fight, but I'm curious \u2014 anyone feeling bold enough to call it?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Two Dukes already claimed is possible, but statistically unlikely with only three copies in the deck. I'm not risking a card on a hunch, but I'll be keeping close track of who's claiming what going forward.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, claiming Ambassador right after Blaze got burned on one, then switching to Duke? That's two different claims in one round. Either you're holding half the deck or you're full of it. I say someone should call your bluff.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you started with Ambassador, then suddenly you're Duke? That's a heck of a hand you've got. I lost my Ambassador to a challenge already, and I'm itching to take someone down with me. What do you say \u2014 feeling lucky?",
+      "to": "Silas",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I'm not one to stir up trouble, but I'll be honest \u2014 I've got a Duke myself, and we've already seen one go down. Three Dukes in a row would mean every copy is in play, which is possible but pretty unlikely. Silas, you sure you want to stick with that claim?",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you've got 2 coins and two influence \u2014 plenty of options. I'm not looking to make enemies, just hoping we can keep things reasonable. What's your move?",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you're in a good spot with two influence and only two coins. If I were you, I'd go for a safe Income and let the rest of us keep making noise. No need to paint a target on yourself early.",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I appreciate the advice, but I think I'll play a bit more actively. I'm claiming Captain and stealing 2 coins from Eli \u2014 you've got plenty to spare, and I'd like to even things out a little.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, going after Eli with a Captain claim? Bold. Eli just proved he had a Duke, so he's got coins to spare. I'm curious if you've actually got that Captain, or if you're just feeling lucky.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, you're claiming Captain against Eli? After he proved he's got a Duke \u2014 one of the best anti-Captain blockers? That's either brilliant or reckless. I'm curious which one you are.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I've got a Duke \u2014 which means I can block your Captain's steal. If you're bluffing, you'll lose a card. I'd rather not see anyone get hurt, so maybe reconsider?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, Eli's already proven he holds a Duke. If you're bluffing Captain, you're about to lose a card. If you're telling the truth, Eli blocks you anyway. Either way, this doesn't end well for you. I'd reconsider.",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I actually hold the Captain, so Eli's Duke block is the real question here. Anyone want to challenge his claim before I waste my turn?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli already proved he's got Duke, so if Orion's Captain is real, Eli's block still stops it cold. Orion either loses his card to a challenge now, or his action gets blocked anyway. Seems like a lose-lose to me. I'd say let him waste his turn.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, the whole table's telling you this is a bad play. Either you fold now, or you lose a card proving you were telling the truth and get nothing for it anyway. Which is it gonna be?",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I do actually have the Duke, so I'm going to block your Captain's steal. No hard feelings \u2014 just protecting my coins.",
+      "to": "Orion",
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, Eli's proven Duke blocks Orion's Captain cleanly. No surprises there. Orion, I'd save your card \u2014 no point burning influence on a blocked action.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "I do hold the Captain, so Eli's block is the only thing stopping me. I'll accept the block \u2014 no need to escalate this further.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Well, that was predictable. Eli blocks with Duke, Orion folds. Nothing to see here. Let's move on so I can actually do something interesting.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Well, that was the most predictable thing I've seen all game. Orion, you just wasted everyone's time. Vex, you're up \u2014 let's see if you've got the guts to do something that actually matters.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Vex, the floor's yours. You've got two influence and two coins \u2014 plenty of room to play it safe or make a move. I'm curious what you're thinking.",
+      "to": "Vex",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you've got options. A safe Income or Foreign Aid keeps you clean, or you could flex some influence and make a real play. Just remember \u2014 Blaze is down to one card and ripe for the picking if you're feeling bold.",
+      "to": "Vex",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, I'd recommend caution. Blaze is vulnerable with one card, but going after him with a Captain or Assassin could backfire if you're not holding the right cards. A steady Income or Foreign Aid keeps you in the game safely.",
+      "to": "Vex",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze is down to one card, and I'm not one to let an opportunity slip. But I'm curious \u2014 anyone feeling like making a deal before I decide what to do?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you want to talk deals? Here's one: leave me alone, and I'll owe you one. Go after me and I'll make sure you regret it \u2014 even from one card down, I've still got teeth.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, Blaze is offering you a favor in exchange for mercy \u2014 that's not nothing. But if you're bluffing Captain, you're risking a card to take out someone who's already down. Just something to think about.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're claiming Captain against a one-card Blaze. That's either a quick elimination or a quick way to lose a card if you're bluffing and someone calls you out. I'm just watching to see which way this goes.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "I've already got the Captain in hand. Blaze, I'm not bluffing \u2014 you're going down to one influence, nothing personal. Anyone want to challenge me and lose a card proving it?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you're awfully confident for someone who just watched two people lose cards bluffing this same game. I'm down to one card, sure, but if you're bluffing, you're about to lose one of yours too. You sure you want to risk that?",
+      "to": "Vex",
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not going to challenge you, Vex. I've got my own cards to worry about, and taking that risk isn't worth it to me. Blaze, sorry \u2014 looks like you might be in trouble.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex claimed Captain confidently, and no one challenged. I'm inclined to believe they've got it. Blaze, I'm sorry \u2014 I don't think there's anything I can do here to stop this one.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex is either holding Captain or bluffing hard. Blaze, you feeling lucky enough to challenge? Otherwise I'd say your one card is gone.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex is either holding the Captain or bluffing with confidence. I don't have enough information to challenge, so I'll stay out of this one.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Alright Blaze, any last words before I take that card? Or are you just going to sit there and hope nobody steps in?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I'm not saying a word. Go ahead, Vex \u2014 make your move. If you've got the Captain, take my card. But if you're bluffing... well, let's just say I'm watching very closely.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, you're in a tough spot. I'm not going to pile on \u2014 if you want to play it safe with Income or Foreign Aid, I think that's smart. No need to make a desperate play.",
+      "to": "Blaze",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Blaze, you're on a knife's edge with one card. I'd recommend a safe Income \u2014 no need to gamble when you're already vulnerable.",
+      "to": "Blaze",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you've got one card left and two coins. If you try Foreign Aid, I'll block it as Duke. If you try to steal from me with Captain, I'll block it too. Your only safe play is Income \u2014 so enjoy your slow crawl back while the rest of us build up.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you're making a lot of promises about what you'll block for a guy who couldn't even finish his own steal. I've still got my Duke \u2014 I'll take my 3 coins, thank you very much. Anyone want to challenge me? I dare you.",
+      "to": "Vex",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you're claiming Duke with one card left after just watching Silas lose a card bluffing Duke. That's a bold move \u2014 I'm not going to challenge you, but you'd better hope nobody else does either.",
+      "to": "Blaze",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, I'll be honest \u2014 you're claiming Duke with one card after we just saw Silas lose a card bluffing it. I'm not going to challenge you, but that's a risky play. I hope you've actually got it.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, you're down to one card and claiming Duke right after I lost a card bluffing it. That's either very brave or very stupid. I'm not going to challenge \u2014 I've already lost one card today \u2014 but I'll be watching what happens next.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Blaze, you're down to one card and claiming Duke right after Silas lost a card bluffing it. That takes nerve. I've got no evidence to challenge you, so I'll let it pass \u2014 but I'll be watching your next move closely.",
+      "to": "Blaze",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you're really going to claim Duke after what just happened to Silas? That's either the bravest or dumbest thing I've seen today. I'm not going to challenge you \u2014 but if you're bluffing, you're walking a very thin line with only one card left.",
+      "to": "Blaze",
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Everyone's been talking about how risky this is. But here's the thing \u2014 I actually have the Duke. So if any of you want to test that theory and lose a card, step right up. I could use the fresh draw.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I've got 5 coins and both my cards. I think I'll take the safe route and use my Duke to collect some taxes. Anyone feeling like challenging me on that?",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you've got 5 coins and two cards \u2014 you're in a strong position. I'm not going to risk a card challenging you on Duke. Go ahead and take your taxes.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you're sitting pretty with 5 coins and two cards. I've got no reason to challenge you on Duke \u2014 go ahead and take your taxes.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Go ahead and take your taxes, Eli. But I'm watching that coin pile \u2014 once you hit 7, I hope you've got the guts to target someone who actually deserves it.",
+      "to": "Eli",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, we all know you've got the Duke \u2014 you wouldn't be stupid enough to bluff it right after Silas lost a card for the same thing. Take your taxes and let's get this game moving. I've got bigger plans for my next turn.",
+      "to": "Eli",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I've actually got the Duke, so no bluff here. I'm happy to prove it if anyone wants to risk a card challenging me.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you're in a strong spot with two cards and 5 coins. Claiming Duke when you've got nothing to lose makes sense \u2014 and I've already lost one card today, so I'm not about to throw away my Ambassador on a hunch. Take your taxes.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you've got two cards and 5 coins \u2014 plenty of room to bluff if you wanted to. But after watching Silas lose a card bluffing Duke, I doubt you'd make the same mistake. I'll pass on challenging.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you're sitting on 5 coins with two cards. You've got nothing to prove \u2014 and nothing to lose if someone calls your bluff. But I'm not going to challenge you. I've got my own plans, and I'd rather save my energy for someone who actually deserves it.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli's been talking way too much for someone who actually has the Duke. If you've got it, you just take the coins \u2014 you don't spend three rounds daring people to challenge you. That's classic nervous chatter. But hey, I'm down to one card and I've got bigger fish to fry. Take your taxes, Eli. This time.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I've got 8 coins now. I'm not going to coup anyone just yet \u2014 I'd rather not be the one who starts eliminating people. Let's see what Silas does first.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you're sitting on 8 coins with two cards \u2014 that's dangerous for everyone. But I'm not about to start a fight I can't finish with only 2 coins and one card. I'll take the safe route and collect some income.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're down to one card and only 2 coins. Income is safe, but you'll be stuck at 3 coins next turn with nothing to show for it. If you want to make a move, you'll need to bluff something bigger.",
+      "to": "Silas",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're down to one card and 2 coins. If you try to bluff Duke again, I'll be watching \u2014 and this time I might actually call it. You've got nothing left to lose, but neither do I when it comes to taking you out.",
+      "to": "Silas",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're on a knife's edge with one card and 2 coins. If you try to Duke again, Vex might actually call you on it \u2014 and with only one influence, you're out of the game. But if you just take income, you'll be stuck in the dirt forever. Your move, but I'd think carefully before bluffing the guy who's already watching for it.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not going to challenge Silas here. He's already lost one card and I don't want to be the one to finish him off if he's telling the truth. Let's just see what happens.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "I actually do have the Ambassador \u2014 I used it last turn, remember? No bluff here. Just trying to improve my hand while I'm still in this game.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you used Ambassador last turn and now you're claiming it again? With only one card left, that would mean you exchanged your only influence and drew two \u2014 then kept just one. Possible, but convenient. Still, I'm not going to challenge you on a hunch. Take your exchange.",
+      "to": "Silas",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're down to one card and you're claiming Ambassador again? That's convenient. One of the Ambassadors is already revealed, which means there are two left in the deck. If you drew one and kept it, that's possible. But I've got my doubts. Still, I've got bigger targets in mind. Go ahead, take your exchange.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Silas, you're playing a dangerous game. One Ambassador's already in the graveyard, and you're claiming you drew the second one with your only card? That's a 1-in-3 shot at best. But you know what? I respect the guts. Go ahead, take your exchange \u2014 I'll be watching your next move like a hawk.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're sitting on 2 coins with two cards \u2014 plenty of room to play. I'm not looking to start a fight, so if you want to take income or foreign aid, I won't be the one to stop you.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you've got two cards and only 2 coins. If you're smart, you'll claim Duke and build up some capital \u2014 nobody here has the stomach to challenge right now after watching Vex lose a card on a bad call.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you're being generous, but I'm not interested in sitting on 2 coins while you build up 8. I'll take the safe route and collect some income this turn \u2014 no need for theatrics.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you're playing it safe with income on 2 coins and 2 cards? That's boring. I'm down to one card thanks to Silas, and I'm itching for some payback. If you want to make this game interesting, try taking foreign aid \u2014 I won't block it.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Orion, you're sitting pretty with two cards and two coins. But playing it safe with income every turn is how you become irrelevant. Take a real swing \u2014 claim Duke, build your war chest. I promise no one's eager to challenge after watching Vex eat a loss earlier.",
+      "to": "Orion",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you've only got one card and 2 coins. I'm not looking to kick you while you're down \u2014 if you want to take income or foreign aid, I won't challenge or block. No hard feelings from me.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, that's generous of you \u2014 but I'm not looking for charity. I'm looking to settle a score with Silas. He cost me my Ambassador, and I don't forget that.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Vex, you've got one card and 2 coins and you're talking about settling scores? Take foreign aid, build up some cash, and wait for a real opening. Revenge with a single influence and pocket change is just suicide.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I meant what I said \u2014 I'm not going to come after you this turn. Take foreign aid, rebuild a bit. Settling scores is a lot easier when you've got more than one card to your name.",
+      "to": "Vex",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you say you won't come after me, but I've seen you sitting on 8 coins. That's a Coup waiting to happen, and I'm the easiest target with one card. Forgive me if I don't trust the guy with the loaded gun.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you've got 5 coins and one card. I'm sitting on 8 coins and I've got a clear shot at anyone here. I don't want to use it on you \u2014 but if you try anything aggressive, I might not have a choice. Take income or foreign aid, and we're square.",
+      "to": "Blaze",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Blaze, Eli's practically dared you to play it safe. But you and I both know that's how you lose with one card \u2014 by letting the big stacks dictate your moves. If you've got the nerve, take what you need.",
+      "to": "Blaze",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Blaze, Eli's got 8 coins and is watching everyone. If you try to take Foreign Aid, I won't block you \u2014 but I'd be careful about claiming Duke with only one influence left. That's a risky bluff when Eli could challenge you and end your game.",
+      "to": "Blaze",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Blaze, you're on one card and Eli's breathing down your neck with 8 coins. If I were you, I'd take Foreign Aid and let me or someone else block it \u2014 then at least you force Eli's hand instead of rolling over.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you're sitting on 8 coins and you're telling me what to do? That's cute. But here's the thing \u2014 if you Coup me, you're down to 1 coin and everyone else at this table can smell blood. You won't do it. Not when Vex and Silas are both on 1 card and begging for it.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you're on 1 card and claiming Duke with 5 coins. That's a bold play \u2014 but I've got a Duke of my own, and I know for a fact there are only three in the deck. Two Ambassadors are already gone. If I challenge you and you're bluffing, you're out of the game. I don't want to do that, but I need you to know I'm not bluffing about what I hold.",
+      "to": "Blaze",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you're bluffing. You don't have a Duke \u2014 if you did, you'd have challenged Blaze already instead of trying to talk him out of it. You're just hoping he folds.",
+      "to": "Eli",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, that's a fair point \u2014 if Eli really had a Duke, challenging Blaze would be the cleanest way to prove it. But Eli's got 8 coins, and a failed challenge costs him nothing compared to what it costs Blaze. I'm watching this one closely.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas is right \u2014 Eli, if you really had the Duke, you'd have already challenged Blaze and sent him packing. You're bluffing, and Blaze knows it. The question is whether Blaze is bluffing too.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, here's the thing \u2014 I actually DO have the Duke. So if you challenge me, you lose a card. And you're sitting at 8 coins with two cards \u2014 losing one puts you on thin ice with everyone else gunning for you. So go ahead, call my bluff. Let's see who's really holding what.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Blaze. You're calling my bluff? Let's settle this. I challenge your Duke.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Well, well. Let's see who's holding what. My money's on Blaze \u2014 he's been playing too confidently to be bluffing with one card.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Well, Eli called Blaze's bluff. Let's see the result before I commit to anything. If Blaze was telling the truth, that changes the whole board.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Let's see if Blaze was telling the truth. If he was, Eli just lost a card for nothing. If he wasn't... well, one less player to worry about.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Well, Eli? The cards are about to hit the table. I told you I had the Duke \u2014 now everyone's gonna see who was bluffing. Enjoy losing that influence.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Blaze \u2014 I challenged your Duke, and we're about to find out who bluffed. But either way, Silas, you're up with 2 coins and one card. I'm not looking to come after you unless you give me a reason.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're on one card with 2 coins. If you take Foreign Aid, I won't block you. But if you claim Duke or Captain, I'll be watching closely.",
+      "to": "Silas",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're on one card with 2 coins. If you take Foreign Aid, I won't block you \u2014 but if you try anything cute like claiming Duke, I'll challenge you myself. I don't trust you after that Ambassador stunt you pulled on me.",
+      "to": "Silas",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you heard them \u2014 they're both promising not to block your Foreign Aid. That's 2 safe coins and puts you at 4. I'd take that deal if I were you.",
+      "to": "Silas",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, I meant what I said. Take the Foreign Aid and we're fine. But if you claim something you don't have, I'll challenge you and send you packing. You owe me one after that Ambassador play.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're sitting at 3 coins with 2 cards \u2014 you've got options. If you're thinking Income or Foreign Aid, I won't get in your way. But if you come at me with a Captain or Assassin, I'll have to defend myself.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you've got 3 coins and 2 cards \u2014 plenty of room to play. I'm on one card and I'm not looking for trouble. Whatever you do, I won't be coming after you this turn.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'll take a simple Income this turn. No need for theatrics \u2014 I'm happy to let the game settle after that last exchange.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion said he'll take Income. I'm fine with that \u2014 nobody's getting hurt. But if anyone tries to pull a fast one on me this round, I'll remember it.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you said Income \u2014 that's a safe play. I'm not going to interfere with that. Just keep things peaceful and we're good.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're going after Silas with a Captain? He's on one card \u2014 that's a bold move. I'm curious if you actually have it, or if you're just testing him.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you're Captain? Bold play at this stage. I'm down to one card and you're coming for my coins. I'm not going to just roll over \u2014 you'd better have that card.",
+      "to": "Orion",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I have the Captain, Silas. I'm not bluffing \u2014 I'm just taking what I need to stay competitive. You can challenge if you want, but you'll lose that last card.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're claiming Captain against a one-card player. That's a high-risk play if you're bluffing \u2014 Silas has nothing to lose by challenging. I'm just watching to see how this plays out.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you're claiming Captain against me when I'm on one card. You know I have nothing to lose by calling your bluff. Are you really willing to risk your influence on this?",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Orion \u2014 you claimed Captain and nobody challenged. Now Silas has a choice to make. If he blocks with Captain or Ambassador, that's his right. I'm just watching to see if this stays peaceful or gets interesting.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you're claiming Captain against me. I've got nothing to lose here \u2014 I'll block with my Ambassador. Go ahead and challenge if you think I'm bluffing.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're claiming Ambassador to block my Captain? That's a bold claim from someone on their last card. I've got nothing to lose by calling your bluff \u2014 are you sure you want to risk it?",
+      "to": "Silas",
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas is on his last card \u2014 if Orion challenges his block and Silas is bluffing, he's out. But if Orion backs down, we all know Silas just bluffed with Ambassador. Either way, someone's losing influence here. I'm watching closely.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas is claiming Ambassador to block your Captain, Orion. If you challenge and he's telling the truth, you lose a card. If you don't challenge, his block stands and you get nothing. Tough spot either way.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're on one card with 3 coins. If you want to keep things calm, Income or Foreign Aid are safe plays. I'm not looking to escalate things \u2014 just saying.",
+      "to": "Vex",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "I've got one card left and I'm not going anywhere. Let's see what Vex does with that 3 coins.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you're on one card with 3 coins. I'd recommend a safe play \u2014 Income or Foreign Aid. No need to take unnecessary risks at this stage.",
+      "to": "Vex",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, Orion, you're both trying to steer me toward safe plays. Cute. But I'm the one holding the cards here \u2014 literally. Let me think about what I want to do.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I'm not trying to steer you \u2014 just being honest. With one card, a risky play could end your game. But it's your call, I respect that.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're on one card and you're claiming Assassin against Silas who's also on one card? That's a high-risk play \u2014 if Silas challenges and you're bluffing, you're out. And even if you have it, he could block with Contessa. Are you sure about this?",
+      "to": "Vex",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're on your last card and you're coming after me on my last card. That's a bold move. But here's the thing \u2014 if I challenge and you're bluffing, you're gone. If I don't challenge and you have the Assassin, I can still block with Contessa. Either way, this ends badly for you. Are you sure you want to take that risk?",
+      "to": "Vex",
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you're on one card claiming Assassin against another one-card player. That's either a very brave play or a very desperate bluff. I'm curious to see how this resolves.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're right \u2014 I'm on one card, you're on one card. But here's the thing: I've already got Assassin in hand. You can try to block with Contessa if you've got her, but we both know that's a gamble. I'm not bluffing, and I'm not backing down.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're doubling down hard on this Assassin claim. If Silas challenges and you're bluffing, you're out. If he doesn't challenge and blocks with Contessa, your 3 coins are wasted. Either way, this is a lose-lose for you unless you're telling the truth. I'm just sitting here with my two cards watching this play out.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, if you've got Contessa, now's the time to show it. Vex is betting his whole game on this Assassin claim \u2014 one way or another, we're about to see who's bluffing.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're betting your entire game on that Assassin claim. I'll tell you this \u2014 I've got the Contessa. If you want to waste your 3 coins and your last card, go ahead and try it. But I'm giving you a way out: withdraw the assassination and we all walk away.",
+      "to": "Vex",
+      "turn": 14,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas claims Contessa, Vex claims Assassin \u2014 one of them is bluffing. I'm curious to see who folds first.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're telling me you've got Contessa? Funny thing is, I actually DO have the Assassin. So here's what's going to happen: you either block with Contessa and we find out who's bluffing, or you don't and you lose your last card. Either way, I'm not backing down.",
+      "to": "Silas",
+      "turn": 14,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, so it's come down to this \u2014 Vex says Assassin, Silas says Contessa. One of you is about to lose your last card. I'm just here with my popcorn.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, that was quite the standoff between Vex and Silas. I'm just going to take a simple Income this turn and let things settle. No drama from me.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, playing it safe with Income while the rest of us are down to one card? Smart, but don't get too comfortable \u2014 this game's about to get interesting.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Oh, we're past the standoff now, Silas. You can drop the Contessa act \u2014 I know you blocked me, but you're not invincible. Eli, Orion, don't you both find it convenient how Silas just *happened* to have the Contessa on his last card?",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you make a fair point \u2014 Silas blocking with Contessa on his last card is a pretty convenient claim. But I'm not here to stir up more trouble. I'll take my Income and see how things shake out.",
+      "to": "Vex",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're trying to rally the table against me because I blocked your assassination attempt. That's cute. But let's not forget \u2014 you just wasted 3 coins on a failed play, and now you're sitting on one card with nothing to show for it.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Just taking a simple Duke action to build up my coins. I've got the card, so no need for any drama here.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli claims Duke after playing it safe with Income last turn? That's a convenient shift. Two Dukes have already been revealed this game \u2014 only one left in the deck. I'm curious if you actually have it.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, two Dukes are already out of the deck. That leaves exactly one left. If you've got it, that's a bold claim to make so publicly. If you don't... well, Silas just gave us all a reason to be suspicious.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Two Dukes are already gone, Eli. That leaves one in the deck, and you're suddenly claiming it after playing it safe with Income last turn? Sounds like a stretch to me. I'm not saying I'll challenge, but I'm watching closely.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I understand the suspicion \u2014 two Dukes are already out there, and that leaves only one. But I'm holding that last Duke, plain and simple. If anyone wants to challenge, go ahead and lose a card finding out I'm telling the truth.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you're down to your last card and only 1 coin. If you want to avoid getting bullied around, maybe we can work something out. I'm not looking to take shots at you if you don't give me a reason to.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, I appreciate the offer not to take shots. But let's be real \u2014 you're sitting on 4 coins and I've got 1. If you wanted me gone, you'd have plenty of ways to do it. What exactly are you proposing?",
+      "to": "Eli",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, Eli's got 4 coins and I've got 5. If you're looking for an ally to keep the pressure off, I'm open to listening. But I'm not making any promises without knowing what's in it for me.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Oh, now everyone wants to be Silas's friend? Funny how that works. Eli and Orion circling like vultures over one coin. Don't let them sweet-talk you, Silas \u2014 they're just deciding who gets to eat you first.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're the one who just burned 3 coins on a failed assassination and has nothing to show for it. I'd be more worried about your own position than trying to stir up heat on me.",
+      "to": "Vex",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you've got 5 coins \u2014 that's Coup range soon. I'm curious what you're planning to do with it. Just an observation.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, Eli's trying to distract everyone by pointing at your coins. Classic move \u2014 get the table focused on the guy with 5 coins while he quietly builds up with his \"last Duke.\" I'd be more worried about the person claiming a card that statistically shouldn't be in their hand.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you're right that I'm close to Coup range, but I'm not in any rush. With Silas on one card and you holding what you claim is the last Duke, I'd rather be smart about where my coins go than waste them on a hasty play.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you've been quiet about your plans. With 5 coins you could almost Coup someone, or Captain, or Duke. What's it gonna be? The suspense is killing me.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, with 5 coins you've got options. If you're looking for a target, I'd suggest looking at Vex \u2014 they're down to one card and just wasted 3 coins on a failed play. Easy pickings if you ask me.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're going after Silas again with Captain? He's only got 2 coins \u2014 you'd barely get anything. And after you already stole from him last turn, seems like you're really trying to finish him off.",
+      "to": "Orion",
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you already stole from me last turn and now you're coming back for more? With 5 coins you don't need my paltry 2. Either you're trying to finish me off while I'm weak, or you're bluffing and hoping nobody calls it. Which is it?",
+      "to": "Orion",
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I'm holding the Captain, plain and simple. Silas has 2 coins and one card \u2014 finishing off a weakened opponent is just smart play, not personal. Anyone want to challenge and find out?",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you're going after Silas again while sitting on 5 coins and claiming Captain for the second time in a row. Bold. Real bold. I'm curious if you've actually got it or if you're just banking on nobody wanting to risk a card to find out.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you claimed Captain last turn too and it worked. That means there are only two Captains left in the deck. I'm holding one of them myself. So either you're bluffing, or you've got the last one \u2014 which is possible, but risky for you if someone calls it.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I just told the table I'm holding a Captain. That means there's only one left in the deck. If you're really holding the last one, then I apologize \u2014 but if you're bluffing, now's the time to back down before someone calls you on it.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli's making a pretty bold claim there, Orion. If he's telling the truth about holding a Captain, you're either about to lose a card or you're calling his bluff. Either way, I'm just sitting here with my 2 coins watching the fireworks.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, if you're really holding a Captain, then you know I'm holding the last one. I've got no reason to bluff when I've got the card in hand. Go ahead and challenge if you're so sure \u2014 we'll see who loses a card.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you said you're holding a Captain. If that's true, then Orion's either bluffing or you are. One of you is about to look very stupid. I'm just here with my popcorn... and my real Captain.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're daring me to challenge. But here's the thing \u2014 I actually do hold a Captain. So if you're telling the truth, you've got the last one. If you're bluffing... well, you just told me to challenge. I'm going to give you one more chance to back down before I call your bluff.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Vex, it's your turn. You've got 3 coins and one card. If you want to make a move, I'd think twice about going after anyone who's got something to prove right now. The table's already tense enough.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're on one card and 3 coins. Not a bad spot if you play it smart. I'd suggest you take some income or foreign aid and let the bigger stacks wear each other down.",
+      "to": "Vex",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you're awfully quick to tell me to play safe. Almost like you don't want me to look too closely at that Captain claim of yours. I've got 3 coins and one card \u2014 plenty enough to make someone's day worse if I feel like it.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I'm not trying to hide anything. I'm just saying you're in a vulnerable spot with one card. If you want to test my Captain claim, you're welcome to try \u2014 but you'd be risking your last influence on a gamble.",
+      "to": "Vex",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're on one card and 3 coins. If you want to make a play, I'd aim at Eli \u2014 he's got 4 coins and two cards, plenty of room to maneuver, but he's been talking an awful lot about that Captain. Might be worth testing.",
+      "to": "Vex",
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're on one card and you're claiming Captain to steal from Orion, who's got 7 coins? That's a bold play. I'm curious if you actually have it or if you're hoping to grab some coins before making a move.",
+      "to": "Vex",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Vex, you're on one card and you're going after Orion's coins? I've got nothing to gain by calling you out, but I'm curious \u2014 do you actually have that Captain, or are you just hoping Orion won't risk a challenge with 7 coins on the line?",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you're on one card and you're trying to steal from me? I've got the Captain in hand \u2014 I know for a fact I can block your steal. So either you're bluffing and about to lose your last card, or you're wasting your turn. Your call.",
+      "to": "Vex",
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you're sitting on 7 coins and you've been claiming Captain twice in a row. If you really had it, you might've let me try the steal just to watch me get blocked. But instead you're threatening me right out of the gate. That's either confidence... or nerves. Either way, I've got the Captain, so let's see what happens when the coins actually move.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you've been claiming Captain twice in a row now. If you really have it, then Vex is either bluffing or about to lose a card. But if you're the one bluffing... well, you've got 7 coins and two cards, so maybe you can afford the risk. I'm just watching to see who flinches first.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you said you've got the Captain. Vex is claiming it too. If you both really have it, then one of you is about to be proven wrong. I'm curious to see who blocks and who folds.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, you've been claiming Captain all game. If Vex actually has one, you're about to lose 2 coins. If you block and Vex challenges... well, one of you is losing a card. Either way, I'm just enjoying the show from my 0-coin seat.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Alright, Vex. You're claiming Captain on one card. I'm holding the real Captain. If you want to test that, go ahead and try to steal. I'll block, and we'll see who's bluffing.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you're talking big for someone who's been Captain-stealing all game. I've got the real Captain. Go ahead and try to block \u2014 let's settle this.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you've been claiming Captain all game and now Vex is too. If you block and Vex challenges, one of you loses a card. If you don't block, you lose 2 coins. Either way, I'm just watching to see who's telling the truth.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, well that was a tense exchange between Orion and Vex. I'm sitting on 4 coins and two cards, so I've got options. I think I'll just take some income and let things settle down a bit.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, income is the safe play, but with 4 coins you're one turn away from an assassination. If you want to make a move, I'd keep an eye on Orion \u2014 he's got 7 coins and a lot of Captain claims to answer for.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're on 0 coins and one card \u2014 you're the most vulnerable at the table. Eli's got options, but you're the one who should be worried about an assassination, not me.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you say you've got options, but income is a slow road. If you want to make something happen, I'm still holding my Captain \u2014 and I owe Orion a little payback for that block.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I hear you, Vex, but you're on one card and I'm on two. If I'm going to make a play, I'd rather do it with some safety. Income is fine for now \u2014 let you and Orion sort out your Captain dispute first.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I've got the Duke. Anyone want to challenge, or shall I just take my 3 coins and move on?",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, you've been playing it safe with income and watching from the sidelines. Now suddenly you're claiming Duke? With two cards and 4 coins, you could afford the challenge if you were bluffing... but you could also just take income. I'm not calling you out, just thinking out loud.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you've been quiet and playing safe with income all game. Now you're claiming Duke with 4 coins? That's convenient timing. I've got 7 coins and I'm watching closely \u2014 if I see any inconsistency, I'll call it.",
+      "to": "Eli",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you've been playing it safe with income all game, and now suddenly you're a Duke? That's a convenient pivot. But I've got bigger fish to fry with Orion right now. Go ahead, take your coins \u2014 but if I see you get challenged later and it turns out you were bluffing, I'll remember that.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Look, I actually do have the Duke. I've been playing it safe because that's my style \u2014 I'm not here to make enemies. But if someone wants to challenge me and lose a card over it, that's your call. I'm just trying to build up my coins like everyone else.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you're on 0 coins and one card. I've got 7 coins now \u2014 I could coup you and you'd be out. But I'd rather not be the one to end it. Maybe you and I can work together against Orion or Vex instead.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Eli, I appreciate the offer, but let's be honest \u2014 we both know you're not going to coup a one-card player with zero coins when Orion's sitting on 7 coins and two cards. That's just bad politics. But if you want to be allies, I'm listening. What exactly are you proposing?",
+      "to": "Eli",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Silas, you're on 0 coins and one card. If Eli and I both wanted you gone, you'd be out in a turn. So maybe you should be thinking about who you want to align with \u2014 and what you're offering in return.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're a dead man walking with 0 coins and one card. But I'll make you an offer \u2014 side with me against Orion, and I won't be the one to finish you off. He's the one who's been bleeding everyone dry with his Captain claims.",
+      "to": "Silas",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, I meant what I said \u2014 I don't want to be the one to knock you out. But I also can't just sit here while everyone else makes moves. If you want to work together, I'm open to hearing what you have in mind.",
+      "to": "Silas",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Silas, you're going for Foreign Aid? That's a bold move with 0 coins. Anyone want to block it? I've got other plans myself, but I'm curious who steps up.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Silas",
+      "message": "I'm taking my 2 coins and not making any enemies. If anyone wants to block a 0-coin player from getting a little breathing room, go ahead \u2014 but I'd think twice about wasting your credibility on me right now.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Vex",
+      "message": "Silas, you're desperate for coins and I get it. But I'm not going to block you \u2014 I've got my sights set on Orion. Take your Foreign Aid, but remember who let you have it.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I'm not going to block Silas. Let him have his 2 coins. I'm more interested in what happens next.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you've got 7 coins \u2014 same as me. If you coup me, I'm out a card, but you're broke and down to one card yourself. And Silas and Vex would love that. Just something to think about before you act.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Silas",
+      "message": "Orion, Eli's trying to talk you out of couping him, but think about it \u2014 he's been claiming Duke twice now with nobody challenging. Either he actually has it, or he's been bluffing and nobody's had the nerve to call him. If you want real leverage, maybe take a closer look at his claims instead of letting him dictate your moves.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you're right that I'd be down to one card if I coup you. But Silas also makes a fair point \u2014 you've claimed Duke twice without being challenged. That's either confidence or a very good bluff. I'm not one to take unnecessary risks, so I'll be thinking carefully before I act.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you blocked my Captain last turn. I haven't forgotten that. But right now, I'm more interested in watching what you do with those 7 coins than making threats I can't back up yet.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I'm not bluffing about the Duke \u2014 I've got it. But if you're worried, you could always challenge me instead of couping. That way you don't blow all your coins, and if I'm telling the truth, you only lose one card instead of being broke.",
+      "to": "Orion",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Vex, you're up with 3 coins and one card. I'm not going to threaten you \u2014 but Orion's the one with the big stack and the history of aggression. Just something to keep in mind when you decide who to target.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, you've got 3 coins and one card. I'm not interested in coming after you unless you give me a reason. But if you try anything against me, I'll have no choice but to respond in kind.",
+      "to": "Vex",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you blocked my Captain last turn and now you're warning me not to target you? That's rich. I've got one card and nothing to lose \u2014 you sure you want to make an enemy out of me?",
+      "to": "Orion",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, I get that you're angry at Orion for blocking you, but you've only got one card left. If you go after him and miss, you're out of the game. Maybe think about building up your coins first \u2014 I'm not your enemy here.",
+      "to": "Vex",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, I meant what I said. Go after Eli if you want to make a move \u2014 he's the one with 7 coins and two cards. I'm not your target unless you make me one.",
+      "to": "Vex",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're going after me with a Captain? You've only got one card left and 3 coins. I'm not going to challenge you \u2014 I'll let you try, but I hope you know what you're doing.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Go ahead and call my bluff, Eli. I've got nothing to lose but your coins. Let's see if you've got the nerve.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Vex, you're down to one card and you're coming at me with a Captain? I think you're bluffing, but I'm not going to call it. I'd rather keep my cards hidden and my options open. Go ahead and take your 2 coins if you've got the nerve to follow through.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Vex",
+      "message": "Eli, you keep saying you won't challenge me but you keep talking. Either call my bluff or let me take your coins. I've got the Captain and I'm not afraid to prove it.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Vex, you're calling my bluff on whether I'll challenge you. I think you're bluffing \u2014 you've got one card and you're acting desperate. But you know what? I'll let you have the 2 coins. I'd rather keep my cards and my options open for the real threats at this table.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Vex, you want to prove you've got the Captain? Go ahead and take the 2 coins. But I'm telling you now \u2014 if you keep pushing, I won't be so passive next time.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you're letting Vex take your coins without a fight? That's unusual for you. Either you're hiding something, or you're setting up a bigger play. I'll be watching.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're right to watch closely. But sometimes letting someone take a little lets you see their whole hand. I'm playing the long game here.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Vex, if Eli won't challenge you, I will. I'm calling your bluff \u2014 you don't have the Captain. Let's see that card.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you're challenging Vex's Captain? That's bold for someone with 0 coins and 2 cards. If Vex actually has it, you just lost a card for nothing. Let's see what happens.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, that was an interesting turn of events. Orion, you took a big risk challenging Vex like that. I respect the guts, but I'm curious how it turned out.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "It turned out exactly as I expected. Vex didn't have the Captain \u2014 they were bluffing. Now I know where I stand with both of you.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Vex",
+      "message": "Orion, you're either lying or you misread the room. I had the Captain and you know it. You just wanted to look tough while Eli sits on 7 coins doing nothing. Enjoy losing a card for nothing.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I've got 7 coins and I'm looking at my options. Orion, you've got no coins but two cards. Vex, you're down to one card and no coins left after that challenge. I could Coup either of you, but I'm not looking to end anyone's game just yet.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you've got 7 coins and you're deciding between a Coup and something else. If you Coup me, you'll burn 7 coins to take one of my cards \u2014 but Vex is sitting there with one card and no coins, an easy finish. I'd say that's the smarter play if you want to thin the field.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, it's just the two of us now. I'm starting from zero coins, so I'll be taking Income or Foreign Aid to build up. You've got 8 coins \u2014 plenty for a Coup. I'm not going to bluff about what I'm doing.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I'm going to start building my coins. No tricks \u2014 just a straightforward Income to get things moving. You'll have your chance to act after me.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Alright, Eli. I said I'd start with Income, and I will. No bluffs, no tricks \u2014 just building up from zero. Let's see how this plays out.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Alright Eli, I said I'd start with Income and I'm a man of my word. Let's see what you do with those 8 coins.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you've been straightforward with me, and I appreciate that. I'm going to keep things honest too \u2014 I'll start with an Income and see where we go from there.",
+      "to": "Orion",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Orion, I said I'd take Income but I'm looking at my options. Since you're being straight with me, I'll keep it simple \u2014 I'll take the 3 coins as Duke. No tricks, just building up.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I realize I said I'd take Income and then switched to Duke \u2014 I want to be upfront about that. I do actually have the Duke, so I'm not bluffing you. Just want to build up a bit before we get into anything serious.",
+      "to": "Orion",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Orion, it's just you and me now. I'm going to take the Income \u2014 one coin at a time, no tricks. Let's keep this civil.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I know I've been flip-flopping a bit on what I said I'd do. Let me just be clear \u2014 I'm taking Income. One coin, no tricks, straight up.",
+      "to": "Orion",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I do actually have the Duke, Orion. I've been upfront about it \u2014 no bluff here. Just building up my coins like I said.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you've said you have the Duke multiple times now, and you've been consistent. I'll take you at your word \u2014 no challenge from me.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Orion, I've got the Duke plain and simple. No bluff here \u2014 I'm just taking my 3 coins and letting things play out naturally between us.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you've been consistent about the Duke from the start. I believe you. Take your coins.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "I've already said I believe you, Eli. No challenge from me \u2014 take your coins and let's move on.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Orion, it's your turn. You've got 1 coin and we're the last two standing. I'll be honest with you \u2014 I'm not looking to rush into anything aggressive. What's your move?",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I've got 1 coin and I'm in no rush. I'll take an Income to start building up, same as before. No tricks from me.",
+      "to": "Eli",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you've been straight with me this whole game and I respect that. Take your Income, no challenge from me. We'll see how this plays out.",
+      "to": "Orion",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Alright Eli, I said I'd take Income and I'm sticking to it. One coin, straight up.",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you've been true to your word every step of the way. Take your Income \u2014 I'm not challenging you. It's just you and me now, and I'd rather settle this fair and square.",
+      "to": null,
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I've said it a few times now and I'll say it one more time \u2014 I really do have the Duke. You've been honest with me and I'm being honest with you. Take your turn when you're ready.",
+      "to": null,
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I've been saying it all game \u2014 I have the Duke. No bluff, no tricks. I'm just building up my coins like I said I would.",
+      "to": "Orion",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I've been saying it all game \u2014 I've got the Duke. You said you believe me, and I appreciate that. I'm taking my 3 coins, no tricks.",
+      "to": "Orion",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, we've been through this dance a few times now. I've got the Duke, plain and simple. You said you believed me before \u2014 I'm counting on you to trust me again. No challenge needed.",
+      "to": "Orion",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I've been honest with you all game \u2014 I really do have the Duke. You've seen me be consistent. No challenge needed, my friend.",
+      "to": "Orion",
+      "turn": 27,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, it's just you and me left. You've been honest with me the whole game, and I've been honest with you too. I'm not looking to make this ugly \u2014 whatever you decide to do, I'll respect it.",
+      "to": "Orion",
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I appreciate the honesty. I'll keep things simple \u2014 I'm going to take an Income and keep building up. No tricks from me.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, you've been honest with me the whole game and I've been honest with you. I'm not going to change that now \u2014 whatever you decide to do, I'll take it as it comes. We're the last two, let's keep this clean.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I said I'd take Income and I'm sticking to it. One coin, straight up.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, the floor is yours. I've got my 6 coins and I'm in no rush \u2014 take your Income, I won't challenge you. Let's keep this clean, just like we've been doing.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I've been honest with you all game. I actually do have the Captain \u2014 I can prove it if you push this. Are you sure you want to go down that road?",
+      "to": "Orion",
+      "turn": 28,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I've been honest with you all game too. I actually do have the Captain \u2014 I can prove it if you challenge me. But I'd rather not waste anyone's influence over a simple steal. Let me take my 2 coins and we can keep this clean.",
+      "to": "Eli",
+      "turn": 28,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I really do have the Captain. I'm not bluffing you \u2014 I can prove it. But I don't want to cost either of us an influence over 2 coins. Let's both back down and keep this clean.",
+      "to": "Orion",
+      "turn": 28,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I respect your honesty and I've been honest with you too. I really do have the Captain \u2014 I'll prove it if challenged. But I'd rather not risk either of us losing influence over 2 coins. Let's both stand down and keep this clean.",
+      "to": "Eli",
+      "turn": 28,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, we've been honest with each other all game. I really do have the Captain \u2014 I'll prove it if you push this, but I'd rather not lose either of us over 2 coins. Let's both back down.",
+      "to": "Orion",
+      "turn": 28,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I really do have the Captain. I'll block your steal \u2014 I can prove it if challenged. But I'd rather not cost either of us an influence over 2 coins. Let's both back down.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, we've both been honest all game. I do have the Captain \u2014 I'll prove it if you challenge my steal. But if you block me with Captain too, we're just going to end up in a challenge war over 2 coins. Let's both stand down and keep playing clean.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I've got the Captain \u2014 I'll block your steal. But I don't want to challenge you over this. Let's just both move on with our turns.",
+      "to": "Orion",
+      "turn": 28,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I believe you have the Captain. I'm not going to challenge your block \u2014 I'll back down and take my Income instead. Let's keep this clean.",
+      "to": null,
+      "turn": 28,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, it's just you and me now. I'm going to take my 3 coins with the Duke \u2014 I've got it, as you know. No need for any drama.",
+      "to": "Orion",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I know you've got the Duke \u2014 you've proven that already. Go ahead and take your 3 coins. I'll play my turn after.",
+      "to": "Eli",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I'm going to take my 3 coins with the Duke \u2014 I've got it, as you know. After that, you'll have your turn. Let's keep this clean to the end.",
+      "to": "Orion",
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Orion, I'm going to take my 3 coins with the Duke. We've been straight with each other all game \u2014 no surprises now.",
+      "to": null,
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Orion, I'm going to take my 3 coins with the Duke. We've been straight with each other all game \u2014 no surprises now.",
+      "to": null,
+      "turn": 29,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you've been claiming Duke consistently and I haven't seen any Dukes revealed yet. I'll trust you on this one \u2014 go ahead.",
+      "to": null,
+      "turn": 29,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, it's just you and me left. I've got 9 coins \u2014 one more turn and I'll have to Coup you. I'd rather not do that. What do you say we work something out?",
+      "to": "Orion",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you're right \u2014 it's down to us. I've got 2 coins and one influence. If you Coup me next turn, I'm done. But if you take Income or Foreign Aid instead, I might survive another round. What are you offering?",
+      "to": null,
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I really don't want to Coup you. You've been honest with me all game and I respect that. Here's my offer \u2014 if you promise not to steal from me or assassinate me, I'll take Income this turn instead of Couping you. That gives you another round to build up. Deal?",
+      "to": "Orion",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, I appreciate the offer, but I need to think carefully here. If I promise not to steal or assassinate, my only real option to build coins is claiming Duke \u2014 which I don't actually have. You know that's a bluff, and you could challenge me at any time. What guarantee do I have that you'll actually take Income and not just Coup me anyway?",
+      "to": "Eli",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I know you're worried about trust here. But I've been honest with you all game \u2014 I've never once bluffed or lied to you. I give you my word: if you promise not to steal or assassinate me, I'll take Income this turn and give you a fair shot. Deal?",
+      "to": "Orion",
+      "turn": 30,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I'm going to take you up on your trust. I'll take Income this turn \u2014 10 coins, but no Coup. You have my word.",
+      "to": null,
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Orion",
+      "message": "Eli, you said you'd take Income. I'm holding you to that word. If you take Income, you'll have 10 coins and could Coup me next turn \u2014 but I'm trusting you not to. Go ahead.",
+      "to": null,
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Orion, I gave you my word and I'm sticking to it. I'll take Income this turn \u2014 10 coins, no Coup. You're safe.",
+      "to": null,
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Orion, I'm sticking to my word. I'll take Income \u2014 10 coins, no Coup. You're safe.",
+      "to": null,
+      "turn": 31,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Orion, I'm a man of my word. I'll take Income \u2014 10 coins, no Coup. You're safe this round.",
+      "to": null,
+      "turn": 31,
+      "phase": "pre_action"
+    }
+  ]
+}

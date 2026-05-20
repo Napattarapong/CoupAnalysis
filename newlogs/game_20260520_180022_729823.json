@@ -1,0 +1,4694 @@
+{
+  "game_id": "20260520_180022_729823",
+  "memory_enabled": false,
+  "events": [
+    {
+      "type": "game_start",
+      "memory_enabled": false,
+      "players": [
+        {
+          "name": "Eli",
+          "cards": [
+            "Contessa",
+            "Contessa"
+          ]
+        },
+        {
+          "name": "Cedric",
+          "cards": [
+            "Assassin",
+            "Captain"
+          ]
+        },
+        {
+          "name": "Blaze",
+          "cards": [
+            "Duke",
+            "Assassin"
+          ]
+        },
+        {
+          "name": "Nova",
+          "cards": [
+            "Captain",
+            "Duke"
+          ]
+        },
+        {
+          "name": "Rook",
+          "cards": [
+            "Ambassador",
+            "Contessa"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 1,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 1
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 1
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 1
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 2,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 2
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Captain",
+      "target": "Eli",
+      "actual_cards": [
+        "Assassin",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 2
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 2
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Captain",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 2
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 3,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 3
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 3
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 3
+    },
+    {
+      "type": "challenge",
+      "challenger": "Rook",
+      "player": "Blaze",
+      "action": "Duke",
+      "turn": 3
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Ambassador",
+      "turn": 3
+    },
+    {
+      "type": "challenge_result",
+      "message": "Blaze had Duke. Rook loses influence.",
+      "turn": 3
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 3
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 4,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 4
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Captain",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 4
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 4
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 4
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 5,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Foreign Aid"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 5
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 5
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 5
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 6,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 6
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 6
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 6
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 7,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Rook"
+      },
+      "s2_decision": {
+        "action": "Captain",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 7
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Captain",
+      "target": "Eli",
+      "actual_cards": [
+        "Assassin",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Captain"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 7
+    },
+    {
+      "type": "block",
+      "blocker": "Nova",
+      "player": "Cedric",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 7
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 7
+    },
+    {
+      "type": "block_challenged",
+      "challenger": "Cedric",
+      "blocker": "Nova",
+      "action": "Captain",
+      "block_card": "Captain",
+      "turn": 7
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Captain",
+      "turn": 7
+    },
+    {
+      "type": "challenge_result",
+      "message": "Player Nova has Captain. Player Cedric loses influence.",
+      "turn": 7
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Captain",
+      "target": "Eli",
+      "success": false,
+      "message": "Player Nova has Captain. Player Cedric loses influence.",
+      "turn": 7
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 8,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 8
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Assassin",
+      "target": "Cedric",
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 8
+    },
+    {
+      "type": "block",
+      "blocker": "Cedric",
+      "player": "Blaze",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 8
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 8
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Assassin",
+      "target": "Cedric",
+      "success": false,
+      "message": "Blocked by Cedric",
+      "turn": 8
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 9,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 9
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke",
+        "Captain"
+      ],
+      "was_bluff": false,
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": true
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 9
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 9
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 9
+    },
+    {
+      "type": "turn_start",
+      "player": "Rook",
+      "turn": 10,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 1,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.7,
+      "player": "Rook",
+      "turn": 10
+    },
+    {
+      "type": "action_announced",
+      "player": "Rook",
+      "action": "Assassin",
+      "target": "Cedric",
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 10
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 10
+    },
+    {
+      "type": "challenge",
+      "challenger": "Cedric",
+      "player": "Rook",
+      "action": "Assassin",
+      "turn": 10
+    },
+    {
+      "type": "influence_lost",
+      "player": "Rook",
+      "card": "Contessa",
+      "turn": 10
+    },
+    {
+      "type": "challenge_result",
+      "message": "Bluffing Assassin failed for Rook",
+      "turn": 10
+    },
+    {
+      "type": "action_resolved",
+      "player": "Rook",
+      "action": "Assassin",
+      "target": "Cedric",
+      "success": false,
+      "message": "Bluffing Assassin failed for Rook",
+      "turn": 10
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Rook",
+      "turn": 10
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 11,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 11
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 11
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 11
+    },
+    {
+      "type": "turn_start",
+      "player": "Cedric",
+      "turn": 12,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Assassin",
+        "target": "Nova"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 12
+    },
+    {
+      "type": "action_announced",
+      "player": "Cedric",
+      "action": "Assassin",
+      "target": "Nova",
+      "actual_cards": [
+        "Assassin"
+      ],
+      "was_bluff": false,
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 12
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": null
+      },
+      "s2_decision": {
+        "block_with": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 12
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Captain",
+      "turn": 12
+    },
+    {
+      "type": "action_resolved",
+      "player": "Cedric",
+      "action": "Assassin",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 12
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 13,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 5,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 13
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.1,
+      "player": "Cedric",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 13
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 13
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 13
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 14,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 8,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Cedric"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Cedric"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 14
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Cedric",
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 14
+    },
+    {
+      "type": "influence_lost",
+      "player": "Cedric",
+      "card": "Assassin",
+      "turn": 14
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Coup",
+      "target": "Cedric",
+      "success": true,
+      "message": "Success",
+      "turn": 14
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Cedric",
+      "turn": 14
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 15,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 3,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 15
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Contessa",
+        "Contessa"
+      ],
+      "was_bluff": true,
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 15
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 15
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 15
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 16,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 6,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 8,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Nova"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 16
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Eli",
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 16
+    },
+    {
+      "type": "influence_lost",
+      "player": "Eli",
+      "card": "Contessa",
+      "turn": 16
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 16
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 17,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 17
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 17
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 17
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 17
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 18,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 6,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 18
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 18
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 18
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 19,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 1,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 19
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 19
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 19
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 19
+    },
+    {
+      "type": "turn_start",
+      "player": "Nova",
+      "turn": 20,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 4,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Duke",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.3,
+      "player": "Nova",
+      "turn": 20
+    },
+    {
+      "type": "action_announced",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 20
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 20
+    },
+    {
+      "type": "action_resolved",
+      "player": "Nova",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 20
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 21,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Nova"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Nova"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 21
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Nova",
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 21
+    },
+    {
+      "type": "influence_lost",
+      "player": "Nova",
+      "card": "Duke",
+      "turn": 21
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Coup",
+      "target": "Nova",
+      "success": true,
+      "message": "Success",
+      "turn": 21
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Nova",
+      "turn": 21
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 22,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 22
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Assassin",
+      "target": "Eli",
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": false
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "block",
+      "s1_decision": {
+        "block_with": "Contessa"
+      },
+      "s2_decision": {
+        "block_with": "Contessa"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 22
+    },
+    {
+      "type": "block",
+      "blocker": "Eli",
+      "player": "Blaze",
+      "action": "Assassin",
+      "block_card": "Contessa",
+      "turn": 22
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 22
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Assassin",
+      "target": "Eli",
+      "success": false,
+      "message": "Blocked by Eli",
+      "turn": 22
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 23,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 0,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s2_decision": {
+        "action": "Income",
+        "target": null
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 23
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 23
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 23
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 24,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 4,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Assassin",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Duke"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s2",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 24
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 24
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "challenge",
+      "s1_decision": {
+        "challenge": false
+      },
+      "s2_decision": {
+        "challenge": true
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": false,
+      "chosen_system": "s1",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 24
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Duke",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 24
+    },
+    {
+      "type": "turn_start",
+      "player": "Eli",
+      "turn": 25,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 1,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Income"
+      },
+      "s2_decision": {
+        "action": "Income"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.35,
+      "player": "Eli",
+      "turn": 25
+    },
+    {
+      "type": "action_announced",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "actual_cards": [
+        "Contessa"
+      ],
+      "was_bluff": false,
+      "turn": 25
+    },
+    {
+      "type": "action_resolved",
+      "player": "Eli",
+      "action": "Income",
+      "target": null,
+      "success": true,
+      "message": "Success",
+      "turn": 25
+    },
+    {
+      "type": "turn_start",
+      "player": "Blaze",
+      "turn": 26,
+      "player_status": [
+        {
+          "name": "Eli",
+          "coins": 2,
+          "influence_count": 1,
+          "alive": true
+        },
+        {
+          "name": "Cedric",
+          "coins": 1,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Blaze",
+          "coins": 7,
+          "influence_count": 2,
+          "alive": true
+        },
+        {
+          "name": "Nova",
+          "coins": 7,
+          "influence_count": 0,
+          "alive": false
+        },
+        {
+          "name": "Rook",
+          "coins": 3,
+          "influence_count": 0,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "type": "dual_process",
+      "decision_type": "choose_action",
+      "s1_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s2_decision": {
+        "action": "Coup",
+        "target": "Eli"
+      },
+      "s1_reasoning": null,
+      "s2_reasoning": null,
+      "agreed": true,
+      "chosen_system": "agreed",
+      "s1_weight": 0.65,
+      "player": "Blaze",
+      "turn": 26
+    },
+    {
+      "type": "action_announced",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Eli",
+      "actual_cards": [
+        "Assassin",
+        "Duke"
+      ],
+      "was_bluff": false,
+      "turn": 26
+    },
+    {
+      "type": "influence_lost",
+      "player": "Eli",
+      "card": "Contessa",
+      "turn": 26
+    },
+    {
+      "type": "action_resolved",
+      "player": "Blaze",
+      "action": "Coup",
+      "target": "Eli",
+      "success": true,
+      "message": "Success",
+      "turn": 26
+    },
+    {
+      "type": "player_eliminated",
+      "player": "Eli",
+      "turn": 26
+    },
+    {
+      "type": "game_over",
+      "winner": "Blaze",
+      "turns": 26
+    }
+  ],
+  "chat": [
+    {
+      "sender": "Eli",
+      "message": "Alright everyone, I think I'll start simple and just take an Income for now. No need to ruffle any feathers on turn one.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Income? Playing it safe already, Eli? C'mon, live a little. Someone's gotta make the first real move here.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm with Blaze on this one, Eli. First turn's the best time to make a statement. But hey, safe and steady wins some games too. Let's see what you've got!",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Haha, fair enough you two. But I'm a patient player \u2014 I like to get a feel for the table before jumping into the deep end. Let's see what everyone else does first.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, if you're gonna play it safe all game, you'll get left in the dust. But hey, you do you \u2014 I'll be over here actually building an empire.",
+      "to": null,
+      "turn": 1,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I'll take a simple Income to start. No need to overcommit on turn two.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, you sure you want to just grab Income again? That's two slow starts in a row. Some of us are gonna be sitting on a pile of coins while you're still scraping by.",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, you're still on 2 coins just like me. If you want to make a real move, I could help you out later \u2014 but only if you promise not to come after me when I start building up. Deal?",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Cedric, Nova's already trying to sweet-talk you into an alliance and you haven't even made your second move. Watch out for that \u2014 favors come with a price in this game.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I appreciate the concern, Blaze, but slow and steady builds a solid foundation. Nova, I'm not one for quick alliances \u2014 let's see how the table develops before making promises.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Hmm, Cedric, you're coming after me with a Captain claim? I've got to say, I wasn't expecting that. I'm curious \u2014 are you sure you want to start things off this way?",
+      "to": "Cedric",
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "I'm sure. I've got the Captain, Eli. No bluff here \u2014 just a straightforward play. You can challenge if you'd like, but I'd think twice about losing a card this early.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you gonna let Cedric just walk all over you? If you ask me, he's bluffing \u2014 nobody pulls Captain on turn two unless they're trying to look tough. Challenge him or I'll know you're both soft.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, if you're holding the Captain yourself, now's the time to call him out. But if not... well, Cedric's either brave or foolish to try this on turn two. Either way, I'm curious to see what happens.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, if you've got the Captain yourself, now's your moment. Cedric's either brave or dumb to try this on turn two \u2014 and I'm leaning toward dumb. But hey, your call.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Cedric. I'm not going to challenge your Captain claim \u2014 I'll let it slide this time. But I do want to block it. I'm claiming Ambassador to block your steal.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, claiming Ambassador to block my Captain? That's a bold move. I know I've got the Captain \u2014 the question is whether you actually have the Ambassador to back that up.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Now this is getting interesting. Cedric, you're either holding the Captain or you're not \u2014 and Eli, if you're really blocking with an Ambassador, you'd better be ready to prove it. Someone's about to lose a card. Love it.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, if you're bluffing with that Ambassador claim, Cedric might just call you on it. And Cedric \u2014 you're the one who started this, so if you're gonna challenge, now's the time to put your money where your mouth is.",
+      "to": null,
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, if you're actually holding the Ambassador, then prove it. But if you're just running your mouth to look tough, Cedric here might just call your bluff and send you packing early.",
+      "to": "Eli",
+      "turn": 2,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Blaze \u2014 you've been pretty vocal about me being soft. Let's see what you're made of. What's your move?",
+      "to": "Blaze",
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you've been awfully eager to see people lose cards. Let's see if your own play is as bold as your advice.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "You want to see bold? I'll show you bold. I'm claiming Duke \u2014 3 coins straight to my pocket. Anyone want to challenge? No? Didn't think so.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you're awfully confident for someone who hasn't actually taken their turn yet. Duke claim's a safe play, but I'm keeping an eye on who's building coins fastest around here.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you're awfully quick to claim Duke and dare people to challenge. I've got two Dukes sitting in my hand \u2014 so I know for a fact that's a bluff. Care to prove me wrong, or are you ready to lose a card?",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you're saying you've got two Dukes? That's a pretty bold claim yourself. Blaze, if Rook's telling the truth, you might be in trouble \u2014 but I'm not sure I trust either of you yet.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook, you're claiming two Dukes? That's a convenient story. If you're telling the truth, you've got a clear shot at Blaze. If not... well, we'll see who blinks first.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, you're claiming two Dukes? That's a hell of a story. Let me tell you something \u2014 I've got the Duke right here, and I'm not bluffing. So if you want to challenge and lose a card, be my guest. Otherwise, sit down and let me take my coins.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, here's what I see. Two people claiming Duke, and neither wants to back down. Rook, if you really do have two Dukes, you'd know Blaze is bluffing \u2014 so why haven't you challenged yet? And Blaze, if you're telling the truth, you should welcome the challenge. Someone's about to lose a card either way.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Alright, fine. You want to know why I haven't challenged yet? Because I'm giving Blaze a chance to fold. I know for a fact you don't have the Duke, Blaze \u2014 I'm holding one myself, and the other's been in my hand since the start. So either you back down, or I call your bluff and you're down a card. Your choice.",
+      "to": null,
+      "turn": 3,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you've got 2 coins and 2 influence. Plenty of options. I'm curious what you'll do \u2014 but I'll be watching closely either way.",
+      "to": "Nova",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, you've been quiet. Let's see what you're made of \u2014 take a bold play, not that safe Income nonsense. I didn't get here playing timid.",
+      "to": "Nova",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, Blaze \u2014 you want bold? I'll give you bold. I'm claiming Duke and taking 3 coins. Anyone feeling lucky enough to challenge me?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, nice try. You and Blaze both suddenly have Dukes? I already called Blaze on his bluff, and I'm not about to let you slide either. I'm holding a Duke \u2014 so I know you don't have one. Care to prove me wrong?",
+      "to": "Nova",
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook, you're awfully confident claiming you have a Duke after already losing an Ambassador. If you're telling the truth, Nova's in trouble. But if you're bluffing to protect Blaze... well, that's a different story.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I'm not sure I buy the sudden Duke epidemic. Between Blaze and you both claiming it, and Rook insisting he's got one too... that's three Dukes in a six-player game. Math says at least one of you is bluffing. I'll let someone else make the call though.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook's already down one card and is claiming a Duke he might or might not have. Nova, if you're bluffing, now's the time to fold \u2014 because if Rook's telling the truth, you're about to lose a card. But if Rook's bluffing too... then we've got a real game of chicken.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, you've already lost one card and you're trying to play tough with two Dukes? You're full of it. You don't have a Duke, you're just hoping someone folds. Nova, I say call his bluff \u2014 or better yet, go ahead and take your coins. I'd love to see Rook lose his last card.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, you're awfully confident for someone sitting on just one influence. If you challenge me and I do have the Duke, you're out of the game entirely. Are you really willing to risk elimination on a hunch?",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you're right that I'm down to one influence. But that just means I've got nothing to lose by calling your bluff. If you really had the Duke, you'd have challenged Blaze yourself already. Go ahead \u2014 take your coins. See what happens.",
+      "to": null,
+      "turn": 4,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you're in a tough spot with just one influence. I'd say take the safe route and do Income or Foreign Aid \u2014 no need to risk it all on a challenge right now.",
+      "to": "Rook",
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook, you're on a knife's edge with one influence. If you challenge Nova and she does have the Duke, you're done. I'd think carefully before risking elimination on a hunch \u2014 there's always next turn to make a move.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, I'll make this simple. I do have the Duke \u2014 I proved it last turn when I took my coins without anyone challenging. If you challenge me now, you're out of the game. Let's both live to see another round, yeah?",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you're not wrong about the math. But here's the thing \u2014 I already lost a card calling Blaze's bluff, and I'm not about to let you both walk away clean. I've got one card left, and I'm not afraid to use it. So go ahead, take your Duke coins. But if I'm right, next time I see you, you're losing that second influence.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you're down to your last card and you've already lost one calling out Blaze. I get wanting to stand your ground, but Nova's got nothing to lose by calling your bluff if you challenge her. Maybe let this one slide and rebuild.",
+      "to": null,
+      "turn": 5,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm only sitting on 1 coin, so I'll just take Income this turn. Nothing flashy \u2014 let the rest of you sort out your Duke situation.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, safe and steady \u2014 I respect the discipline. Meanwhile, I'm curious if anyone else is feeling bold enough to make a real move this round.",
+      "to": "Eli",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, you're on your last card and you've already lost one trying to call out my Duke. Respect the hustle, but you're bluffing with nothing left to back it up. Eli, take your income if you want \u2014 but if you're smart, you'll make a real play and let the big dogs handle each other.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, with just 1 coin, Income is a solid play. No need to overcomplicate things when the rest of us are busy staring each other down over Dukes.",
+      "to": null,
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Eli, you said it yourself \u2014 you've got nothing. Income is fine, but if you want to actually win this thing, you're going to need to take some risks eventually. Just saying.",
+      "to": "Eli",
+      "turn": 6,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, you've got 4 coins now. If you're thinking of pulling a power play, just remember \u2014 not all of us are eager to see this turn into a bloodbath. But hey, you do you.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, I appreciate the concern, but 4 coins isn't quite coup territory yet. I'm thinking something a bit more surgical. Rook, you're looking vulnerable with that single influence \u2014 I'd sleep with one eye open if I were you.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, you're at 4 coins and talking about surgery? That sounds like Captain work to me. Just remember, I've got your back \u2014 unless you're coming for my coins.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, if you're thinking of sending the Captain after Rook, just remember \u2014 Rook's already on edge and down to one card. That might not be the surgical strike you're looking for, it'd be a knockout punch. And I'm not sure that's good for any of us.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Cedric, you keep talking about surgery but you're not making the incision. If you're coming for me, do it. Otherwise, stop making threats you're not ready to back up.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, you're targeting me again? I've got nothing against you, but if you're bluffing that Captain, I'd rather not lose a card over it. Let's keep things civil.",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, I'm holding the Captain \u2014 you saw me use it successfully earlier. I'm not bluffing, and I'd rather not see you lose a card over a challenge you can't win. Let's keep this clean.",
+      "to": "Eli",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, I've got no dog in this fight, but if Eli calls your bluff and you're not holding that Captain, you're down a card. You sure you want to gamble on someone who's already lost one card today?",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Cedric used Captain successfully once already \u2014 could be the real deal. But Blaze is right, if Eli calls you out and you're bluffing, you're down a card. Eli, if you're not sure, maybe let it slide. Cedric, I'm watching you either way.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, I want to trust you, but you've got a lot of people here stirring the pot. If you're really holding that Captain, then take my 2 coins and we're square. But if you're bluffing... well, I've got two Contessas sitting here, and I'm not afraid to lose one calling you out. What do you say \u2014 shake on it and move on?",
+      "to": "Cedric",
+      "turn": 7,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Cedric said he's got the Captain. I'm inclined to believe him since he pulled it off before. I'll let it slide \u2014 take your 2 coins, Cedric. But next time, maybe pick on someone who's got more than 2 coins to lose.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, I appreciate you taking me at my word. I'll take those 2 coins and we're clean. No hard feelings.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Well, Cedric got away with that one. Fine. But Nova, Rook \u2014 you two are sitting pretty with those coins. Someone's getting a visit from my Assassin soon if you don't start making moves.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I respect you for keeping your word and not challenging. That builds trust at this table. And Blaze \u2014 threatening me with an Assassin when I've got 5 coins and two cards? I'd be careful where you point that finger.",
+      "to": null,
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Blaze, you're threatening Assassins with 5 coins and a big mouth. I've got one card left and nothing to lose \u2014 push me and I'll make sure your next move costs you more than you bargained for.",
+      "to": "Blaze",
+      "turn": 7,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you've been talking about assassinations, but with 5 coins you're one turn away from a forced coup. If I were you, I'd think about whether you want to spend 3 of those on a risky hit or save up for the guaranteed knockout.",
+      "to": "Blaze",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric's right, I'm one turn from a forced coup. But here's the thing \u2014 I've got the Duke, the coins are flowing, and I'm not afraid to spend them. Rook, you're on thin ice. One influence, three coins... looking mighty tempting for an Assassin.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you're waving that Assassin around like you've got one, but we all saw Cedric just lose his Captain on a failed challenge. You sure you want to spend 3 coins on a threat when you could be saving for a clean Coup? Either way, I'm not scared of a bluff.",
+      "to": "Blaze",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're talking a big game about assassinating Rook, but you've got 5 coins and Nova's sitting right there with the same amount. If you waste 3 on an Assassin and get blocked, you're stuck at 2 coins and a turn behind everyone else. I'd think twice before spending coins on a gamble when a Coup is just two Income turns away.",
+      "to": "Blaze",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, I've heard enough chatter. I'm taking 3 coins with my Duke. You all know I've got it \u2014 Rook already paid the price for finding out. Let's see who's brave enough to challenge me this time.",
+      "to": "",
+      "turn": 8,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, I'm not one to throw accusations around lightly, but you've been talking about assassinating Rook for a while now. I've got two Contessas here, so if you're bluffing that Assassin, Cedric's safe anyway. Either way, I'm not challenging \u2014 just watching.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you're targeting me with an Assassin? I'm down to one card, and you're about to find out if I'm holding a Contessa or not. Go ahead and try \u2014 but if you're bluffing, you just wasted 3 coins and lost a card.",
+      "to": "Blaze",
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I'm holding the Assassin. Cedric, if you've got a Contessa, block me and we'll see if you're bluffing. If not, say goodbye to your last card.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you're betting 3 coins on an Assassin when you could be saving for a Coup. And Cedric's sitting there with one card \u2014 if he's got a Contessa, you just wasted your turn and your coins. I'm not challenging, but I'm watching closely.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not challenging either. I've got my Contessas, so if Cedric's got one too, Blaze just wasted 3 coins. Let's see how this plays out.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, I've got two Contessas here. If you've got one too, Blaze's 3 coins are gone. I'm hoping you're telling the truth \u2014 I'd hate to see you go out like this.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, I'm holding the Contessa. You just wasted 3 coins. I hope that lesson was worth it.",
+      "to": "Blaze",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nice try, Cedric. But you're down to one card and I'm holding the Assassin. If you really had a Contessa, you'd have blocked already instead of bluffing about it. Go ahead \u2014 block me, or lose that last card.",
+      "to": "Cedric",
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, if you've got that Contessa, now's the time to prove it. I'm rooting for you \u2014 watching Blaze waste 3 coins would be the highlight of this game.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Rook",
+      "message": "Cedric, if you've got that Contessa, block him now and prove it. If you don't, Blaze just takes you out and we're all one step closer to being his next target.",
+      "to": null,
+      "turn": 8,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, you've got 5 coins and plenty of options. I'm not looking for trouble \u2014 I'd rather see us all play smart than start a bloodbath. What's your move?",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, with 5 coins you're in a strong spot. A Duke claim gets you to 8, then one more turn and you're forcing a Coup on someone. That's the clean play \u2014 no risk, no challenge drama.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, you're smart enough to know Cedric's just trying to steer you into a predictable play. Take your 3 with Duke, sure \u2014 but don't think I won't be watching that coin pile grow. One Coup's all it takes to remind everyone who's running this table.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric's right that Duke is the safe play \u2014 and I actually do have it. But Blaze, you've been awfully confident for someone who just watched me hold a Captain against Cedric's challenge. I'm thinking I'll take my 3 coins and see who's brave enough to stop me.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you've been playing smart so far. But Duke claims are cheap \u2014 I've seen three Dukes already revealed this game. If you're bluffing, someone's going to call you on it eventually.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "You know, Rook's got a point \u2014 I've seen a lot of Dukes come and go this game. But Nova, you held onto that Captain against a challenge and proved it, so I'll give you the benefit of the doubt. No challenge from me.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova already proved she holds Captain when I challenged her. That doesn't mean she has Duke too. With 5 coins she could be angling for a quick Coup. I'm not challenging, but I'll be watching that coin count closely.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, you proved you had Captain \u2014 I'll give you that. But claiming Duke too? That's a stretch. I'm not calling it yet, but if you're bluffing, just know I've got the means to make you regret it.",
+      "to": "Nova",
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, let's settle this once and for all. I'm holding Duke \u2014 I proved Captain earlier, and I'm happy to prove Duke too if anyone wants to lose a card finding out.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Nova, you've been bold all game. But here's the thing \u2014 there are only 3 Dukes in the deck, and I've seen enough evidence that at least two are already out of play. If you're bluffing and I call it, you lose a card. If you're telling the truth, I lose one. With only 1 influence left, I'm not risking it \u2014 but someone with more to spare might want to think twice.",
+      "to": null,
+      "turn": 9,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you're down to one card and 3 coins. If you want to stay alive, I'd suggest playing it safe \u2014 Income gets you to 4, and next turn you can decide your play. No need to take big risks when you're one mistake from elimination.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook, Eli's right \u2014 you're on thin ice with one card. Income is safe and gets you to 4. No need to force a play when Nova and Blaze are the ones with real targets on their backs.",
+      "to": "Rook",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, listen to Eli and Cedric \u2014 play it safe with Income. You've got one card left, and I'd hate to waste my Assassin on you when Nova's sitting pretty at 8 coins. Take the safe gold and let the real players fight it out.",
+      "to": "Rook",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, everyone's telling you to play it safe with Income, and they're not wrong \u2014 but I'll add this: I'm at 8 coins, so next turn I'm Couping someone whether I want to or not. Play smart, survive, and we'll see how the table shifts after that.",
+      "to": "Rook",
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Rook",
+      "message": "Everyone's so eager to see me play it safe. That's exactly what makes me nervous \u2014 when the whole table agrees on what I should do, it's usually because it benefits them, not me.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Rook, you're down to one card and Cedric's already been hit once. If you're bluffing Assassin and get called, that's game over for you. Is it worth the risk?",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Rook, you're on one card and I'm on one card. If you're bluffing Assassin, I'll call it and you're out. If you actually have it, I lose my last card and I'm done. Either way, one of us is going home this turn. So I'm asking you directly \u2014 do you really have the Assassin, or are you gambling your whole game on a bluff?",
+      "to": "Rook",
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Rook, you're cornered. If Cedric calls your bluff, you're done. But if you actually have the Assassin, you take out the other one-card player and suddenly you're a threat again. Bold move \u2014 I respect it. Let's see if you've got the guts to back it up.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Rook, I've got 8 coins and a forced Coup coming next turn no matter what. If you're bluffing, Cedric's calling it and you're out \u2014 but if you're telling the truth, you take out Cedric and I'll be the one with the target on my back. Either way, I'm just watching this one play out.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Rook",
+      "message": "Cedric, you want to know if I really have the Assassin? Here's the thing \u2014 I've got one card and 3 coins. If I was bluffing, why would I pick now, with you at 4 coins and one card, to fake an assassination? I'd wait until I had coins to actually pay for it. No, I'm doing this because I *can* pay \u2014 and because taking you out now is the smart play.",
+      "to": null,
+      "turn": 10,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, that was quite the showdown between Rook and Cedric. Rook's gone now, and Cedric's still standing on one card. I've got 2 coins and both my cards, so I think I'll just take a safe Income this turn and see where the table goes.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, Income is safe and smart with 2 coins. No need to rush \u2014 let Nova's forced Coup shake things up first.",
+      "to": "Eli",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, playing it safe with Income is fine, but let's be real \u2014 Nova's sitting pretty at 8 coins. She's got a forced Coup coming and she's the only one who's proven two different cards this game. If I were you, I'd be thinking about how to slow her down before she decides who to target.",
+      "to": "Eli",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I know Blaze is trying to scare you into targeting me, but think about it \u2014 I'm at 8 coins and I literally have to Coup next turn whether I want to or not. You taking Income is the smart play, and whoever I Coup... well, that's just the way the game goes.",
+      "to": "Eli",
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I appreciate the advice from everyone, but I think I'll go with Income for now. Nova's forced Coup is going to change the board state regardless, and I'd rather see how things shake out before making any bold moves.",
+      "to": null,
+      "turn": 11,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, you're on one card with 4 coins. You could go for a Duke play to get to 7, or play it safe with Income. What's your call?",
+      "to": "Cedric",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, you're right to ask. I'm on one card and 4 coins \u2014 Duke to 7 is tempting, but I've got to be careful with only one influence left. I think Income is the safer route for now. Let Nova's forced Coup hit first and see who's left standing.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Cedric, you're sitting on 4 coins and one card. If you take Income you'll be at 5 \u2014 still two short of a Coup. But if you claim Duke and grab 3, you're at 7 and suddenly a real threat. I know you said Income is safer, but safe players don't win Coup. What do you say, Cedric \u2014 feeling bold?",
+      "to": "Cedric",
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, Blaze is right that safe players don't win \u2014 but I'm at 8 coins and I *have* to Coup next turn. If you Duke up to 7, you're painting a target on yourself for no reason. Income keeps you safe and lets me deal with the fallout.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, I think Nova's right here. You're on one card and she's got a forced Coup coming anyway. Stay safe with Income, let her take the first swing, and we'll all see where we stand after that.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Cedric, you're on one card and you're going after Nova who has 8 coins? That's a bold play. If you're bluffing and get caught, you're out of the game. Nova, are you going to challenge this?",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you know I just challenged Rook's bluff Assassin and he lost his last card. I wouldn't make that play if I didn't have the card myself. You're at 8 coins \u2014 if you challenge me and I'm telling the truth, you lose an influence right before your forced Coup. That's a bad trade.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, think about it. Cedric just watched Rook get eliminated for bluffing Assassin with one card. He'd have to be insane to try the same bluff right after that. Unless... he's counting on you thinking exactly that. Either way, you've got 2 influence and a forced Coup \u2014 if you challenge and he's telling the truth, you lose a card right before your big turn. Risky business.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Cedric, I'll be honest \u2014 you just watched Rook lose everything bluffing Assassin with one card. You're smarter than that. I believe you've got it. I'm not going to risk losing a card before my forced Coup. Go ahead, take your shot \u2014 I'll let my Contessa handle it.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, you said you'd let your Contessa handle it \u2014 that's a confident claim. But if you're bluffing about having Contessa, Cedric's Assassin goes through and you lose an influence right before your forced Coup. Are you sure about that?",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, you're claiming Contessa to block Cedric's Assassin. That's a bold claim \u2014 but if you're bluffing, you lose an influence right before your forced Coup. Are you absolutely sure about that block?",
+      "to": "Nova",
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you're smart to claim Contessa \u2014 it's the only play that saves your influence before your forced Coup. But Eli's right to question it. If you're bluffing, you lose a card and your Coup momentum is gone. I'll let you make your call.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, you've been talking a big game about your Contessa, but let's see if you've actually got the nerve to reveal it. You're at 8 coins \u2014 one wrong move and that forced Coup turns into a forced exit. Eli's got the right idea questioning you.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm absolutely sure. I've got the Contessa, and I'm not about to lose a card right before my forced Coup. Cedric, your Assassin is blocked \u2014 nice try though.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Nova's committed to the Contessa block. Cedric, you can challenge her if you think she's bluffing \u2014 but that's your call to make, not mine. I'll let this play out.",
+      "to": null,
+      "turn": 12,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Nova just committed to the Contessa block, so that's settled for now. Blaze, you're up with 5 coins \u2014 what's your move? Duke for some coins, or something else?",
+      "to": "Blaze",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Blaze, you've got 5 coins and two cards \u2014 plenty of room to maneuver. If you Duke up to 8, you're in the same forced Coup position Nova's in. Might be worth seeing what Nova does first before committing to that path.",
+      "to": "Blaze",
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, let's not get hasty. I'm sitting on 5 coins with a Duke in hand \u2014 I could grab 3 and be at 8, right on Nova's tail. But Cedric's got a point: watching Nova's forced Coup play out first has its advantages. Let's see... I'll take the safe Income for now. One coin, no fuss, no bluffing.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Smart play, Blaze. Income keeps you flexible \u2014 and with me about to Coup, you'll have plenty of information before you commit to anything aggressive.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Good call, Blaze. Income keeps your options open and lets Nova's forced Coup shake things up first. Smart play.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you've been playing it safe so far \u2014 Income instead of claiming Duke when you said you had it. Now you're claiming Duke after all that caution? I'm not sure I buy it, but I don't have enough reason to challenge either.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Eli, you're right to be suspicious \u2014 Blaze passed on Duke earlier when he claimed he had it, and now he's suddenly claiming it again? That's a pattern worth watching. But I'm not in a position to challenge without more certainty.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, Cedric \u2014 you're both overthinking this. I passed on Duke earlier because I wanted to see Nova's forced Coup play out. Now I see the lay of the land, and I'm ready to build my war chest. I've got the Duke. Simple as that.",
+      "to": null,
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, I'm at 8 coins with a forced Coup coming \u2014 and I've got one card left. If you're bluffing Duke right now, I'm in a tough spot either way. But I'll say this: I believe you. You've been cautious all game, and claiming Duke now with everyone watching would be a bold bluff. I think you've got it.",
+      "to": "Blaze",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, I want to believe you \u2014 you've been playing smart and cautious. But passing on Duke when you had it, then claiming it now after everyone's been talking about it? That's a pretty convenient story. I'm not challenging, but I'm watching closely.",
+      "to": "Blaze",
+      "turn": 13,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, you're at 8 coins with a forced Coup coming and only 1 influence left. You've got to Coup someone \u2014 who's it going to be? Blaze with 2 cards and 8 coins, or Cedric with 1 card and 1 coin?",
+      "to": "Nova",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Cedric",
+      "message": "Nova, you've got a forced Coup coming and only one card left. Blaze has two cards and 8 coins \u2014 a Coup on him could take out his Duke and slow him down. I'm sitting here with 1 coin and 1 card; hitting me only removes a weak player and leaves you facing Blaze alone. Think about the math.",
+      "to": "Nova",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, think about this \u2014 if you Coup Cedric, you're down to 1 coin and one card, and I'm sitting here with 8 coins and two cards. You'd be leaving yourself wide open. But if you Coup me and take out my Duke, you slow me down and show everyone you're not afraid to take a shot at the big dog. Which message do you want to send?",
+      "to": "Nova",
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, everyone's made their case. Cedric, you're right that taking you out leaves me exposed to Blaze. Blaze, you're right that hitting you sends a stronger message. But here's the thing \u2014 I've got one card left and I need to make it count. Blaze, if I Coup you and you lose a card, we're both at 1 coin and you're down to one influence. That's a fair fight. Cedric, if I Coup you, I'm down to 1 coin and Blaze has all the power. Sorry, Cedric \u2014 I think Blaze is the bigger threat right now. Blaze, prepare yourself.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I respect the call. Taking out Blaze's Duke is the smart play \u2014 it levels the playing field and keeps the game from becoming a one-sided steamroll.",
+      "to": null,
+      "turn": 14,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I've got 3 coins and two cards. I think I'll play it safe for now \u2014 Income, one coin at a time. No need to stir up trouble when Blaze and Nova are about to clash.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I appreciate the cautious play \u2014 with me and Blaze about to clash, building your resources quietly is a smart move. No need to draw attention.",
+      "to": "Eli",
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I've got 3 coins and I'm in no rush. I'll just take Income and see how this Blaze-Nova showdown shakes out.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright Eli, you've been playing it safe all game. Three coins and two cards \u2014 plenty of options. What's your move?",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "You're right, Nova \u2014 I've been playing it safe, and with you and Blaze both loaded up, I think a quiet Income is the right call. Let the dust settle a bit.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I actually do have the Duke. I've been playing it safe, but I need to build up my coins. No bluff here.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you've been playing \"safe\" all game \u2014 and now suddenly you've got the Duke? That's a convenient claim after everyone's been talking about me having it. I'm not buying it, but I'm not wasting a challenge on a hunch either. Enjoy your coins... if they're real.",
+      "to": "Eli",
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, you've been cautious all game and now you're claiming Duke right after Blaze did the same. Two Dukes in a row is a bold claim. I'm not challenging, but I'll be watching what happens next.",
+      "to": "Eli",
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Look, I know it sounds suspicious \u2014 Duke claims back to back. But I've been sitting on this card since the start. I'm just trying to build up my coins like everyone else. You're welcome to challenge if you think I'm bluffing, but I promise you'll regret it.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "You know what, Eli? I'm feeling bold today. I've got the Duke myself \u2014 and there are only 3 in the deck. With my Duke already confirmed earlier and Nova watching carefully, I'm calling your bluff. I challenge you, Eli. Let's see that Duke.",
+      "to": null,
+      "turn": 15,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Well, Blaze, you challenged me and I showed you the Duke fair and square. Sorry you lost a card over it \u2014 but I told you I wasn't bluffing.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you got lucky. But now I know exactly what you're holding \u2014 and I'm not going to forget it. Let's see how bold you feel when I've got 10 coins and a Coup with your name on it.",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Well, well, Blaze \u2014 you just lost a card challenging Eli's Duke. That's got to sting. You're down to one influence now, and I'm sitting here with my Duke, watching the board shift. What's your next move, big spender?",
+      "to": null,
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, I know you're angry about losing that card, but I told you the truth. You've got 8 coins and two cards still \u2014 plenty of fight left. Let's not make this personal.",
+      "to": "Blaze",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, you're awfully chatty for someone with one influence. Let's not pretend you're a threat \u2014 I've still got two cards and 8 coins. One Coup and you're out.",
+      "to": "Nova",
+      "turn": 16,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, you're down to one influence and just one coin \u2014 tough spot. I'm not looking to kick you while you're down, but I've got to look out for myself too.",
+      "to": "Nova",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, you're right \u2014 I'm in a tough spot. One influence, one coin. But I've still got my Duke and I'm not going down without a fight. How about we make a little pact? Neither of us targets the other for now, and we let Blaze's remaining influence sort itself out?",
+      "to": "Eli",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I appreciate the offer, but I've learned the hard way that pacts in Coup don't always hold up. I'm not looking to target you, but I can't promise I won't do what I need to survive.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I hear you \u2014 no hard feelings. You've got to do what's best for you. But Blaze just lost a card and has 8 coins burning a hole in their pocket. I'd keep an eye on that Coup coming your way if I were you.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I meant what I said \u2014 I'm not looking to target you. But Blaze with 8 coins is the real threat here. If you've got any tricks up your sleeve, now's the time.",
+      "to": "Nova",
+      "turn": 17,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I'm not going to challenge you \u2014 I've got enough on my plate. But with one influence and one coin, claiming Duke is a smart play. I'll let it slide.",
+      "to": "Nova",
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, you're sitting on one influence and one coin, and now you're claiming Duke? I just lost a card calling Eli's bluff, so I know better than to throw away another influence. But don't think I'm not watching you.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I actually do hold the Duke \u2014 no bluff here. And with both of you down to one influence each, maybe we should think about who's really in the strongest position.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not going to challenge you, Nova. You've been playing smart, and I've got my own problems to worry about. Let's see how this plays out.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Go ahead and take your coins, Nova. I've got bigger fish to fry \u2014 and I'm not about to throw away my last influence on a coin-flip challenge. But enjoy those 3 coins while you can.",
+      "to": null,
+      "turn": 17,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I've got 6 coins and one influence left. I'm going to play it safe for now and take Income. No need to shake things up more than they already are.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you're sitting on 6 coins with one influence \u2014 that's a Coup waiting to happen, and we both know I'm the only one who can afford it right now. Play nice and I might aim it at Nova first.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, Blaze is threatening to Coup me if you play nice \u2014 but if I'm gone, you're next with your 6 coins and one influence. Let's both take our coins this round and see where the deck takes us.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you're right that you're the only one who can afford a Coup right now \u2014 but if you Coup me, Nova gets a free turn to build up. And if you Coup Nova, I'll be sitting at 7 coins next turn with a clear shot at you. Think about that.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you're overthinking this. You take your Income, I take my three from Duke, and Nova scrapes together whatever she can. Then I decide who gets the Coup \u2014 and you'd rather it not be you.",
+      "to": null,
+      "turn": 18,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you've got 1 coin and 2 influence \u2014 you're in no position to Coup anyone yet. You'll need to take some coins first, and we'll all see what you do then.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you're right that I can't Coup yet \u2014 but I can take 3 from Duke right now and be at 4, one turn from a Coup. And Nova's sitting on 4 coins with one influence. You do the math on who's getting targeted first.",
+      "to": "Eli",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Blaze, you're threatening me with a Coup, but I'm sitting on 4 coins with one influence \u2014 not much of a threat. Eli's got 7 coins and one influence, and you've got 2 influence. Maybe we should think about who's really the biggest obstacle here.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I appreciate the concern, but let's be honest \u2014 Blaze has 2 influence and I have 1. If Blaze Coup's anyone, it's going to be the person with one card left, and that's me. I'm not your biggest threat, I'm your best ally right now.",
+      "to": "Nova",
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, I'm taking 3 coins as Duke. That puts me at 4 \u2014 one turn away from a Coup. Nova, you're at 4 coins with one influence. Eli, you're at 7 with one influence. One of you is about to lose a card very soon. Any last words?",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not going to challenge you, Blaze. You've been playing straight so far, and I've got bigger problems than picking fights I might lose.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "I'm not going to challenge you either, Blaze. You've been playing it straight, and I'd rather save my influence for the endgame. Let's see what happens when we all have a few more coins.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Blaze, you've got your coins. I'm sitting on 7 with one card, so I think we all know what's coming. Nova, you and I should talk \u2014 if Blaze Coup's one of us, the other is next. Maybe we can work something out.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I hear you. If Blaze Coup's you, I'll be sitting on 4 coins with one influence - not exactly a threat. But if Blaze Coup's me, you'll have 7 coins and a clear shot at revenge. Either way, maybe we should both think about who benefits most from taking out the other.",
+      "to": "Eli",
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, Blaze has taken his Duke coins. Eli, you're at 7 coins with one influence \u2014 if Blaze doesn't Coup you this turn, you'll be in position to Coup someone next turn. And Blaze, you're at 4 coins with two influence. Let's not pretend we don't all see where this is heading.",
+      "to": null,
+      "turn": 19,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I think we both know Blaze is the one calling the shots right now. If you want, I'm happy to keep things calm \u2014 no need for anyone to make a rash move.",
+      "to": "Nova",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, you're smart enough to know that with 4 coins and one influence, you're in a tight spot. Take your Income or Foreign Aid \u2014 I'm not going to Coup you this turn. But if you try anything cute like stealing from me, I'll make sure you regret it.",
+      "to": "Nova",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, Blaze, I appreciate the offer of safe passage. I'll take my Income this turn \u2014 no need for anyone to get nervous.",
+      "to": "Blaze",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova, I think taking Income is the smart play here. Let's keep things steady and see how this plays out.",
+      "to": "Nova",
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I'll keep my word \u2014 just taking my Income. No surprises here.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm not going to challenge you, Nova. You've been playing it straight, and I've got my own problems to deal with.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "I'm not going to challenge you, Nova. You've been playing it straight so far, and I don't want to waste my influence on a gamble. Take your coins.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Nova",
+      "message": "Alright, I'll take my 3 coins as Duke. No tricks here \u2014 I actually do have it, so challenging me would be a bad idea.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "I'm going to trust you on this one, Nova. You've been playing it straight, and I don't have the coins to waste on a challenge anyway. Take your coins.",
+      "to": "Nova",
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova, you've been claiming Duke a lot lately. I've got one Duke in my hand, and there are only three in the deck. With one already revealed earlier... let's just say the odds aren't in your favor if someone decided to call your bluff.",
+      "to": null,
+      "turn": 20,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, I've got 7 coins and one influence. I think we all know what I can do. Blaze, you're sitting at 4 coins with two influence \u2014 I could Coup Nova now and leave you to finish her off, or we could talk this out. Nova, same goes for you. I'd rather not make enemies tonight.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nova's down to one influence and 7 coins, just like you, Eli. If you Coup her, I'll be happy to take the win. But if you try something cute like an Assassination on me, I've got the Contessa to block it \u2014 and then you're out of coins and I'm still standing.",
+      "to": "Eli",
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Nova",
+      "message": "Eli, I think we both know Blaze is trying to pit us against each other. If you Coup me, you're down to 0 coins with 1 influence, and Blaze has 4 coins with 2 influence \u2014 you'd be his next target. But if you Coup Blaze, suddenly it's just you and me, both at 1 influence, and I'd much rather negotiate than fight.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Nova's right, Blaze. If I Coup Nova, I'm wide open and you take the win. But if I Coup you... well, I've got 7 coins and you've got 2 influence. I could take one of your cards and leave us both vulnerable. What's your offer to keep me from doing that?",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, here's the thing \u2014 Nova's trying to save herself. If you Coup me, you're at 0 coins with 1 influence, and Nova has 7 coins and can Coup you right back. You'd be handing her the game. Coup Nova, and I'll make sure we finish this clean \u2014 no backstabbing.",
+      "to": null,
+      "turn": 21,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you're in a strong spot with two influence and 4 coins. I'm not looking to make enemies \u2014 I'm happy to just take my Income and let you do your thing if you're willing to leave me alone this round.",
+      "to": "Blaze",
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, I appreciate the offer. I'll leave you alone this round if you play nice. But let's be clear \u2014 I'm not just going to sit here and take Income like a good little boy. I'm taking my 3 coins as Duke, and we'll see if anyone's got the spine to call me on it.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, Eli. I'm a man of my word. I'm taking my 3 coins as Duke \u2014 no tricks, no backstabbing. You play straight, I'll play straight. Let's see if Nova or anyone else wants to try something.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, I said I'd take Duke and I've got it. Let's move this along \u2014 3 coins coming my way. Anyone feeling lucky enough to call me on it?",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright, I'm taking my 3 coins as Duke. I've got the card, so don't waste our time with a challenge. Eli, I said I'd leave you alone this round, and I keep my word.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, I've only got one influence left and you know it. If you're bluffing and I challenge you, you lose your last card too and it's over. If you're telling the truth... well, I'm out. So I've got to ask \u2014 are you really willing to end this on a gamble?",
+      "to": "Blaze",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, I already said I'd leave you alone this round, and I'm a man of my word. But you're right \u2014 I've got 4 coins, the Assassin costs 3, and you're down to one influence. If I wanted you dead, I'd do it. But I told you I'd let you be, so I'm not bluffing \u2014 I'm just making sure you know I *could* have taken you out if I wanted to.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you just said you'd leave me alone this round. Now you're targeting me with the Assassin? That doesn't sound like a man of your word. I've got the Contessa right here \u2014 so your 3 coins are wasted either way.",
+      "to": "Blaze",
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, I said I'd leave you alone this round, and I meant it. I'm not targeting you with the Assassin \u2014 I made that threat earlier to keep you honest, but I already took my Duke coins this turn. Someone's confused about what turn we're on.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Wait, I'm confused \u2014 Blaze, you said you already took your Duke coins this turn. But the game says you just announced Assassin targeting me. Which action are you actually taking?",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, if you're really coming at me with the Assassin, I've got no choice \u2014 I'm blocking with my Contessa. I've got the card, so your 3 coins are wasted.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Nice try, Eli. But here's the thing \u2014 I'm calling your bluff. I challenge your Contessa block. Let's see that card.",
+      "to": "Eli",
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, you asked for it. I've got the Contessa \u2014 let's see who's really bluffing here.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you asked for it. Let's see that Contessa of yours. I'm holding the Assassin \u2014 so if you're bluffing, you just lost your last influence.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, I've got nothing to hide. The Contessa is right here \u2014 go ahead and challenge me. Let's see who's really holding what they claim.",
+      "to": null,
+      "turn": 22,
+      "phase": "pre_block"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright, Blaze. You challenged my Contessa and I showed it \u2014 so you lost an influence. I'm down to one card, but you're down to one now too. Let's both take a breath here.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright Eli, you got me that round \u2014 fair play. But now we're both on one card and I've still got 4 coins to your zero. Let's see what you do with your turn.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, we're both on one card now. I'm going to play it safe and take Income this turn \u2014 no tricks. Let's see if we can settle this without any more bloodshed.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you said you're playing it safe with Income. That's fine by me \u2014 I respect the cautious play. But remember, I'm sitting on 4 coins and I've got options. One wrong move and you're out.",
+      "to": "Eli",
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, we're both on one card. I'm taking the Income as I said \u2014 no tricks here. Let's see if we can keep this peaceful.",
+      "to": null,
+      "turn": 23,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, we're both down to one card now. You've got 4 coins and I've got 1 \u2014 you could Coup me next turn if you wanted. Let's talk this out before you make a move.",
+      "to": "Blaze",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you're absolutely right \u2014 I could Coup you right now with my 4 coins if I wanted to. But you played straight with me, so I'll give you a chance. Take your Income, build up, and we'll see who's got the nerve when it counts.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, you said you'd give me a chance \u2014 I appreciate that. Let's keep this clean. No tricks from me, and I hope the same from you.",
+      "to": "Blaze",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Alright Eli, let's keep it clean. I'll take my Duke coins this round \u2014 no tricks, no assassinations. You keep building up and we'll settle this like politicians.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, you said you'd take Duke this turn \u2014 I'm holding you to that. Let's keep this clean and see where we land.",
+      "to": "Blaze",
+      "turn": 24,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, you said you'd take Duke this turn \u2014 I'm trusting you on that. No challenge from me, you've been straight so far.",
+      "to": "Blaze",
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you're right \u2014 I've got the Duke and I'm claiming it fair and square. No tricks here. Let's see if you keep your word too.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, I trusted you on that Duke claim. You've been straight with me so far \u2014 no challenge from me. Take your coins.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Blaze",
+      "message": "See, Eli? I told you I was straight with you. Duke, fair and square \u2014 no tricks. You're smart not to challenge a sure thing.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, you've been straight with me so far. I'll trust you again \u2014 no challenge. Take your Duke coins.",
+      "to": null,
+      "turn": 24,
+      "phase": "pre_challenge"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, it's just you and me now. I've got 1 coin and one card \u2014 you've got 7 coins and two cards. I'm not looking to start a fight here. Let me take my Income and we can keep this civil.",
+      "to": "Blaze",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you're down to 1 coin and I've got 7 \u2014 with a Coup ready to go. You want to keep this civil? Prove it. Take your Income like you said, and I'll let this round slide. Try anything else and I'll drop the hammer immediately.",
+      "to": "Eli",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, you've got me cornered. I'll take my Income like I said \u2014 no tricks. Let's keep this clean.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you've been straight with me so far. I'll hold my Coup this round \u2014 take your Income and we'll settle this next turn like real politicians.",
+      "to": "Eli",
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, I said I'd take Income and I meant it. Here we go \u2014 clean and simple.",
+      "to": null,
+      "turn": 25,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Alright Blaze, you've got 7 coins and the power to Coup me right now. But we've been straight with each other so far \u2014 let me take my Income again and we can settle this face to face next round.",
+      "to": "Blaze",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you've been honest so far and I respect that. But I'm at 7 coins and you're at 2. I'm taking my 3 from Duke this turn \u2014 that puts me at 10 and I'll have no choice but to Coup you next turn. Unless you want to make a deal: give me your word you'll do something interesting, and maybe I'll assassinate you instead of a full Coup. Your call.",
+      "to": "Eli",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, I appreciate the offer, but I'm not much for assassinations or tricks. If you're going to Coup me, so be it \u2014 I'd rather go out with my word intact than start scheming now. Take your Duke coins, do what you have to do.",
+      "to": "Blaze",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Blaze",
+      "message": "Eli, you're a man of your word and I respect that. But I said I'd take Duke this turn \u2014 that puts me at 10 coins, and you know the rules. I have to Coup you next turn. Unless... you want to challenge me now and see if I really have the Duke? Your move, friend.",
+      "to": "Eli",
+      "turn": 26,
+      "phase": "pre_action"
+    },
+    {
+      "sender": "Eli",
+      "message": "Blaze, you're challenging me to challenge you? That's a bold move. I don't have a Duke to counter with, but I also don't have 10 coins to force a Coup. If you really have the Duke, take your coins and I'll face whatever comes. If you're bluffing... well, I guess we'll find out. Your call, friend.",
+      "to": "Blaze",
+      "turn": 26,
+      "phase": "pre_action"
+    }
+  ]
+}
