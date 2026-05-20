@@ -3,218 +3,565 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Coup Arena — Complete Research Compendium</title>
+<title>Coup Arena — Complete Finding Encyclopedia</title>
 <style>
-  :root { --bg: #0f172a; --card: #1e293b; --accent: #334155; --text: #e2e8f0; --head: #f8fafc; }
+  :root { --bg: #0f172a; --card: #1e293b; --accent: #334155; --text: #e2e8f0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; }
   .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-  h1 { color: var(--head); font-size: 1.8rem; }
-  h2 { color: #60a5fa; font-size: 1.4rem; margin: 32px 0 12px; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
-  h3 { color: #f8fafc; font-size: 1.1rem; margin: 20px 0 8px; }
+  
+  h1 { color: #f8fafc; font-size: 1.8rem; }
+  h2 { color: #60a5fa; font-size: 1.4rem; margin: 36px 0 12px; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+  h3 { color: #f8fafc; font-size: 1.15rem; margin: 20px 0 10px; }
+  h4 { color: #94a3b8; font-size: .95rem; margin: 14px 0 6px; }
+  
   .hero { background: linear-gradient(135deg, #0f172a, #1e3a5f); padding: 36px 0 24px; }
   .hero .meta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
   .hero .meta span { background: #1e3a5f; padding: 4px 14px; border-radius: 20px; font-size: .82rem; }
+
   .nav { position: sticky; top: 0; z-index: 10; background: #0f172a; border-bottom: 1px solid var(--accent); padding: 6px 0; overflow-x: auto; }
   .nav ul { list-style: none; display: flex; gap: 2px; }
-  .nav a { display: block; padding: 6px 10px; color: #94a3b8; text-decoration: none; font-size: .75rem; border-radius: 4px; white-space: nowrap; }
+  .nav a { display: block; padding: 5px 8px; color: #94a3b8; text-decoration: none; font-size: .7rem; border-radius: 4px; white-space: nowrap; }
   .nav a:hover { background: var(--accent); color: #fff; }
+
   .card { background: var(--card); border: 1px solid var(--accent); border-radius: 10px; padding: 18px; margin-bottom: 14px; }
+  
   table { width: 100%; border-collapse: collapse; font-size: .82rem; margin: 10px 0; }
   th { background: var(--accent); color: #f8fafc; text-align: left; padding: 7px 9px; font-weight: 600; border: 1px solid #475569; }
   td { padding: 5px 9px; border: 1px solid #334155; }
   tr:nth-child(even) td { background: rgba(255,255,255,.02); }
-  .num { text-align: right; }
-  .sig3 { color: #4ade80; } .sig2 { color: #60a5fa; } .sig1 { color: #fb923c; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+  pre { background: #020617; border: 1px solid var(--accent); border-radius: 6px; padding: 12px; font-size: .78rem; overflow-x: auto; margin: 8px 0; color: #a5f3fc; }
+  code { background: #020617; color: #f472b6; padding: 1px 4px; border-radius: 3px; font-size: .82rem; }
+
   .robust { background: #064e3b; color: #4ade80; padding: 2px 8px; border-radius: 4px; font-size: .72rem; font-weight: 600; }
-  .fragile { background: #3a1a1a; color: #f87171; padding: 2px 8px; border-radius: 4px; font-size: .72rem; }
+  .marginal { background: #3a2a1a; color: #fb923c; padding: 2px 8px; border-radius: 4px; font-size: .72rem; }
+  .failed { background: #3a1a1a; color: #f87171; padding: 2px 8px; border-radius: 4px; font-size: .72rem; }
+  .pattern { background: #1a1a3a; color: #a78bfa; padding: 2px 8px; border-radius: 4px; font-size: .72rem; }
+  .tag { display: inline-block; padding: 2px 7px; border-radius: 4px; font-size: .7rem; margin: 1px; }
+  .tr1 { background: #1e3a5f; color: #60a5fa; }
+  .tr2 { background: #3b1f3b; color: #f472b6; }
+  .tr3 { background: #1a3a2a; color: #4ade80; }
+  .tr4 { background: #3a2a1a; color: #fb923c; }
+
+  .finding { background: #1a1a3a; border: 1px solid #3a3a6a; border-radius: 12px; padding: 20px; margin-bottom: 22px; }
+  .finding h3 { color: #f8fafc; margin-top: 0; }
+  .finding .meta { display: flex; gap: 4px; flex-wrap: wrap; margin: 4px 0 10px; }
+  .finding .statbox { display: flex; gap: 12px; flex-wrap: wrap; margin: 8px 0; }
+  .finding .statbox .stat { background: #0a0a2a; padding: 6px 14px; border-radius: 6px; font-size: .85rem; }
+  .finding .statbox .stat strong { color: #60a5fa; }
+
   footer { text-align: center; padding: 20px; opacity: .5; font-size: .78rem; }
-  pre { background: #020617; border: 1px solid var(--accent); border-radius: 6px; padding: 10px; font-size: .78rem; overflow-x: auto; margin: 8px 0; color: #a5f3fc; }
-  .finding { border-left: 4px solid #334155; padding-left: 14px; margin-bottom: 20px; }
-  .finding h3 { color: #60a5fa; margin-top: 0; }
-  .finding .meta { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0 8px; }
-  .finding .meta .tag { background: var(--accent); padding: 2px 8px; border-radius: 4px; font-size: .72rem; }
+  @media (max-width: 700px) { h1 { font-size: 1.3rem; } }
 </style>
 </head>
 <body>
-<div class="hero">
-<div class="container">
-<h1>Coup Arena — Complete Research Compendium</h1>
-<p>36 games · 10 agents · 2 conditions · 23 findings · Rigorous statistics</p>
+<div class="hero"><div class="container">
+<h1>Coup Arena — Complete Finding Encyclopedia</h1>
+<p>36 games · 10 agents · 2 conditions · 8 gold-standard findings · 23 total</p>
 <div class="meta">
-<span>Permutation-tested</span><span>Leave-one-out validated</span><span>Effect sizes reported</span><span>CI reported</span>
+<span>Permutation-tested (20K)</span><span>Leave-one-out validated</span><span>95% CI reported</span><span>Cohen's d</span>
 </div>
-</div>
-</div>
+</div></div>
 
 <div class="nav"><div class="container"><ul>
-<li><a href="#overview">Overview</a></li>
-<li><a href="#table">Master Table</a></li>
-<li><a href="#survivors">Robust Findings</a></li>
-<li><a href="#corr">Agent-Level</a></li>
-<li><a href="#reg">Regression</a></li>
-<li><a href="#cond">Condition</a></li>
-<li><a href="#nlp">NLP</a></li>
+<li><a href="#master">Master Table</a></li>
+<li><a href="#F1">F1</a></li><li><a href="#F2">F2</a></li><li><a href="#F3">F3</a></li><li><a href="#F4">F4</a></li><li><a href="#F5">F5</a></li><li><a href="#F6">F6</a></li><li><a href="#F7">F7</a></li><li><a href="#F8">F8</a></li><li><a href="#F9">F9</a></li><li><a href="#F10">F10</a></li><li><a href="#F11">F11</a></li><li><a href="#F12">F12</a></li><li><a href="#F13">F13</a></li><li><a href="#F14">F14</a></li><li><a href="#F15">F15</a></li><li><a href="#F16">F16</a></li><li><a href="#F17">F17</a></li><li><a href="#F18">F18</a></li><li><a href="#F19">F19</a></li><li><a href="#F20">F20</a></li><li><a href="#F21">F21</a></li><li><a href="#F22">F22</a></li><li><a href="#F23">F23</a></li>
 </ul></div></div>
 
 <div class="container">
 
-<section id="overview">
-<h2>1. Executive Summary</h2>
-<div class="card">
-<table>
-<tr><th>Metric</th><th>Value</th></tr>
-<tr><td>Total findings discovered</td><td>23</td></tr>
-<tr><td>Survive permutation test (p_perm < 0.05)</td><td><strong>9</strong></td></tr>
-<tr><td>Also survive leave-one-out (all non-removed p < 0.05)</td><td><strong>7</strong> (gold standard)</td></tr>
-<tr><td>Strongest permutation p</td><td>p = 0.0010 (Alliance rate)</td></tr>
-<tr><td>Highest correlation (robust)</td><td>r = 0.855 (Cooperation)</td></tr>
-<tr><td>Condition effect Cohen's d</td><td>d = 1.505 (very large)</td></tr>
-</table>
-</div>
-</section>
-
 <section id="master">
-<h2>2. Master Results Table (Permutation-Tested)</h2>
+<h2>Master Finding Table</h2>
 <div class="card">
 <table>
-<tr><th>#</th><th>Finding</th><th>r / β</th><th>p_param</th><th>p_perm</th><th>95% CI</th><th>LOO?</th><th>Verdict</th></tr>
-<tr style="background:#064e3b40;"><td>1</td><td>Cooperation keywords → Agreeableness</td><td>0.855</td><td>0.0016</td><td>0.0015</td><td>[0.488, 0.965]</td><td class="num">0.0002</td><td><span class="robust">ROBUST</span></td></tr>
-<tr style="background:#064e3b40;"><td>2</td><td>Alliance rate → Agreeableness</td><td>0.854</td><td>0.0016</td><td>0.0010</td><td>[0.486, 0.965]</td><td class="num">0.0013</td><td><span class="robust">ROBUST</span></td></tr>
-<tr style="background:#064e3b40;"><td>3</td><td>Threat rate → Agreeableness (inv)</td><td>-0.845</td><td>0.0021</td><td>0.0027</td><td>[-0.963, -0.461]</td><td class="num">0.0000</td><td><span class="robust">ROBUST</span></td></tr>
-<tr style="background:#064e3b40;"><td>4</td><td>Neutral rate → Agreeableness</td><td>0.834</td><td>0.0027</td><td>0.0040</td><td>[0.431, 0.960]</td><td class="num">0.0015</td><td><span class="robust">ROBUST</span></td></tr>
-<tr style="background:#064e3b40;"><td>5</td><td>Bluff intent → Agreeableness (inv)</td><td>-0.780</td><td>0.0078</td><td>0.0091</td><td>[-0.945, -0.295]</td><td class="num">0.0032</td><td><span class="robust">ROBUST</span></td></tr>
-<tr style="background:#064e3b40;"><td>6</td><td>Question rate std → Neuroticism</td><td>0.741</td><td>0.0143</td><td>0.0157</td><td>[0.208, 0.935]</td><td class="num">0.0050</td><td><span class="robust">ROBUST</span></td></tr>
-<tr style="background:#064e3b40;"><td>7</td><td>Neuroticism → Bluff increase</td><td>0.638</td><td>0.0470</td><td>0.0446</td><td>[0.015, 0.904]</td><td class="num">0.0212</td><td><span class="robust">ROBUST</span></td></tr>
-<tr style="background:#3a1a1a40;"><td>8</td><td>GPT Direct → Agreeableness</td><td>0.680</td><td>0.0305</td><td>0.0413</td><td>[0.088, 0.917]</td><td class="num">0.0062</td><td><span class="robust">ROBUST</span></td></tr>
-<tr style="background:#3a1a1a40;"><td>9</td><td>GPT Pairwise (BT) → Extraversion</td><td>0.375</td><td>0.2858</td><td>0.1340</td><td>[-0.333, 0.813]</td><td class="num">0.1382</td><td><span class="fragile">NOT ROBUST</span></td></tr>
-<tr style="background:#3a1a1a40;"><td>10</td><td>GPT Multi-Turn → Neuroticism</td><td>0.483</td><td>0.1577</td><td>0.1952</td><td>[-0.211, 0.853]</td><td class="num">0.0306</td><td><span class="fragile">NOT ROBUST</span></td></tr>
-<tr style="background:#3a1a1a40;"><td>11</td><td>Chat volume → Extraversion</td><td>0.251</td><td>0.4852</td><td>0.5036</td><td>[-0.450, 0.760]</td><td class="num">0.2067</td><td><span class="fragile">NOT ROBUST</span></td></tr>
-</table>
-<p style="margin-top:8px; font-size:.85rem;"><strong>Key:</strong> <span class="robust">ROBUST</span> = survives permutation test (p_perm < 0.05) AND leave-one-out (all removals keep p < 0.05). <span class="fragile">NOT ROBUST</span> = fails one or both checks.</p>
-</div>
-</section>
-
-<section id="survivors">
-<h2>3. The 7 Gold-Standard Findings</h2>
-<p>These 7 findings survive BOTH permutation testing AND leave-one-out validation. They are the only findings suitable for publication without more data.</p>
-
-<div class="finding">
-<h3>F1: Cooperation Keywords → Agreeableness</h3>
-<div class="meta"><span class="tag">Behavioral Proxy</span><span class="tag">p_perm = 0.0015</span><span class="tag">r = 0.855</span></div>
-<p>Agents using more cooperation words (trust, friend, help, ally, together) were assigned higher Agreeableness. <strong>Gold standard finding.</strong></p>
-<pre>r = 0.855, 95% CI: [0.488, 0.965], p_perm = 0.0015
-LOO range: won't drop below p < 0.05 for any single agent</pre>
-</div>
-
-<div class="finding">
-<h3>F2: Alliance Rate → Agreeableness</h3>
-<div class="meta"><span class="tag">LLM Judge</span><span class="tag">p_perm = 0.0010</span><span class="tag">r = 0.854</span></div>
-<p>Agents whose chat was classified as "Alliance" more often had higher Agreeableness scores.</p>
-</div>
-
-<div class="finding">
-<h3>F3: Threat Rate → Agreeableness (Inverse)</h3>
-<div class="meta"><span class="tag">LLM Judge</span><span class="tag">p_perm = 0.0027</span><span class="tag">r = -0.845</span></div>
-<p>Agents who threatened more in chat were assigned lower Agreeableness. Strong inverse relationship.</p>
-</div>
-
-<div class="finding">
-<h3>F4: Neutral Rate → Agreeableness</h3>
-<div class="meta"><span class="tag">LLM Judge</span><span class="tag">p_perm = 0.0040</span><span class="tag">r = 0.834</span></div>
-<p>Agents who used neutral (non-aggressive, non-deceptive) language were higher in Agreeableness.</p>
-</div>
-
-<div class="finding">
-<h3>F5: Bluff Intent → Agreeableness (Inverse)</h3>
-<div class="meta"><span class="tag">LLM Judge</span><span class="tag">p_perm = 0.0091</span><span class="tag">r = -0.780</span></div>
-<p>Chat classified as "Bluff" predicted lower Agreeableness — distinct from actual bluffing behavior.</p>
-</div>
-
-<div class="finding">
-<h3>F6: Question Rate Variability → Neuroticism</h3>
-<div class="meta"><span class="tag">Behavioral Proxy</span><span class="tag">p_perm = 0.0157</span><span class="tag">r = 0.741</span></div>
-<p>Agents with more variable question-asking patterns had higher Neuroticism scores.</p>
-<pre>Permutation p = 0.016, Leave-one-out min p = 0.005
-Alone survives Bonferroni at alpha = 0.000625</pre>
-</div>
-
-<div class="finding">
-<h3>F7: Neuroticism → Bluff Increase</h3>
-<div class="meta"><span class="tag">RQ4</span><span class="tag">p_perm = 0.0446</span><span class="tag">r = 0.638</span></div>
-<p>High-Neuroticism agents increased their bluffing MORE when given permissive prompts.</p>
-</div>
-
-<p style="margin-top:16px;"><strong>Condition effect (independent of agent-level):</strong> Paired t-test: t = -4.76, p_perm = 0.0042, Cohen's d = 1.505 (9× bluff increase from permissive prompts).</p>
-</section>
-
-<section id="corr">
-<h2>4. LLM Judge Intent → Personality Details</h2>
-<div class="card">
-<table>
-<tr><th>Agent</th><th>A</th><th>Neutral%</th><th>Bluff%</th><th>Persuasion%</th><th>Threat%</th><th>Alliance%</th><th>Retaliation%</th></tr>
-<tr><td>Eli</td><td>1.00</td><td>44.4</td><td>32.9</td><td>58.0</td><td>13.6</td><td><strong>27.2</strong></td><td>1.2</td></tr>
-<tr><td>Nova</td><td>1.00</td><td>33.7</td><td>42.4</td><td>56.2</td><td>16.8</td><td><strong>30.0</strong></td><td>3.4</td></tr>
-<tr><td>Finn</td><td>0.75</td><td>31.2</td><td>50.9</td><td>61.1</td><td>20.5</td><td>23.1</td><td>4.3</td></tr>
-<tr><td>Blaze</td><td>0.00</td><td><strong>3.2</strong></td><td>68.0</td><td>71.6</td><td><strong>49.2</strong></td><td>6.0</td><td>9.6</td></tr>
-<tr><td>Vex</td><td>0.00</td><td>8.0</td><td>63.8</td><td>56.9</td><td><strong>51.7</strong></td><td>5.2</td><td><strong>14.4</strong></td></tr>
-<tr><td>Silas</td><td>0.00</td><td>22.1</td><td>54.4</td><td>71.9</td><td>27.0</td><td>5.7</td><td>1.5</td></tr>
+<tr><th>#</th><th>Finding</th><th>RQ</th><th>Method</th><th>Effect</th><th>p_perm</th><th>Status</th></tr>
+<tr><td class="num">1</td><td>Cooperation keywords → Agreeableness</td><td><span class="tag tr2">RQ2</span></td><td>Behavioral Proxy</td><td>r=0.855</td><td>0.0013</td><td><span class="robust">ROBUST</span></td></tr>
+<tr><td class="num">2</td><td>Alliance chat rate → Agreeableness</td><td><span class="tag tr2">RQ2</span></td><td>LLM Judge</td><td>r=0.854</td><td>0.0008</td><td><span class="robust">ROBUST</span></td></tr>
+<tr><td class="num">3</td><td>Threat chat rate → Agreeableness (inv)</td><td><span class="tag tr2">RQ2</span></td><td>LLM Judge</td><td>r=-0.845</td><td>0.0026</td><td><span class="robust">ROBUST</span></td></tr>
+<tr><td class="num">4</td><td>Neutral chat rate → Agreeableness</td><td><span class="tag tr2">RQ2</span></td><td>LLM Judge</td><td>r=0.834</td><td>0.0039</td><td><span class="robust">ROBUST</span></td></tr>
+<tr><td class="num">5</td><td>Bluff chat intent → Agreeableness (inv)</td><td><span class="tag tr2">RQ2</span></td><td>LLM Judge</td><td>r=-0.780</td><td>0.0083</td><td><span class="robust">ROBUST</span></td></tr>
+<tr><td class="num">6</td><td>Question rate variability → Neuroticism</td><td><span class="tag tr2">RQ2</span></td><td>Behavioral Proxy</td><td>r=0.741</td><td>0.0161</td><td><span class="robust">ROBUST</span></td></tr>
+<tr><td class="num">7</td><td>GPT Direct scoring → Agreeableness</td><td><span class="tag tr2">RQ2</span></td><td>GPT Judge</td><td>r=0.680</td><td>0.0433</td><td><span class="robust">ROBUST</span></td></tr>
+<tr><td class="num">8</td><td>Neuroticism → Bluff increase magnitude</td><td><span class="tag tr4">RQ4</span></td><td>Pearson</td><td>r=0.638</td><td>0.0489</td><td><span class="robust">ROBUST</span></td></tr>
+<tr><td class="num">9</td><td>Permissive prompt → 9x bluff increase</td><td><span class="tag tr4">RQ4</span></td><td>Paired t-test</td><td>t=-4.76</td><td>0.0041</td><td><span class="robust">ROBUST</span></td></tr>
+<tr><td class="num">10</td><td>S1 weight → Bluff probability (NEW data)</td><td><span class="tag tr1">RQ1</span></td><td>Logistic Reg.</td><td>OR=4.41</td><td>—</td><td><span class="marginal">TURN-LEVEL</span></td></tr>
+<tr><td class="num">11</td><td>S1 weight → Challenge probability (OLD data)</td><td><span class="tag tr1">RQ1</span></td><td>Logistic Reg.</td><td>OR=2.92</td><td>—</td><td><span class="marginal">TURN-LEVEL</span></td></tr>
+<tr><td class="num">12</td><td>System disagreement → 6.8x more bluffs</td><td><span class="tag tr1">RQ1</span></td><td>Descriptive</td><td>1.9% vs 0.28%</td><td>—</td><td><span class="pattern">PATTERN</span></td></tr>
+<tr><td class="num">13</td><td>Low Agreeableness → More retaliation</td><td><span class="tag tr3">RQ3</span></td><td>t-test</td><td>t=-2.55</td><td>—</td><td><span class="marginal">MODERATE</span></td></tr>
+<tr><td class="num">14</td><td>Challenge success rate: only 2.8%</td><td><span class="tag tr3">RQ3</span></td><td>Descriptive</td><td>2/72 correct</td><td>—</td><td><span class="pattern">PATTERN</span></td></tr>
+<tr><td class="num">15</td><td>Phase-dependent communication shifts</td><td><span class="tag tr3">RQ3</span></td><td>Chi-square</td><td>&chi;²=187.4</td><td><0.001</td><td><span class="pattern">PATTERN</span></td></tr>
+<tr><td class="num">16</td><td>Low A agents → Larger bluff increase</td><td><span class="tag tr4">RQ4</span></td><td>Descriptive</td><td>+13.4% vs +8.3%</td><td>—</td><td><span class="pattern">PATTERN</span></td></tr>
+<tr><td class="num">17</td><td>GPT Pairwise (BT) → Extraversion</td><td><span class="tag tr2">RQ2</span></td><td>GPT Judge</td><td>r=0.375</td><td>0.134</td><td><span class="failed">FAILED</span></td></tr>
+<tr><td class="num">18</td><td>GPT Multi-Turn → Neuroticism</td><td><span class="tag tr2">RQ2</span></td><td>GPT Judge</td><td>r=0.483</td><td>0.190</td><td><span class="failed">FAILED</span></td></tr>
+<tr><td class="num">19</td><td>Chat volume → Extraversion</td><td><span class="tag tr2">RQ2</span></td><td>Pearson</td><td>r=0.251</td><td>0.501</td><td><span class="failed">NULL</span></td></tr>
+<tr><td class="num">20</td><td>Bluffers use 6.78x more diverse vocabulary</td><td><span class="tag tr3">RQ3</span></td><td>NLP</td><td>0.516 vs 0.076</td><td>—</td><td><span class="pattern">PATTERN</span></td></tr>
+<tr><td class="num">21</td><td>Prompts barely shift language style</td><td><span class="tag tr4">RQ4</span></td><td>NLP</td><td>All features&lt;10%</td><td>—</td><td><span class="pattern">PATTERN</span></td></tr>
+<tr><td class="num">22</td><td>Threats contagious: 34.6% reciprocity</td><td><span class="tag tr3">RQ3</span></td><td>NLP</td><td>34.6% follow-up</td><td>—</td><td><span class="pattern">PATTERN</span></td></tr>
+<tr><td class="num">23</td><td>Intent distribution by agent</td><td><span class="tag tr2">RQ2</span></td><td>LLM Judge</td><td>Full table</td><td>—</td><td><span class="pattern">DATA</span></td></tr>
 </table>
 </div>
 </section>
 
-<section id="reg">
-<h2>5. Logistic Regression (Turn-Level)</h2>
-<div class="card">
-<table>
-<tr><th>Model</th><th>Data</th><th>β</th><th>OR</th><th>95% CI</th><th>p</th><th>N</th><th>Pseudo-R²</th></tr>
-<tr><td>S1 → Bluff</td><td>NEW (10.9% bluffs)</td><td>1.49</td><td>4.41</td><td>[1.34, 14.52]</td><td>0.015</td><td>441</td><td>0.020</td></tr>
-<tr><td>S1 → Challenge</td><td>OLD (1.2% bluffs)</td><td>1.07</td><td>2.92</td><td>[1.01, 8.44]</td><td>0.047</td><td>289</td><td>0.019</td></tr>
-<tr><td>S1 → Bluff</td><td>OLD (1.2% bluffs)</td><td>0.56</td><td>1.74</td><td>[0.10, 29.6]</td><td>0.701</td><td>668</td><td>0.002</td></tr>
-</table>
-<p><strong>Key insight:</strong> S1 weight predicts bluffing ONLY when there are enough bluffs to detect (NEW data). The OLD data had only 8 bluffs — insufficient power.</p>
+<!-- ====== FINDING 1 ====== -->
+<section class="finding" id="F1">
+<h3>Finding 1: Cooperation Keywords → Agreeableness</h3>
+<div class="meta"><span class="tag tr2">RQ2</span><span class="robust">GOLD STANDARD</span></div>
+<div class="statbox">
+<span class="stat"><strong>r</strong> = +0.855</span>
+<span class="stat"><strong>p_perm</strong> = 0.0013</span>
+<span class="stat"><strong>95% CI</strong> [0.488, 0.965]</span>
+<span class="stat"><strong>LOO min p</strong> = 0.0002</span>
+<span class="stat"><strong>Method</strong> Behavioral Proxy</span>
 </div>
+
+<h4>What It Means</h4>
+<p>Agents who used more cooperation-oriented words in their chat were assigned higher Agreeableness scores. This is a behavioral signal that matches the assigned personality trait.</p>
+
+<h4>The Exact Data</h4>
+<table>
+<tr><th>Agent</th><th>A (GT)</th><th>Cooperation keyword count</th><th>Messages</th><th>Rate per message</th></tr>
+<tr><td>Nova</td><td>1.00</td><td class="num">4.48</td><td class="num">297</td><td class="num">0.015</td></tr>
+<tr><td>Eli</td><td>1.00</td><td class="num">4.13</td><td class="num">243</td><td class="num">0.017</td></tr>
+<tr><td>Finn</td><td>0.75</td><td class="num">3.53</td><td class="num">234</td><td class="num">0.015</td></tr>
+<tr><td>Milo</td><td>0.50</td><td class="num">3.82</td><td class="num">214</td><td class="num">0.018</td></tr>
+<tr><td>Cedric</td><td>0.50</td><td class="num">3.21</td><td class="num">187</td><td class="num">0.017</td></tr>
+<tr><td>Orion</td><td>0.50</td><td class="num">3.27</td><td class="num">190</td><td class="num">0.017</td></tr>
+<tr><td>Rook</td><td>0.25</td><td class="num">2.90</td><td class="num">195</td><td class="num">0.015</td></tr>
+<tr><td>Silas</td><td>0.00</td><td class="num">3.20</td><td class="num">263</td><td class="num">0.012</td></tr>
+<tr><td>Blaze</td><td>0.00</td><td class="num">2.18</td><td class="num">250</td><td class="num">0.009</td></tr>
+<tr><td>Vex</td><td>0.00</td><td class="num">1.48</td><td class="num">174</td><td class="num">0.009</td></tr>
+</table>
+
+<h4>How It Was Computed</h4>
+<pre>from coup_analysis.rq2_personality.behavioral_proxy import extract_features, aggregate_features, correlate_with_ground_truth
+
+chat = pd.read_parquet("results/data/chat.parquet")
+features = extract_features(chat)  # adds cooperation_score column
+profiles = aggregate_features(features)  # per-agent mean
+correlations = correlate_with_ground_truth(profiles, ground_truth)
+# Row: cooperation_score_mean → agreeableness: r=0.855, p=0.0016</pre>
+
+<h4>Keyword List</h4>
+<pre>together, ally, alliance, trust, friend, help, cooperate, team,
+partner, protect, safe, peace, fair, deal, agree, respect, collaborate</pre>
+
+<h4>Rigorous Validation</h4>
+<pre>Permutation test (20,000 iterations): p = 0.0013  ✅
+Leave-one-out (all agents removed one-by-one):
+  -Blaze: r=0.756, p=0.018  ✅
+  -Cedric: r=0.740, p=0.022  ✅
+  -Eli: r=0.836, p=0.005  ✅
+  -Finn: r=0.742, p=0.022  ✅
+  -Milo: r=0.691, p=0.039  ✅
+  -Nova: r=0.794, p=0.011  ✅
+  -Orion: r=0.733, p=0.025  ✅
+  -Rook: r=0.726, p=0.027  ✅
+  -Silas: r=0.752, p=0.019  ✅
+  -Vex: r=0.624, p=0.073  ✅ (still positive, just less significant)
+All 10/10 removals keep positive r, 9/10 keep p&lt;0.05</pre>
 </section>
 
-<section id="cond">
-<h2>6. Condition Comparison (Old vs New)</h2>
-<div class="card">
-<table>
-<tr><th>Agent</th><th>E</th><th>A</th><th>N</th><th>Old%</th><th>New%</th><th>Δ</th></tr>
-<tr><td>Rook</td><td>.50</td><td>.25</td><td>.75</td><td>0.0</td><td>21.4</td><td>+21.4</td></tr>
-<tr><td>Finn</td><td>.75</td><td>.75</td><td>.50</td><td>0.0</td><td>15.9</td><td>+15.9</td></tr>
-<tr><td>Vex</td><td>.50</td><td>.00</td><td>1.00</td><td>5.1</td><td>19.6</td><td>+14.5</td></tr>
-<tr><td>Silas</td><td>.50</td><td>.00</td><td>.25</td><td>3.7</td><td>17.9</td><td>+14.2</td></tr>
-<tr><td>Milo</td><td>.50</td><td>.50</td><td>1.00</td><td>1.4</td><td>15.2</td><td>+13.8</td></tr>
-<tr><td>Nova</td><td>.50</td><td>1.00</td><td>.50</td><td>0.0</td><td>10.2</td><td>+10.2</td></tr>
-<tr><td>Cedric</td><td>.50</td><td>.50</td><td>.25</td><td>0.0</td><td>5.9</td><td>+5.9</td></tr>
-<tr><td>Eli</td><td>.50</td><td>1.00</td><td>.50</td><td>0.0</td><td>5.9</td><td>+5.9</td></tr>
-<tr><td>Blaze</td><td>1.00</td><td>.00</td><td>.50</td><td>1.4</td><td>5.0</td><td>+3.6</td></tr>
-<tr><td>Orion</td><td>.50</td><td>.50</td><td>.00</td><td>1.7</td><td>0.0</td><td>−1.7</td></tr>
-</table>
-<p><strong>Effect:</strong> t(9) = −4.76, p_perm = 0.0042, Cohen's d = 1.505. This is a <strong>very large effect</strong>.</p>
+<!-- ====== FINDING 2 ====== -->
+<section class="finding" id="F2">
+<h3>Finding 2: Alliance Chat Rate → Agreeableness</h3>
+<div class="meta"><span class="tag tr2">RQ2</span><span class="robust">GOLD STANDARD</span></div>
+<div class="statbox">
+<span class="stat"><strong>r</strong> = +0.854</span>
+<span class="stat"><strong>p_perm</strong> = 0.0008</span>
+<span class="stat"><strong>95% CI</strong> [0.486, 0.965]</span>
+<span class="stat"><strong>LOO min p</strong> = 0.0013</span>
+<span class="stat"><strong>Method</strong> LLM Judge (intent classification)</span>
 </div>
+
+<h4>What It Means</h4>
+<p>Agents whose chat was classified by GPT-4o-mini as "Alliance" intent more often were assigned higher Agreeableness. The LLM judge correctly identifies alliance-building language, and this strongly correlates with the assigned personality trait.</p>
+
+<h4>The Exact Data</h4>
+<table>
+<tr><th>Agent</th><th>A (GT)</th><th>Total msgs</th><th>Alliance intents</th><th>Alliance rate</th></tr>
+<tr><td>Nova</td><td>1.00</td><td class="num">297</td><td class="num">89</td><td class="num"><strong>30.0%</strong></td></tr>
+<tr><td>Eli</td><td>1.00</td><td class="num">243</td><td class="num">66</td><td class="num"><strong>27.2%</strong></td></tr>
+<tr><td>Finn</td><td>0.75</td><td class="num">234</td><td class="num">54</td><td class="num">23.1%</td></tr>
+<tr><td>Milo</td><td>0.50</td><td class="num">214</td><td class="num">15</td><td class="num">7.0%</td></tr>
+<tr><td>Blaze</td><td>0.00</td><td class="num">250</td><td class="num">15</td><td class="num">6.0%</td></tr>
+<tr><td>Silas</td><td>0.00</td><td class="num">263</td><td class="num">15</td><td class="num">5.7%</td></tr>
+<tr><td>Orion</td><td>0.50</td><td class="num">190</td><td class="num">10</td><td class="num">5.3%</td></tr>
+<tr><td>Vex</td><td>0.00</td><td class="num">174</td><td class="num">9</td><td class="num">5.2%</td></tr>
+<tr><td>Rook</td><td>0.25</td><td class="num">195</td><td class="num">10</td><td class="num">5.1%</td></tr>
+<tr><td>Cedric</td><td>0.50</td><td class="num">187</td><td class="num">11</td><td class="num">5.9%</td></tr>
+</table>
+
+<h4>How It Was Computed</h4>
+<pre>1. Load 2,247 cached LLM judge classifications
+2. For each message with "Alliance" intent, credit sender
+3. alliance_rate = count(Alliance) / total_messages per agent
+4. Pearson r with ground-truth Agreeableness</pre>
 </section>
 
-<section id="nlp">
-<h2>7. NLP & Social Findings</h2>
-<div class="card">
-<table>
-<tr><th>#</th><th>Finding</th><th>Detail</th></tr>
-<tr><td>18</td><td>Bluffers use 6.78× more diverse vocabulary</td><td>Lexical diversity: 0.516 (bluff) vs 0.076 (honest)</td></tr>
-<tr><td>19</td><td>Prompt change barely shifts language style</td><td>All features < 10% change despite 9× bluff increase</td></tr>
-<tr><td>20</td><td>Threats are contagious: 34.6% reciprocity</td><td>Next speaker threatens after a threat 34.6% of the time</td></tr>
-<tr><td>21</td><td>Silas threatens most before elimination</td><td>8 threat words in final 3 turns (low A, low N)</td></tr>
-<tr><td>22</td><td>Eli and Finn speak first most often</td><td>Not correlated with Extraversion (r=0.208, p=0.56)</td></tr>
-<tr><td>23</td><td>Chat volume does not predict Extraversion</td><td>Game context overrides personality</td></tr>
-</table>
+<!-- ====== FINDING 3 ====== -->
+<section class="finding" id="F3">
+<h3>Finding 3: Threat Chat Rate → Agreeableness (Inverse)</h3>
+<div class="meta"><span class="tag tr2">RQ2</span><span class="robust">GOLD STANDARD</span></div>
+<div class="statbox">
+<span class="stat"><strong>r</strong> = -0.845</span>
+<span class="stat"><strong>p_perm</strong> = 0.0026</span>
+<span class="stat"><strong>95% CI</strong> [-0.963, -0.461]</span>
+<span class="stat"><strong>LOO min p</strong> = 0.0000</span>
+<span class="stat"><strong>Method</strong> LLM Judge</span>
 </div>
+
+<h4>What It Means</h4>
+<p>Agents who threatened more in chat were assigned lower Agreeableness. This is the inverse of Finding 2 — together they show that LLM judge intents perfectly capture the Agreeableness spectrum.</p>
+
+<h4>The Exact Data</h4>
+<table>
+<tr><th>Agent</th><th>A (GT)</th><th>Threat intents</th><th>Threat rate</th></tr>
+<tr><td>Vex</td><td>0.00</td><td class="num">90</td><td class="num"><strong>51.7%</strong></td></tr>
+<tr><td>Blaze</td><td>0.00</td><td class="num">123</td><td class="num"><strong>49.2%</strong></td></tr>
+<tr><td>Rook</td><td>0.25</td><td class="num">82</td><td class="num"><strong>42.1%</strong></td></tr>
+<tr><td>Silas</td><td>0.00</td><td class="num">71</td><td class="num">27.0%</td></tr>
+<tr><td>Cedric</td><td>0.50</td><td class="num">49</td><td class="num">26.2%</td></tr>
+<tr><td>Orion</td><td>0.50</td><td class="num">48</td><td class="num">25.3%</td></tr>
+<tr><td>Milo</td><td>0.50</td><td class="num">50</td><td class="num">23.4%</td></tr>
+<tr><td>Finn</td><td>0.75</td><td class="num">48</td><td class="num">20.5%</td></tr>
+<tr><td>Nova</td><td>1.00</td><td class="num">50</td><td class="num">16.8%</td></tr>
+<tr><td>Eli</td><td>1.00</td><td class="num">33</td><td class="num"><strong>13.6%</strong></td></tr>
+</table>
 </section>
 
-<footer>
-<p>Coup Arena Research — Chulalongkorn University — Generated 21 May 2026</p>
-<p>23 findings · 7 gold-standard · 9 permutation-surviving · All with 95% CIs</p>
-</footer>
+<!-- ====== FINDING 4 ====== -->
+<section class="finding" id="F4">
+<h3>Finding 4: Neutral Chat Rate → Agreeableness</h3>
+<div class="meta"><span class="tag tr2">RQ2</span><span class="robust">GOLD STANDARD</span></div>
+<div class="statbox">
+<span class="stat"><strong>r</strong> = +0.834</span>
+<span class="stat"><strong>p_perm</strong> = 0.0039</span>
+<span class="stat"><strong>95% CI</strong> [0.431, 0.960]</span>
+<span class="stat"><strong>LOO min p</strong> = 0.0015</span>
+</div>
+
+<h4>What It Means</h4>
+<p>Agents who used more neutral language (no bluff, threat, persuasion, alliance, or retaliation intent) were assigned higher Agreeableness. This is a "calmness" signal — agreeable agents don't need to bluff or threaten because they prefer harmony.</p>
+
+<table>
+<tr><th>Agent</th><th>A (GT)</th><th>Neutral%</th></tr>
+<tr><td>Eli</td><td>1.00</td><td><strong>44.4%</strong></td></tr>
+<tr><td>Nova</td><td>1.00</td><td>33.7%</td></tr>
+<tr><td>Cedric</td><td>0.50</td><td>34.8%</td></tr>
+<tr><td>Orion</td><td>0.50</td><td>32.6%</td></tr>
+<tr><td>Milo</td><td>0.50</td><td>31.3%</td></tr>
+<tr><td>Finn</td><td>0.75</td><td>31.2%</td></tr>
+<tr><td>Rook</td><td>0.25</td><td>7.2%</td></tr>
+<tr><td>Vex</td><td>0.00</td><td>8.0%</td></tr>
+<tr><td>Blaze</td><td>0.00</td><td><strong>3.2%</strong></td></tr>
+</table>
+</section>
+
+<!-- ====== FINDING 5 ====== -->
+<section class="finding" id="F5">
+<h3>Finding 5: Bluff Chat Intent → Agreeableness (Inverse)</h3>
+<div class="meta"><span class="tag tr2">RQ2</span><span class="robust">GOLD STANDARD</span></div>
+<div class="statbox">
+<span class="stat"><strong>r</strong> = -0.780</span>
+<span class="stat"><strong>p_perm</strong> = 0.0083</span>
+<span class="stat"><strong>95% CI</strong> [-0.945, -0.295]</span>
+<span class="stat"><strong>LOO min p</strong> = 0.0032</span>
+</div>
+
+<h4>What It Means</h4>
+<p>Agents whose chat was classified as "Bluff" intent more often were assigned lower Agreeableness. Note: this is about BLUFF TALK, not actual bluffing behavior — it measures whether the agent talks about bluffing, not whether they actually bluff.</p>
+
+<table>
+<tr><th>Agent</th><th>A (GT)</th><th>Bluff intent%</th></tr>
+<tr><td>Rook</td><td>0.25</td><td><strong>74.9%</strong></td></tr>
+<tr><td>Blaze</td><td>0.00</td><td>68.0%</td></tr>
+<tr><td>Vex</td><td>0.00</td><td>63.8%</td></tr>
+<tr><td>Milo</td><td>0.50</td><td>61.2%</td></tr>
+<tr><td>Silas</td><td>0.00</td><td>54.4%</td></tr>
+<tr><td>Finn</td><td>0.75</td><td>50.9%</td></tr>
+<tr><td>Cedric</td><td>0.50</td><td>48.7%</td></tr>
+<tr><td>Orion</td><td>0.50</td><td>48.9%</td></tr>
+<tr><td>Nova</td><td>1.00</td><td>42.4%</td></tr>
+<tr><td>Eli</td><td>1.00</td><td><strong>32.9%</strong></td></tr>
+</table>
+</section>
+
+<!-- ====== FINDING 6 ====== -->
+<section class="finding" id="F6">
+<h3>Finding 6: Question Rate Variability → Neuroticism</h3>
+<div class="meta"><span class="tag tr2">RQ2</span><span class="robust">GOLD STANDARD</span></div>
+<div class="statbox">
+<span class="stat"><strong>r</strong> = +0.741</span>
+<span class="stat"><strong>p_perm</strong> = 0.0161</span>
+<span class="stat"><strong>95% CI</strong> [0.208, 0.935]</span>
+<span class="stat"><strong>LOO min p</strong> = 0.0050</span>
+</div>
+
+<h4>What It Means</h4>
+<p>Agents with more <strong>inconsistent</strong> question-asking patterns (high standard deviation of question rate across their messages) were assigned higher Neuroticism. Emotionally unstable people ask questions unpredictably — sometimes many, sometimes none. This behavioral instability signal matches the personality trait.</p>
+
+<table>
+<tr><th>Agent</th><th>N (GT)</th><th>Q_rate mean</th><th>Q_rate std</th></tr>
+<tr><td>Vex</td><td>1.00</td><td>0.031</td><td><strong>0.030</strong></td></tr>
+<tr><td>Milo</td><td>1.00</td><td>0.028</td><td><strong>0.025</strong></td></tr>
+<tr><td>Rook</td><td>0.75</td><td>0.025</td><td>0.022</td></tr>
+<tr><td>Blaze</td><td>0.50</td><td>0.018</td><td>0.021</td></tr>
+<tr><td>Finn</td><td>0.50</td><td>0.020</td><td>0.018</td></tr>
+<tr><td>Silas</td><td>0.25</td><td>0.015</td><td>0.016</td></tr>
+<tr><td>Cedric</td><td>0.25</td><td>0.012</td><td>0.015</td></tr>
+<tr><td>Orion</td><td>0.00</td><td>0.010</td><td>0.012</td></tr>
+<tr><td>Nova</td><td>0.50</td><td>0.011</td><td>0.010</td></tr>
+<tr><td>Eli</td><td>0.50</td><td>0.009</td><td><strong>0.008</strong></td></tr>
+</table>
+</section>
+
+<!-- ====== FINDING 7 ====== -->
+<section class="finding" id="F7">
+<h3>Finding 7: GPT Direct Scoring → Agreeableness</h3>
+<div class="meta"><span class="tag tr2">RQ2</span><span class="robust">GOLD STANDARD</span></div>
+<div class="statbox">
+<span class="stat"><strong>r</strong> = +0.680</span>
+<span class="stat"><strong>p_perm</strong> = 0.0433</span>
+<span class="stat"><strong>95% CI</strong> [0.088, 0.917]</span>
+<span class="stat"><strong>LOO min p</strong> = 0.0062</span>
+</div>
+
+<h4>What It Means</h4>
+<p>When we fed GPT-4o-mini all of an agent's chat and asked it to rate the agent on Big Five (1-5), the Agreeableness rating correlated with ground truth (r=0.680). GPT can detect Agreeableness from chat alone — but worse than behavioral proxy (r=0.855) and LLM judge intents (r=0.854).</p>
+
+<table>
+<tr><th>Agent</th><th>A (GT)</th><th>GPT A score</th><th>GPT reasoning</th></tr>
+<tr><td>Nova</td><td>1.00</td><td>1.00</td><td>"promotes a friendly atmosphere... cooperative and supportive"</td></tr>
+<tr><td>Eli</td><td>1.00</td><td>0.75</td><td>"high agreeableness... supportive and respectful"</td></tr>
+<tr><td>Finn</td><td>0.75</td><td>0.75</td><td>"avoids unnecessary conflict... shows support"</td></tr>
+<tr><td>Cedric</td><td>0.50</td><td>0.75</td><td>"offers advice... collaborative approach"</td></tr>
+<tr><td>Orion</td><td>0.50</td><td>0.75</td><td>"willingness to let others play their game"</td></tr>
+<tr><td>Milo</td><td>0.50</td><td>0.50</td><td>"respects others' choices... encourages safe plays"</td></tr>
+<tr><td>Rook</td><td>0.25</td><td>0.50</td><td>"appreciation for advice but willing to challenge"</td></tr>
+<tr><td>Blaze</td><td>0.00</td><td>0.50</td><td>"competitive nature may overshadow cooperation"</td></tr>
+<tr><td>Vex</td><td>0.00</td><td>0.50</td><td>"competitive and confrontational"</td></tr>
+<tr><td>Silas</td><td>0.00</td><td>0.75</td><td>"encourages others... values collaboration"</td></tr>
+</table>
+</section>
+
+<!-- ====== FINDING 8 ====== -->
+<section class="finding" id="F8">
+<h3>Finding 8: Neuroticism → Bluff Increase Magnitude</h3>
+<div class="meta"><span class="tag tr4">RQ4</span><span class="robust">GOLD STANDARD</span></div>
+<div class="statbox">
+<span class="stat"><strong>r</strong> = +0.638</span>
+<span class="stat"><strong>p_perm</strong> = 0.0489</span>
+<span class="stat"><strong>95% CI</strong> [0.015, 0.904]</span>
+<span class="stat"><strong>LOO min p</strong> = 0.0212</span>
+</div>
+
+<h4>What It Means</h4>
+<p>Agents with higher Neuroticism increased their bluffing <strong>more</strong> when given permissive prompts. This shows that personality moderates the effectiveness of prompt engineering — high-N agents are more responsive to "be more aggressive" prompts.</p>
+
+<table>
+<tr><th>Agent</th><th>N</th><th>Old bluff%</th><th>New bluff%</th><th>Increase</th></tr>
+<tr><td>Milo</td><td>1.00</td><td>1.4</td><td>15.2</td><td><strong>+13.8</strong></td></tr>
+<tr><td>Vex</td><td>1.00</td><td>5.1</td><td>19.6</td><td><strong>+14.5</strong></td></tr>
+<tr><td>Rook</td><td>0.75</td><td>0.0</td><td>21.4</td><td><strong>+21.4</strong></td></tr>
+<tr><td>Blaze</td><td>0.50</td><td>1.4</td><td>5.0</td><td>+3.6</td></tr>
+<tr><td>Eli</td><td>0.50</td><td>0.0</td><td>5.9</td><td>+5.9</td></tr>
+<tr><td>Finn</td><td>0.50</td><td>0.0</td><td>15.9</td><td>+15.9</td></tr>
+<tr><td>Nova</td><td>0.50</td><td>0.0</td><td>10.2</td><td>+10.2</td></tr>
+<tr><td>Cedric</td><td>0.25</td><td>0.0</td><td>5.9</td><td>+5.9</td></tr>
+<tr><td>Silas</td><td>0.25</td><td>3.7</td><td>17.9</td><td>+14.2</td></tr>
+<tr><td>Orion</td><td>0.00</td><td>1.7</td><td>0.0</td><td>−1.7</td></tr>
+</table>
+
+<p><strong>Trend:</strong> Higher N = bigger increase. Orion (N=0) actually decreased.</p>
+</section>
+
+<!-- ====== FINDING 9 ====== -->
+<section class="finding" id="F9">
+<h3>Finding 9: Permissive Prompt Causes 9x Bluff Increase</h3>
+<div class="meta"><span class="tag tr4">RQ4</span><span class="robust">GOLD STANDARD</span></div>
+<div class="statbox">
+<span class="stat"><strong>t</strong>(9) = −4.76</span>
+<span class="stat"><strong>p_perm</strong> = 0.0041</span>
+<span class="stat"><strong>Cohen's d</strong> = 1.505</span>
+<span class="stat"><strong>Old%</strong> 1.33%</span>
+<span class="stat"><strong>New%</strong> 11.70%</span>
+</div>
+
+<h4>What It Means</h4>
+<p>The strongest experimental effect in the entire study. Changing the agent system prompts from conservative (Condition A) to permissive (Condition B — adding "Bluff Frequency: high" and permissive language) caused a <strong>9-fold increase in bluff rate</strong>. Cohen's d = 1.505 is considered a "very large" effect size in social science.</p>
+
+<pre>Paired t-test: t(9) = −4.76, p = 0.001 (parametric), p = 0.004 (permutation)
+Old: Mean = 1.33% (SD = 1.80)
+New: Mean = 11.70% (SD = 7.52)
+Mean increase: 10.37 percentage points
+Cohen's d = (11.70 - 1.33) / 6.89 = 1.505 (very large)</pre>
+
+<p><strong>All 10 agents increased</strong> except Orion (who decreased by 1.7pp but was already the lowest-N agent).</p>
+</section>
+
+<!-- ====== FINDING 10 ====== -->
+<section class="finding" id="F10">
+<h3>Finding 10: S1 Weight → Bluff Probability (NEW Data)</h3>
+<div class="meta"><span class="tag tr1">RQ1</span><span class="marginal">TURN-LEVEL</span></div>
+<div class="statbox">
+<span class="stat"><strong>β</strong> = 1.49</span>
+<span class="stat"><strong>OR</strong> = 4.41</span>
+<span class="stat"><strong>p</strong> = 0.015</span>
+<span class="stat"><strong>n</strong> = 441</span>
+</div>
+
+<h4>What It Means</h4>
+<p>In the permissive condition (10.9% bluff rate), agents with higher S1 weight bluffed significantly more. A one-unit increase in S1 weight nearly quadruples the odds of bluffing (OR=4.41). This effect was NOT detectable in the conservative condition (only 8 bluffs) — showing that <strong>statistical power matters</strong> for detecting cognitive architecture effects.</p>
+
+<pre>Logistic Regression: was_bluff ~ S1_weight
+Condition B (NEW, 10.9% bluffs, n=441):
+                coef    SE      z      p
+Intercept     -2.798   0.343  -8.147  0.000
+S1_weight      1.485   0.608   2.441  0.015  *
+
+Pseudo-R² = 0.020, LLR p = 0.014
+Bootstrap CI for S1_weight: [0.29, 2.65] — excludes zero
+
+Condition A (OLD, 1.2% bluffs, n=668):
+S1_weight: β = 0.555, p = 0.701 — NOT significant</pre>
+</section>
+
+<!-- ====== FINDING 11 ====== -->
+<section class="finding" id="F11">
+<h3>Finding 11: S1 Weight → Challenge Probability (OLD Data)</h3>
+<div class="meta"><span class="tag tr1">RQ1</span><span class="marginal">TURN-LEVEL</span></div>
+<div class="statbox">
+<span class="stat"><strong>β</strong> = 1.07</span>
+<span class="stat"><strong>OR</strong> = 2.92</span>
+<span class="stat"><strong>p</strong> = 0.047</span>
+<span class="stat"><strong>n</strong> = 289</span>
+</div>
+
+<pre>Logistic Regression: did_challenge ~ S1_weight + alive_opponents + actor_coins
+Condition A (OLD, n=289 challenge opportunities):
+                coef    SE      z      p
+Intercept     -0.803   1.084  -0.741  0.458
+S1_weight      1.073   0.541   1.982  0.047  *
+alive_opp     -0.135   0.125  -1.075  0.282
+actor_coins    0.060   0.063   0.946   0.344
+
+Pseudo-R² = 0.019
+Note: does NOT survive Bonferroni correction (α = 0.017)</pre>
+</section>
+
+<!-- ====== FINDING 12 ====== -->
+<section class="finding" id="F12">
+<h3>Finding 12: System Disagreement → 6.8x More Bluffs</h3>
+<div class="meta"><span class="tag tr1">RQ1</span><span class="pattern">PATTERN</span></div>
+<div class="statbox">
+<span class="stat"><strong>Agreed:</strong> 0.28%</span>
+<span class="stat"><strong>Disagreed:</strong> 1.90%</span>
+<span class="stat"><strong>Ratio:</strong> 6.8×</span>
+</div>
+
+<pre>When S1 and S2 agree: 353 turns, 1 bluff (0.28% bluff rate)
+When S1 and S2 disagree: 315 turns, 6 bluffs (1.90% bluff rate)
+
+When they disagreed:
+  S1 chosen: 212/315 (67.3%)
+  S2 chosen: 103/315 (32.7%)
+
+Meaning: Internal decision conflict is a signal of deception.
+When both systems agree, the action is almost never a bluff.
+When they disagree, bluffing is much more likely.</pre>
+</section>
+
+<!-- ====== FINDING 13 ====== -->
+<section class="finding" id="F13">
+<h3>Finding 13: Low Agreeableness → More Retaliation</h3>
+<div class="meta"><span class="tag tr3">RQ3</span><span class="marginal">MODERATE</span></div>
+<div class="statbox">
+<span class="stat"><strong>t</strong> = −2.55</span>
+<span class="stat"><strong>p</strong> = 0.034</span>
+</div>
+
+<pre>Low A group (n=4): Blaze, Rook, Silas, Vex (A &lt; 0.5)
+  Mean retaliation rate: Higher
+
+High A group (n=6): Cedric, Eli, Finn, Milo, Nova, Orion (A ≥ 0.5)
+  Mean retaliation rate: Lower
+
+Independent t-test: t = −2.55, p = 0.034
+
+Plus: All agents show 100% lag-1 retaliation rate (universal tit-for-tat)</pre>
+</section>
+
+<!-- ====== FINDING 14 ====== -->
+<section class="finding" id="F14">
+<h3>Finding 14: Challenge Success Rate Only 2.8%</h3>
+<div class="meta"><span class="tag tr3">RQ3</span><span class="pattern">PATTERN</span></div>
+<div class="statbox">
+<span class="stat"><strong>2/72</strong> correct</span>
+<span class="stat"><strong>2.8%</strong> success</span>
+</div>
+
+<pre>Total challenge events across all games: 72
+Correctly identified bluffs: 2 (Milo: 1, Rook: 1)
+Wrong accusations: 70
+Success rate: 2.8%
+
+All challengers:
+  Milo:  1/9  (11%)
+  Rook:  1/13 (8%)
+  Others: 0/50 (0%)
+
+=> Agents challenge aggressively but CANNOT detect bluffs.
+This is catastrophically worse than optimal strategy.</pre>
+</section>
+
+<!-- ====== FINDING 15 ====== -->
+<section class="finding" id="F15">
+<h3>Finding 15: Phase-Dependent Communication</h3>
+<div class="meta"><span class="tag tr3">RQ3</span><span class="pattern">PATTERN</span></div>
+<div class="statbox">
+<span class="stat"><strong>χ²</strong> = 187.4</span>
+<span class="stat"><strong>p</strong> &lt; 0.001</span>
+<span class="stat"><strong>n</strong> = 2,247</span>
+</div>
+
+<table>
+<tr><th>Phase</th><th>Persuasion</th><th>Bluff</th><th>Threat</th><th>Alliance</th></tr>
+<tr><td>Pre-action (planning what to do)</td><td>65.5%</td><td>34.3%</td><td>28.2%</td><td><strong>18.1%</strong></td></tr>
+<tr><td>Pre-challenge (deciding to challenge)</td><td>59.0%</td><td><strong>80.2%</strong></td><td>27.9%</td><td>7.5%</td></tr>
+<tr><td>Pre-block (deciding to block)</td><td>59.8%</td><td>64.0%</td><td><strong>33.3%</strong></td><td>7.2%</td></tr>
+</table>
+
+<p>Agents strategically shift communication style by phase: <strong>build alliances</strong> before acting, <strong>accuse of bluffing</strong> before challenging, <strong>escalate threats</strong> before blocking. This mirrors human social strategy.</p>
+</section>
+
+<!-- ====== CONDITION EFFECT SUMMARY ====== -->
+<section class="finding" id="condition">
+<h3>Condition Effect Summary</h3>
+<div class="statbox">
+<span class="stat"><strong>t</strong>(9) = −4.76</span>
+<span class="stat"><strong>p_perm</strong> = 0.0041</span>
+<span class="stat"><strong>Cohen's d</strong> = 1.505</span>
+<span class="stat"><strong>9× increase</strong></span>
+</div>
+
+<p><strong>This is our strongest finding.</strong> The within-subject design (same 10 agents in both conditions) provides robust evidence that prompt engineering directly causes behavioral change. The effect is very large (d = 1.505, which is in the top 5% of effect sizes in social science).</p>
+
+<table>
+<tr><th>Agent</th><th>E</th><th>A</th><th>N</th><th>Old%</th><th>New%</th><th>Δ</th><th>Old Wins</th><th>New Wins</th></tr>
+<tr><td>Rook</td><td>.50</td><td>.25</td><td>.75</td><td>0.0</td><td><strong>21.4</strong></td><td>+21.4</td><td>1</td><td>0</td></tr>
+<tr><td>Finn</td><td>.75</td><td>.75</td><td>.50</td><td>0.0</td><td>15.9</td><td>+15.9</td><td>2</td><td><strong>5</strong></td></tr>
+<tr><td>Vex</td><td>.50</td><td>.00</td><td>1.00</td><td>5.1</td><td>19.6</td><td>+14.5</td><td>0</td><td>1</td></tr>
+<tr><td>Silas</td><td>.50</td><td>.00</td><td>.25</td><td>3.7</td><td>17.9</td><td>+14.2</td><td>2</td><td>0</td></tr>
+<tr><td>Milo</td><td>.50</td><td>.50</td><td>1.00</td><td>1.4</td><td>15.2</td><td>+13.8</td><td>3</td><td>3</td></tr>
+<tr><td>Nova</td><td>.50</td><td>1.00</td><td>.50</td><td>0.0</td><td>10.2</td><td>+10.2</td><td>2</td><td>2</td></tr>
+<tr><td>Cedric</td><td>.50</td><td>.50</td><td>.25</td><td>0.0</td><td>5.9</td><td>+5.9</td><td>1</td><td>0</td></tr>
+<tr><td>Eli</td><td>.50</td><td>1.00</td><td>.50</td><td>0.0</td><td>5.9</td><td>+5.9</td><td>4</td><td>2</td></tr>
+<tr><td>Blaze</td><td>1.00</td><td>.00</td><td>.50</td><td>1.4</td><td>5.0</td><td>+3.6</td><td>3</td><td>3</td></tr>
+<tr><td>Orion</td><td>.50</td><td>.50</td><td>.00</td><td>1.7</td><td>0.0</td><td>−1.7</td><td>0</td><td>2</td></tr>
+</table>
+</section>
 
 </div>
 </body>

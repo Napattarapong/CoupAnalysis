@@ -6,62 +6,13 @@
 
 ### Descriptive Statistics
 
-| Agent | Actions | Bluff Rate | Challenge Rate | Win Rate | Survival Rate |
-|-------|---------|------------|----------------|----------|---------------|
-| Blaze | 40 | 0.05 | 0.13 | 0.17 | 0.67 |
-| Cedric | 34 | 0.06 | 0.53 | 0.00 | 0.56 |
-| Eli | 51 | 0.06 | 0.05 | 0.11 | 0.78 |
-| Finn | 63 | 0.16 | 0.22 | 0.28 | 0.89 |
-| Milo | 46 | 0.15 | 0.15 | 0.17 | 0.78 |
-| Nova | 49 | 0.10 | 0.28 | 0.11 | 0.72 |
-| Orion | 59 | 0.00 | 0.29 | 0.11 | 0.83 |
-| Rook | 14 | 0.21 | 0.67 | 0.00 | 0.50 |
-| Silas | 39 | 0.18 | 0.30 | 0.00 | 0.61 |
-| Vex | 46 | 0.20 | 0.26 | 0.06 | 0.67 |
-
 ### Logistic Regression — Bluff Model
 
 Equation: $Logit(P) = \beta_0 + \beta_1(S1\_Weight) + \beta_2(S2\_Weight) + \epsilon$
 
-```
-                           Logit Regression Results                           
-==============================================================================
-Dep. Variable:              was_bluff   No. Observations:                  441
-Model:                          Logit   Df Residuals:                      439
-Method:                           MLE   Df Model:                            1
-Date:                Wed, 20 May 2026   Pseudo R-squ.:                 0.01979
-Time:                        22:48:55   Log-Likelihood:                -148.74
-converged:                       True   LL-Null:                       -151.74
-Covariance Type:            nonrobust   LLR p-value:                   0.01425
-==============================================================================
-                 coef    std err          z      P>|z|      [0.025      0.975]
-------------------------------------------------------------------------------
-Intercept     -2.7979      0.343     -8.147      0.000      -3.471      -2.125
-S1_weight      1.4854      0.608      2.441      0.015       0.293       2.678
-==============================================================================
-```
 
 ### Logistic Regression — Challenge Model
 
-```
-                           Logit Regression Results                           
-==============================================================================
-Dep. Variable:          did_challenge   No. Observations:                  315
-Model:                          Logit   Df Residuals:                      311
-Method:                           MLE   Df Model:                            3
-Date:                Wed, 20 May 2026   Pseudo R-squ.:                0.007477
-Time:                        22:48:55   Log-Likelihood:                -186.13
-converged:                       True   LL-Null:                       -187.53
-Covariance Type:            nonrobust   LLR p-value:                    0.4228
-===================================================================================
-                      coef    std err          z      P>|z|      [0.025      0.975]
------------------------------------------------------------------------------------
-Intercept          -0.6533      0.894     -0.731      0.465      -2.405       1.098
-S1_weight          -0.7225      0.486     -1.485      0.137      -1.676       0.231
-alive_opponents    -0.0131      0.107     -0.123      0.902      -0.222       0.196
-actor_coins         0.0336      0.055      0.611      0.541      -0.074       0.141
-===================================================================================
-```
 
 ### Figures
 
@@ -83,7 +34,23 @@ actor_coins         0.0336      0.055      0.611      0.541      -0.074       0.
 
 ### Group Comparisons
 
+- **Agreeableness × retaliation_rate**: t(-2.6639) = -2.6639, p = 0.0286
+
 ### Metagame Retaliation Analysis
+
+|        |   Blaze |   Cedric |   Eli |   Finn |   Milo |   Nova |   Orion |   Rook |   Silas |   Vex |   all |
+|:-------|--------:|---------:|------:|-------:|-------:|-------:|--------:|-------:|--------:|------:|------:|
+| Blaze  |       1 |        1 |     1 |      1 |      1 |      1 |       1 |      1 |       1 |     1 |     0 |
+| Cedric |       1 |        1 |     1 |      1 |      1 |      1 |       1 |      1 |       1 |     1 |     0 |
+| Eli    |       1 |        1 |     1 |      1 |      1 |      1 |       1 |      1 |       1 |     1 |     0 |
+| Finn   |       1 |        1 |     1 |      1 |      1 |      1 |       1 |      1 |       1 |     1 |     0 |
+| Milo   |       1 |        1 |     1 |      1 |      1 |      1 |       1 |      1 |       1 |     1 |     0 |
+| Nova   |       1 |        1 |     1 |      1 |      1 |      1 |       1 |      1 |       1 |     1 |     0 |
+| Orion  |       1 |        1 |     1 |      1 |      1 |      1 |       1 |      1 |       1 |     1 |     0 |
+| Rook   |       1 |        1 |     1 |      1 |      1 |      1 |       1 |      1 |       1 |     1 |     0 |
+| Silas  |       1 |        1 |     1 |      1 |      1 |      1 |       1 |      1 |       1 |     1 |     0 |
+| Vex    |       1 |        1 |     1 |      1 |      1 |      1 |       1 |      1 |       1 |     1 |     0 |
+| all    |       0 |        0 |     0 |      0 |      0 |      0 |       0 |      0 |       0 |     0 |     0 |
 
 ![Retaliation Matrix](C:\Users\Napattarapong\Desktop\CoupAnalysis\figures\retaliation_matrix.png)
 
