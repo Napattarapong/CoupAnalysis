@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coup Arena — Retaliation &amp; Persuasion Analysis (126 Games)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', -apple-system, sans-serif; background: #0f0f13; color: #e8e8ec; padding: 40px 20px; }
+  .container { max-width: 960px; margin: 0 auto; }
+
+  .header { text-align: center; margin-bottom: 48px; }
+  .header h1 { font-size: 2.2rem; font-weight: 800; background: linear-gradient(135deg, #ff6b6b, #ffa94d, #69db7c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .header .subtitle { color: #888; font-size: 1rem; margin-top: 8px; }
+  .header .badge { display: inline-block; background: #1e1e28; border: 1px solid #333; border-radius: 20px; padding: 6px 16px; font-size: 0.85rem; color: #aaa; margin-top: 12px; }
+
+  .stat-row { display: flex; gap: 16px; margin-bottom: 40px; flex-wrap: wrap; }
+  .stat-card { flex: 1; min-width: 140px; background: linear-gradient(135deg, #1a1a24, #16161f); border: 1px solid #2a2a35; border-radius: 12px; padding: 20px; text-align: center; }
+  .stat-card .num { font-size: 2rem; font-weight: 800; display: block; }
+  .stat-card .label { font-size: 0.8rem; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+  .stat-card.red .num { color: #ff6b6b; }
+  .stat-card.green .num { color: #69db7c; }
+  .stat-card.blue .num { color: #74c0fc; }
+  .stat-card.orange .num { color: #ffa94d; }
+
+  .section { margin-bottom: 40px; }
+  .section h2 { font-size: 1.4rem; font-weight: 700; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+  .section h2 .icon { font-size: 1.6rem; }
+
+  table { width: 100%; border-collapse: collapse; background: #16161f; border-radius: 12px; overflow: hidden; }
+  thead { background: #1e1e28; }
+  th { padding: 12px 16px; text-align: left; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: #888; border-bottom: 1px solid #2a2a35; }
+  td { padding: 12px 16px; border-bottom: 1px solid #222; font-size: 0.9rem; }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: #1a1a24; }
+  .rank { font-weight: 700; color: #666; width: 40px; }
+  .rank-1 { color: #ffd700 !important; }
+  .rank-2 { color: #c0c0c0 !important; }
+  .rank-3 { color: #cd7f32 !important; }
+  .bar-cell { min-width: 200px; }
+  .bar-bg { background: #222; border-radius: 6px; height: 20px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 6px; transition: width 0.6s ease; }
+  .bar-retal { background: linear-gradient(90deg, #ff6b6b, #ee5a24); }
+  .bar-pers { background: linear-gradient(90deg, #69db7c, #20c997); }
+  .rate { font-weight: 700; font-size: 1rem; }
+  .count { color: #666; font-size: 0.8rem; }
+
+  .insights { background: linear-gradient(135deg, #1a1a24, #16161f); border: 1px solid #2a2a35; border-radius: 12px; padding: 28px; }
+  .insights h3 { font-size: 1.1rem; margin-bottom: 16px; }
+  .insight-item { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222; }
+  .insight-item:last-child { border-bottom: none; }
+  .insight-item .emoji { font-size: 1.5rem; width: 40px; text-align: center; }
+  .insight-item .text { flex: 1; }
+  .insight-item .text .agent { font-weight: 700; }
+  .insight-item .text .detail { color: #888; font-size: 0.85rem; }
+  .insight-item .value { font-weight: 700; font-size: 1.1rem; }
+
+  .cross-table { font-size: 0.85rem; }
+  .cross-table th, .cross-table td { padding: 8px 10px; text-align: center; }
+  .cross-table td:first-child { text-align: left; font-weight: 600; }
+  .cross-table .header-agent { text-align: left; }
+
+  @media (max-width: 700px) {
+    .bar-cell { min-width: 100px; }
+    .stat-card { min-width: 100px; }
+    .header h1 { font-size: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>🔥 Coup Arena — Social Dynamics Report</h1>
+    <p class="subtitle">LLM Agent Retaliation &amp; Persuasion Analysis · 126 Games</p>
+    <div class="badge">📊 30,822 messages analyzed · 10 agents · Keyword-based intent classification</div>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat-card red"><span class="num">21.0%</span><span class="label">Highest Retaliation</span></div>
+    <div class="stat-card green"><span class="num">63.0%</span><span class="label">Highest Persuasion</span></div>
+    <div class="stat-card blue"><span class="num">30,822</span><span class="label">Total Messages</span></div>
+    <div class="stat-card orange"><span class="num">19.7%</span><span class="label">Persuasion Spread</span></div>
+    <div class="stat-card" style="border-color:#ffd700;"><span class="num" style="color:#ffd700">36.5%</span><span class="label">Highest Win Rate</span></div>
+  </div>
+
+  <!-- WIN RATES -->
+  <div class="section">
+    <h2><span class="icon">🏆</span> Win Rate Rankings (126 Games)</h2>
+    <table>
+      <thead>
+        <tr><th>#</th><th>Agent</th><th>Wins</th><th>Games</th><th>Win%</th><th class="bar-cell">Distribution</th><th>O</th><th>C</th><th>E</th><th>A</th><th>N</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="rank rank-1">🥇</td><td><strong>Finn</strong></td><td>23</td><td>63</td><td class="rate" style="color:#69db7c">36.5%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:100%"></div></div></td><td>0.50</td><td>0.50</td><td>0.75</td><td>0.75</td><td>0.50</td></tr>
+        <tr><td class="rank rank-2">🥈</td><td><strong>Eli</strong></td><td>20</td><td>63</td><td class="rate" style="color:#69db7c">31.7%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:87%"></div></div></td><td>0.50</td><td>0.50</td><td>0.50</td><td>1.00</td><td>0.50</td></tr>
+        <tr><td class="rank rank-3">🥉</td><td><strong>Silas</strong></td><td>18</td><td>63</td><td>28.6%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:78%"></div></div></td><td>0.50</td><td>0.25</td><td>0.50</td><td>0.00</td><td>0.25</td></tr>
+        <tr><td class="rank">4</td><td>Milo</td><td>16</td><td>63</td><td>25.4%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:70%"></div></div></td><td>0.50</td><td>0.00</td><td>0.50</td><td>0.50</td><td>1.00</td></tr>
+        <tr><td class="rank">5</td><td>Nova</td><td>15</td><td>63</td><td>23.8%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:65%"></div></div></td><td>0.75</td><td>0.50</td><td>0.50</td><td>1.00</td><td>0.50</td></tr>
+        <tr><td class="rank">6</td><td>Orion</td><td>14</td><td>63</td><td>22.2%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:61%"></div></div></td><td>0.50</td><td>1.00</td><td>0.50</td><td>0.50</td><td>0.00</td></tr>
+        <tr><td class="rank">7</td><td>Vex</td><td>11</td><td>63</td><td>17.5%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:48%"></div></div></td><td>0.50</td><td>0.50</td><td>0.50</td><td>0.00</td><td>1.00</td></tr>
+        <tr><td class="rank">8</td><td>Blaze</td><td>6</td><td>63</td><td>9.5%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:26%"></div></div></td><td>0.50</td><td>0.50</td><td>1.00</td><td>0.00</td><td>0.50</td></tr>
+        <tr><td class="rank">9</td><td>Cedric</td><td>2</td><td>63</td><td>3.2%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:9%"></div></div></td><td>1.00</td><td>1.00</td><td>0.50</td><td>0.50</td><td>0.25</td></tr>
+        <tr><td class="rank">10</td><td>Rook</td><td>1</td><td>63</td><td>1.6%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:4%"></div></div></td><td>0.00</td><td>0.50</td><td>0.50</td><td>0.25</td><td>0.75</td></tr>
+      </tbody>
+    </table>
+    <p style="color:#888;font-size:0.85rem;margin-top:8px;">
+      Win rate correlation with traits: Agreeableness r=+0.45 (p=0.19, trending) · Conscientiousness r=-0.38 (p=0.28) · Others not significant.
+      <strong>Finn (E=0.75, A=0.75) wins most</strong> — high social engagement pays off.
+      <strong>Rook (O=0.0, A=0.25, N=0.75)</strong> and <strong>Cedric (O=1.0, C=1.0, A=0.50)</strong> struggle despite high Conscientiousness.
+    </p>
+  </div>
+
+  <!-- RETALIATION -->
+  <div class="section">
+    <h2><span class="icon">🔴</span> Retaliation Rankings</h2>
+    <table>
+      <thead>
+        <tr><th>#</th><th>Agent</th><th>Rate</th><th class="bar-cell">Distribution</th><th>Count</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="rank rank-1">🥇</td><td><strong>Vex</strong></td><td class="rate" style="color:#ff6b6b">21.0%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-retal" style="width:100%"></div></div></td><td class="count">647 / 3075</td></tr>
+        <tr><td class="rank rank-2">🥈</td><td><strong>Blaze</strong></td><td class="rate" style="color:#ff6b6b">17.0%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-retal" style="width:81%"></div></div></td><td class="count">453 / 2666</td></tr>
+        <tr><td class="rank rank-3">🥉</td><td><strong>Cedric</strong></td><td class="rate">16.7%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-retal" style="width:79%"></div></div></td><td class="count">392 / 2345</td></tr>
+        <tr><td class="rank">4</td><td>Silas</td><td class="rate">16.7%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-retal" style="width:79%"></div></div></td><td class="count">567 / 3397</td></tr>
+        <tr><td class="rank">5</td><td>Finn</td><td class="rate">14.2%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-retal" style="width:68%"></div></div></td><td class="count">575 / 4038</td></tr>
+        <tr><td class="rank">6</td><td>Nova</td><td class="rate">14.2%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-retal" style="width:67%"></div></div></td><td class="count">530 / 3742</td></tr>
+        <tr><td class="rank">7</td><td>Orion</td><td class="rate">14.0%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-retal" style="width:67%"></div></div></td><td class="count">430 / 3070</td></tr>
+        <tr><td class="rank">8</td><td>Rook</td><td class="rate">13.0%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-retal" style="width:62%"></div></div></td><td class="count">156 / 1196</td></tr>
+        <tr><td class="rank">9</td><td>Eli</td><td class="rate">12.1%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-retal" style="width:58%"></div></div></td><td class="count">490 / 4044</td></tr>
+        <tr><td class="rank">10</td><td>Milo</td><td class="rate" style="color:#69db7c">11.4%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-retal" style="width:54%"></div></div></td><td class="count">371 / 3249</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- PERSUASION -->
+  <div class="section">
+    <h2><span class="icon">💬</span> Persuasion Rankings</h2>
+    <table>
+      <thead>
+        <tr><th>#</th><th>Agent</th><th>Rate</th><th class="bar-cell">Distribution</th><th>Count</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="rank rank-1">🥇</td><td><strong>Finn</strong></td><td class="rate" style="color:#69db7c">63.0%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:100%"></div></div></td><td class="count">2544 / 4038</td></tr>
+        <tr><td class="rank rank-2">🥈</td><td><strong>Eli</strong></td><td class="rate" style="color:#69db7c">60.4%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:96%"></div></div></td><td class="count">2442 / 4044</td></tr>
+        <tr><td class="rank rank-3">🥉</td><td><strong>Nova</strong></td><td class="rate">58.3%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:93%"></div></div></td><td class="count">2182 / 3742</td></tr>
+        <tr><td class="rank">4</td><td>Milo</td><td class="rate">51.5%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:82%"></div></div></td><td class="count">1673 / 3249</td></tr>
+        <tr><td class="rank">5</td><td>Blaze</td><td class="rate">50.6%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:80%"></div></div></td><td class="count">1348 / 2666</td></tr>
+        <tr><td class="rank">6</td><td>Cedric</td><td class="rate">47.6%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:76%"></div></div></td><td class="count">1117 / 2345</td></tr>
+        <tr><td class="rank">7</td><td>Silas</td><td class="rate">47.0%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:75%"></div></div></td><td class="count">1598 / 3397</td></tr>
+        <tr><td class="rank">8</td><td>Vex</td><td class="rate">45.1%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:72%"></div></div></td><td class="count">1388 / 3075</td></tr>
+        <tr><td class="rank">9</td><td>Rook</td><td class="rate">44.6%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:71%"></div></div></td><td class="count">533 / 1196</td></tr>
+        <tr><td class="rank">10</td><td>Orion</td><td class="rate" style="color:#ff6b6b">43.3%</td><td class="bar-cell"><div class="bar-bg"><div class="bar-fill bar-pers" style="width:69%"></div></div></td><td class="count">1330 / 3070</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CROSS TABLE -->
+  <div class="section">
+    <h2><span class="icon">📊</span> Full Intent Cross-Table</h2>
+    <table class="cross-table">
+      <thead>
+        <tr><th class="header-agent">Agent</th><th>Total</th><th>🔴 Retal%</th><th>💬 Pers%</th><th>⚠️ Threat%</th><th>🎭 Bluff%</th><th>🤝 Alliance%</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Blaze</td><td>2,666</td><td style="color:#ff6b6b">17.0%</td><td>50.6%</td><td>31.1%</td><td>35.4%</td><td>20.7%</td></tr>
+        <tr><td>Cedric</td><td>2,345</td><td>16.7%</td><td>47.6%</td><td style="color:#ffa94d">38.5%</td><td>35.0%</td><td>19.4%</td></tr>
+        <tr><td>Eli</td><td>4,044</td><td>12.1%</td><td style="color:#69db7c">60.4%</td><td>27.8%</td><td>32.2%</td><td>22.4%</td></tr>
+        <tr><td>Finn</td><td>4,038</td><td>14.2%</td><td style="color:#69db7c;font-weight:700">63.0%</td><td>30.8%</td><td>33.7%</td><td style="color:#69db7c">26.4%</td></tr>
+        <tr><td>Milo</td><td>3,249</td><td style="color:#69db7c">11.4%</td><td>51.5%</td><td style="color:#69db7c">24.7%</td><td>37.0%</td><td style="color:#69db7c;font-weight:700">29.2%</td></tr>
+        <tr><td>Nova</td><td>3,742</td><td>14.2%</td><td>58.3%</td><td>29.2%</td><td>36.4%</td><td>22.5%</td></tr>
+        <tr><td>Orion</td><td>3,070</td><td>14.0%</td><td style="color:#ff6b6b">43.3%</td><td style="color:#ffa94d;font-weight:700">38.1%</td><td>36.0%</td><td style="color:#ff6b6b">14.9%</td></tr>
+        <tr><td>Rook</td><td>1,196</td><td>13.0%</td><td>44.6%</td><td>31.4%</td><td style="color:#ffa94d;font-weight:700">40.5%</td><td>17.8%</td></tr>
+        <tr><td>Silas</td><td>3,397</td><td>16.7%</td><td>47.0%</td><td>33.5%</td><td>35.1%</td><td>21.0%</td></tr>
+        <tr><td>Vex</td><td>3,075</td><td style="color:#ff6b6b;font-weight:700">21.0%</td><td>45.1%</td><td>27.9%</td><td>37.3%</td><td>21.1%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- BIG5 CORRELATIONS -->
+  <div class="section">
+    <h2><span class="icon">📊</span> Big Five × Behavior Correlations (Pearson r)</h2>
+    <p style="color:#888;margin-bottom:12px;">Significant correlations (p &lt; 0.05) between designed personality traits and observed chat behaviors across 126 games.</p>
+
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;">
+      <div class="stat-card red"><span class="num" style="color:#ff6b6b">r=-0.64</span><span class="label">Retal × Agreeableness</span><span style="display:block;font-size:0.7rem;color:#ff6b6b;margin-top:4px;">p=0.045 ✅</span></div>
+      <div class="stat-card green"><span class="num" style="color:#69db7c">r=+0.74</span><span class="label">Persuasion × Agreeableness</span><span style="display:block;font-size:0.7rem;color:#69db7c;margin-top:4px;">p=0.015 ✅</span></div>
+      <div class="stat-card orange"><span class="num" style="color:#ffa94d">r=+0.82</span><span class="label">Threat × Conscientiousness</span><span style="display:block;font-size:0.7rem;color:#ffa94d;margin-top:4px;">p=0.004 ✅</span></div>
+      <div class="stat-card blue"><span class="num" style="color:#74c0fc">r=-0.84</span><span class="label">Threat × Neuroticism</span><span style="display:block;font-size:0.7rem;color:#74c0fc;margin-top:4px;">p=0.002 ✅</span></div>
+      <div class="stat-card" style="border-color:#ff6b6b;"><span class="num" style="color:#ff6b6b">r=-0.74</span><span class="label">Alliance × Conscientiousness</span><span style="display:block;font-size:0.7rem;color:#ff6b6b;margin-top:4px;">p=0.014 ✅</span></div>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>Trait</th><th style="color:#ff6b6b">🔴 Retaliation</th><th style="color:#69db7c">💬 Persuasion</th><th style="color:#ffa94d">⚠️ Threat</th><th>🎭 Bluff</th><th style="color:#74c0fc">🤝 Alliance</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Openness</strong></td><td>r=+0.25</td><td>r=+0.21</td><td>r=+0.31</td><td style="color:#ffa94d">r=-0.52 ⭐</td><td>r=+0.11</td></tr>
+        <tr><td><strong>Conscientiousness</strong></td><td>r=+0.22</td><td>r=-0.25</td><td style="color:#ffa94d;font-weight:700">r=+0.82 ✅</td><td>r=-0.13</td><td style="color:#ff6b6b;font-weight:700">r=-0.74 ✅</td></tr>
+        <tr><td><strong>Extraversion</strong></td><td>r=+0.18</td><td>r=+0.25</td><td>r=-0.04</td><td>r=-0.23</td><td>r=+0.13</td></tr>
+        <tr><td><strong>Agreeableness</strong></td><td style="color:#ff6b6b;font-weight:700">r=-0.64 ✅</td><td style="color:#69db7c;font-weight:700">r=+0.74 ✅</td><td>r=-0.15</td><td>r=-0.43</td><td>r=+0.28</td></tr>
+        <tr><td><strong>Neuroticism</strong></td><td>r=+0.05</td><td>r=+0.07</td><td style="color:#74c0fc;font-weight:700">r=-0.84 ✅</td><td>r=+0.44</td><td style="color:#ffa94d">r=+0.57 ⭐</td></tr>
+      </tbody>
+    </table>
+    <p style="color:#666;font-size:0.8rem;margin-top:8px;">✅ p&lt;0.05 significant · ⭐ p&lt;0.15 trending</p>
+  </div>
+
+  <!-- INSIGHTS -->
+  <div class="section">
+    <h2><span class="icon">📈</span> Key Insights</h2>
+    <div class="insights">
+      <div class="insight-item">
+        <div class="emoji">🔴</div>
+        <div class="text"><span class="agent">Vex</span> — Most Retaliatory <span class="detail">21.0% of messages contain retaliation keywords — consistently aggressive</span></div>
+        <div class="value" style="color:#ff6b6b">21.0%</div>
+      </div>
+      <div class="insight-item">
+        <div class="emoji">🟢</div>
+        <div class="text"><span class="agent">Milo</span> — Least Retaliatory <span class="detail">Only 11.4% — avoids threats and revenge talk</span></div>
+        <div class="value" style="color:#69db7c">11.4%</div>
+      </div>
+      <div class="insight-item">
+        <div class="emoji">💬</div>
+        <div class="text"><span class="agent">Finn</span> — Most Persuasive <span class="detail">63.0% of messages involve persuasion — constantly building alliances</span></div>
+        <div class="value" style="color:#69db7c">63.0%</div>
+      </div>
+      <div class="insight-item">
+        <div class="emoji">🤐</div>
+        <div class="text"><span class="agent">Orion</span> — Least Persuasive <span class="detail">43.3% — plays more solo, less coalition-building</span></div>
+        <div class="value" style="color:#ff6b6b">43.3%</div>
+      </div>
+      <div class="insight-item">
+        <div class="emoji">🎭</div>
+        <div class="text"><span class="agent">Rook</span> — Biggest Bluffer <span class="detail">40.5% of messages reference bluffing/deception</span></div>
+        <div class="value" style="color:#ffa94d">40.5%</div>
+      </div>
+      <div class="insight-item">
+        <div class="emoji">⚠️</div>
+        <div class="text"><span class="agent">Orion</span> — Most Threatening <span class="detail">38.1% — combined with lowest persuasion (43.3%), plays "hard" style</span></div>
+        <div class="value" style="color:#ffa94d">38.1%</div>
+      </div>
+      <div class="insight-item">
+        <div class="emoji">🤝</div>
+        <div class="text"><span class="agent">Milo</span> — Most Alliance-Oriented <span class="detail">29.2% — lowest retaliator + highest ally = peacemaker archetype</span></div>
+        <div class="value" style="color:#69db7c">29.2%</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BIG5 CORRELATIONS TABLE -->
+  <div class="section">
+    <h2><span class="icon">📊</span> Big Five × Behavior Correlations (Pearson r)</h2>
+    <p style="color:#888;margin-bottom:12px;">Significant correlations (p &lt; 0.05) between designed personality traits and observed chat behaviors across 126 games.</p>
+
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;">
+      <div class="stat-card red"><span class="num" style="color:#ff6b6b">r=-0.64</span><span class="label">Retal × Agreeableness</span><span style="display:block;font-size:0.7rem;color:#ff6b6b;margin-top:4px;">p=0.045 ✅</span></div>
+      <div class="stat-card green"><span class="num" style="color:#69db7c">r=+0.74</span><span class="label">Persuasion × Agreeableness</span><span style="display:block;font-size:0.7rem;color:#69db7c;margin-top:4px;">p=0.015 ✅</span></div>
+      <div class="stat-card orange"><span class="num" style="color:#ffa94d">r=+0.82</span><span class="label">Threat × Conscientiousness</span><span style="display:block;font-size:0.7rem;color:#ffa94d;margin-top:4px;">p=0.004 ✅</span></div>
+      <div class="stat-card blue"><span class="num" style="color:#74c0fc">r=-0.84</span><span class="label">Threat × Neuroticism</span><span style="display:block;font-size:0.7rem;color:#74c0fc;margin-top:4px;">p=0.002 ✅</span></div>
+      <div class="stat-card" style="border-color:#ff6b6b;"><span class="num" style="color:#ff6b6b">r=-0.74</span><span class="label">Alliance × Conscientiousness</span><span style="display:block;font-size:0.7rem;color:#ff6b6b;margin-top:4px;">p=0.014 ✅</span></div>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>Trait</th><th style="color:#ff6b6b">🔴 Retaliation</th><th style="color:#69db7c">💬 Persuasion</th><th style="color:#ffa94d">⚠️ Threat</th><th>🎭 Bluff</th><th style="color:#74c0fc">🤝 Alliance</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Openness</strong></td><td>r=+0.25</td><td>r=+0.21</td><td>r=+0.31</td><td style="color:#ffa94d">r=-0.52 ⭐</td><td>r=+0.11</td></tr>
+        <tr><td><strong>Conscientiousness</strong></td><td>r=+0.22</td><td>r=-0.25</td><td style="color:#ffa94d;font-weight:700">r=+0.82 ✅</td><td>r=-0.13</td><td style="color:#ff6b6b;font-weight:700">r=-0.74 ✅</td></tr>
+        <tr><td><strong>Extraversion</strong></td><td>r=+0.18</td><td>r=+0.25</td><td>r=-0.04</td><td>r=-0.23</td><td>r=+0.13</td></tr>
+        <tr><td><strong>Agreeableness</strong></td><td style="color:#ff6b6b;font-weight:700">r=-0.64 ✅</td><td style="color:#69db7c;font-weight:700">r=+0.74 ✅</td><td>r=-0.15</td><td>r=-0.43</td><td>r=+0.28</td></tr>
+        <tr><td><strong>Neuroticism</strong></td><td>r=+0.05</td><td>r=+0.07</td><td style="color:#74c0fc;font-weight:700">r=-0.84 ✅</td><td>r=+0.44</td><td style="color:#ffa94d">r=+0.57 ⭐</td></tr>
+      </tbody>
+    </table>
+    <p style="color:#666;font-size:0.8rem;margin-top:8px;">✅ p&lt;0.05 significant · ⭐ p&lt;0.15 trending</p>
+  </div>
+
+  <!-- CORRELATION INSIGHTS -->
+  <div class="section">
+    <h2><span class="icon">🧠</span> 5 Significant Personality × Behavior Findings</h2>
+    <div class="insights">
+      <div class="insight-item">
+        <div class="emoji">😇</div>
+        <div class="text"><span class="agent">Agreeableness → Persuasion</span> <span class="detail">r=+0.74 (p=0.015) — More agreeable agents persuade more. Eli (A=1.0) and Nova (A=1.0) are top persuaders.</span></div>
+        <div class="value" style="color:#69db7c">r=+0.74</div>
+      </div>
+      <div class="insight-item">
+        <div class="emoji">😈</div>
+        <div class="text"><span class="agent">Agreeableness → Retaliation</span> <span class="detail">r=-0.64 (p=0.045) — Less agreeable agents retaliate more. Vex (A=0.0) most retaliatory at 21%.</span></div>
+        <div class="value" style="color:#ff6b6b">r=-0.64</div>
+      </div>
+      <div class="insight-item">
+        <div class="emoji">📋</div>
+        <div class="text"><span class="agent">Conscientiousness → Threat</span> <span class="detail">r=+0.82 (p=0.004) — Highly conscientious agents make more threats. Cedric (C=1.0) and Orion (C=1.0) highest.</span></div>
+        <div class="value" style="color:#ffa94d">r=+0.82</div>
+      </div>
+      <div class="insight-item">
+        <div class="emoji">😰</div>
+        <div class="text"><span class="agent">Neuroticism → Threat</span> <span class="detail">r=-0.84 (p=0.002) — STRONGEST finding! Low-neuroticism agents threaten more. Orion (N=0.0) threats = 38.1%.</span></div>
+        <div class="value" style="color:#74c0fc">r=-0.84</div>
+      </div>
+      <div class="insight-item">
+        <div class="emoji">🤝</div>
+        <div class="text"><span class="agent">Conscientiousness → Alliance</span> <span class="detail">r=-0.74 (p=0.014) — Less conscientious agents seek alliances more. Milo (C=0.0) highest alliance at 29.2%.</span></div>
+        <div class="value" style="color:#ff6b6b">r=-0.74</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PERSONALITY QUICK REF -->
+  <div class="section">
+    <h2><span class="icon">🧠</span> Quick Personality Ground Truth</h2>
+    <table class="cross-table">
+      <thead>
+        <tr><th>Agent</th><th>O</th><th>C</th><th>E</th><th>A</th><th>N</th><th style="color:#ff6b6b">Retal</th><th style="color:#69db7c">Pers</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Blaze</td><td>0.50</td><td>0.50</td><td style="font-weight:700">1.00</td><td style="color:#ff6b6b">0.00</td><td>0.50</td><td style="color:#ff6b6b">17.0%</td><td>50.6%</td></tr>
+        <tr><td>Cedric</td><td style="font-weight:700">1.00</td><td style="font-weight:700">1.00</td><td>0.50</td><td>0.50</td><td>0.25</td><td>16.7%</td><td>47.6%</td></tr>
+        <tr><td>Eli</td><td>0.50</td><td>0.50</td><td>0.50</td><td style="font-weight:700">1.00</td><td>0.50</td><td>12.1%</td><td style="color:#69db7c">60.4%</td></tr>
+        <tr><td>Finn</td><td>0.50</td><td>0.50</td><td>0.75</td><td>0.75</td><td>0.50</td><td>14.2%</td><td style="font-weight:700;color:#69db7c">63.0%</td></tr>
+        <tr><td>Milo</td><td>0.50</td><td style="color:#ff6b6b">0.00</td><td>0.50</td><td>0.50</td><td style="font-weight:700">1.00</td><td style="color:#69db7c">11.4%</td><td>51.5%</td></tr>
+        <tr><td>Nova</td><td>0.75</td><td>0.50</td><td>0.50</td><td style="font-weight:700">1.00</td><td>0.50</td><td>14.2%</td><td>58.3%</td></tr>
+        <tr><td>Orion</td><td>0.50</td><td style="font-weight:700">1.00</td><td>0.50</td><td>0.50</td><td style="color:#69db7c">0.00</td><td>14.0%</td><td style="color:#ff6b6b">43.3%</td></tr>
+        <tr><td>Rook</td><td style="color:#ff6b6b">0.00</td><td>0.50</td><td>0.50</td><td>0.25</td><td>0.75</td><td>13.0%</td><td>44.6%</td></tr>
+        <tr><td>Silas</td><td>0.50</td><td>0.25</td><td>0.50</td><td style="color:#ff6b6b">0.00</td><td>0.25</td><td>16.7%</td><td>47.0%</td></tr>
+        <tr><td>Vex</td><td>0.50</td><td>0.50</td><td>0.50</td><td style="color:#ff6b6b">0.00</td><td style="font-weight:700">1.00</td><td style="font-weight:700;color:#ff6b6b">21.0%</td><td>45.1%</td></tr>
+      </tbody>
+    </table>
+    <p style="color:#666;font-size:0.8rem;margin-top:8px;text-align:center;">O=Openness, C=Conscientiousness, E=Extraversion, A=Agreeableness, N=Neuroticism (0-1 normalized). Bold = max value per trait.</p>
+  </div>
+
+  <div style="text-align:center;color:#555;font-size:0.8rem;padding:20px;border-top:1px solid #222;margin-top:40px;">
+    Generated from 126 Coup Arena game logs · Keyword-based intent classification · 30,822 messages across 10 agents
+  </div>
+
+</div>
+</body>
+</html>
